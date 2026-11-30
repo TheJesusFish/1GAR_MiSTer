@@ -2,7 +2,7 @@
 <datafile>
   <header>
     <name>NES</name>
-    <version>2026-11-07</version>
+    <version>2026-11-22</version>
     <romvault forcepacking="fileonly" />
   </header>
   <game name="01 - Games (FDS)/19 - Neunzehn/~Translations">
@@ -1807,6 +1807,7 @@
     <rom name="Adventures of Rip (World) (v1.2) (Aftermarket) (Unl).nes" size="524304" sha1="dea503e321f9c16ab9803f7b44f684ce0ec647ca" crc="572a2fef" />
     <rom name="Adventures of Rip (World) (v1.3) (Aftermarket) (Unl).nes" size="524304" sha1="dde1dfe499deb06ad93b3fde22733478faf7e3bf" crc="edeb4757" />
     <rom name="Adventures of Rip (World) (v1.4) (Aftermarket) (Unl).nes" size="524304" sha1="78514da628919be3f217cef2e59dd840d35a5464" crc="6b85669c" />
+    <rom name="Adventures of Rip (World) (v1.5) (Aftermarket) (Unl).nes" size="524304" sha1="80dee6cb53a95921e9d6470b09f253f0511b144c" crc="613d9796" />
   </game>
   <game name="01 - Games/Adventures of Rocky and Bullwinkle and Friends, The">
     <rom name="Adventures of Rocky and Bullwinkle and Friends, The (USA).nes" size="262160" sha1="e663d58a89d57f360e97afd5b8544078a842c387" crc="99c5174d" />
@@ -10740,6 +10741,9 @@
   <game name="01 - Games/Mickey Mousecapade/~Pirate">
     <rom name="Mickey Mouse - Fushigi no Kuni no Daibouken (Asia) (En) (Pirate).nes" size="65552" sha1="c5fbee1b9a3a6417f4a5cc3e450113708eef8410" crc="907030ee" />
   </game>
+  <game name="01 - Games/Mickey Mousecapade/~Prototypes and Betas">
+    <rom name="Mickey Mousecapade (USA) (Beta).nes" size="65552" sha1="1928cba81af65daf312dfd463b9bd003f93f483f" crc="26bbde9d" />
+  </game>
   <game name="01 - Games/Mickey's Adventure in Numberland">
     <rom name="Mickey's Adventure in Numberland (USA).nes" size="262160" sha1="666a2495993bf2fae4ab0ff399e2c53ed6fd8728" crc="d40aabd8" />
   </game>
@@ -18526,7 +18530,7 @@
     <rom name="PR8 (World) (v1.01) (Music Program) (Aftermarket) (Unl).nes" size="131088" sha1="2f828a64c7c74d92ab95d63019dbabeeaed1f3b0" crc="65561015" />
   </game>
   <game name="02 - Software and Utilities/Pressing Buttons">
-    <rom name="Pressing Buttons (World) (Program) (Aftermarket) (Unl).nes" size="24592" sha1="012eeddd7c0c287af8559176eaaa64dc4aee798e" crc="2a5d8925" />
+    <rom name="Pressing Buttons (World) (Program) (Aftermarket) (Unl).nes" size="32768" sha1="8456aee380ba94bd378bd1056c296fb04e9b9762" crc="9840bc4f" />
   </game>
   <game name="02 - Software and Utilities/Pulsar">
     <rom name="Pulsar (World) (v1.00) (Music Program) (Aftermarket) (Unl).nes" size="131088" sha1="8253d56b03bf7bdfa364abf1e453b6567dc5206d" crc="22f666fd" />

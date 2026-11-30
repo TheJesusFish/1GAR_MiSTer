@@ -2,7 +2,7 @@
 <datafile>
   <header>
     <name>MegaDrive</name>
-    <version>2026-11-15</version>
+    <version>2026-11-29</version>
     <romvault forcepacking="fileonly" />
   </header>
   <game name="01 - Games/10 Super Jogos">
@@ -358,6 +358,15 @@
     <rom name="Aladdin (USA) (Beta 3).md" size="2097152" sha1="83656905ae8acedfad507ee44802c383dd8002a4" crc="c4491714" />
     <rom name="Aladdin (World) (Beta) (Disney Classic Games).md" size="4194304" sha1="4723bd48634edf6cafa25f97cc7a74c5d4cbd5a8" crc="404930f5" />
   </game>
+  <game name="01 - Games/Alex Kidd - The Lost Stars">
+    <rom name="Alex Kidd - The Lost Stars (World) (NTSC) (Aftermarket) (Pirate).md" size="4135424" sha1="cef03bf0838ef923bb0a08cd96e5a65fe5c4236e" crc="24f013d8" />
+    <rom name="Alex Kidd - The Lost Stars (World) (PAL) (Aftermarket) (Pirate).md" size="4128512" sha1="15cad9d2ba6e12ace91936d32c8d0f70edbbf8af" crc="f662985d" />
+    <rom name="Alex Kidd - The Lost Stars (World) (v1.0.1) (NTSC) (Aftermarket) (Pirate).md" size="4135680" sha1="caa6bc9a6e420288b5418dceea9647e51a041817" crc="5f5be82f" />
+    <rom name="Alex Kidd - The Lost Stars (World) (v1.0.1) (PAL) (Aftermarket) (Pirate).md" size="4128768" sha1="246f44ef8ba7aa1c4f886e01c7b14b9878ece2ac" crc="17648ad2" />
+  </game>
+  <game name="01 - Games/Alex Kidd - The Lost Stars/~Prototypes and Betas">
+    <rom name="Alex Kidd - The Lost Stars (World) (Beta) (Aftermarket) (Pirate).md" size="4161536" sha1="4364d24964b0516fe7b91ffa4d7e63994b7554b8" crc="400e50e0" />
+  </game>
   <game name="01 - Games/Alex Kidd in the Enchanted Castle">
     <rom name="Alex Kidd - Cheongong Maseong (Korea).md" size="262144" sha1="aa9f686045fe83ee5f86640e5a711f80cad16b1e" crc="5b0678fb" />
     <rom name="Alex Kidd - Tenkuu Majou (Japan).md" size="262144" sha1="0bd83099edd3938a0f127ed399cb01046e36ac32" crc="8a5ed856" />
@@ -407,6 +416,9 @@
   </game>
   <game name="01 - Games/Alligator Game">
     <rom name="Alligator Game (World) (Aftermarket) (Unl).md" size="917504" sha1="3c3bb248395d03518dafc87b790048728b0900f4" crc="8bc5c540" />
+  </game>
+  <game name="01 - Games/Alone in the Dark/~Prototypes and Betas">
+    <rom name="Alone in the Dark (World) (Proto) (Aftermarket) (Pirate).md" size="15728640" sha1="321fab6e3c56e0d869a947eeda6dbf3dba26499b" crc="3ffa2e22" />
   </game>
   <game name="01 - Games/AlterEgo - Dreamwalker">
     <rom name="AlterEgo - Dreamwalker (World) (Evercade) (Aftermarket) (Unl).md" size="786432" sha1="69e31df6b594c7116f1e8e2e040949c997c2c503" crc="24bf6937" />
@@ -939,6 +951,10 @@
     <rom name="Ballz 3D - Fighting at its Ballziest (USA, Europe) (Beta 1).md" size="2097152" sha1="6cd87eb8b1b585778158c6ecf5faf16365924d33" crc="c89ad87e" />
     <rom name="Ballz 3D - Fighting at its Ballziest (USA, Europe) (Beta 2).md" size="2097152" sha1="b87044362a6fde38eedb3675b09b6c005c39c739" crc="d349ab90" />
   </game>
+  <game name="01 - Games/Bank Panic">
+    <rom name="Bank Panic (World) (NTSC) (Aftermarket) (Pirate).md" size="1116736" sha1="98cd15f46d9a5ab8367bdbcb110269afa774020f" crc="fa4da134" />
+    <rom name="Bank Panic (World) (PAL) (Aftermarket) (Pirate).md" size="1116736" sha1="29a8563475a6893afa0aaf0efabba394d531d8d9" crc="e32926bf" />
+  </game>
   <game name="01 - Games/Bao Long Tu - Violent Dragon Rabbit/~Prototypes and Betas">
     <rom name="Bao Long Tu - Violent Dragon Rabbit (World) (Proto) (Aftermarket) (Unl).md" size="253922" sha1="05cc6cc6fd9c0773ea11f668d3819be4a206dfaf" crc="e3521bb9" />
   </game>
@@ -992,6 +1008,9 @@
   </game>
   <game name="01 - Games/Batman - Revenge of the Joker">
     <rom name="Batman - Revenge of the Joker (USA).md" size="1048576" sha1="e780c949571e427cf1444e1e35efe33fc9500c81" crc="caa044a1" />
+  </game>
+  <game name="01 - Games/Batman - The Movie/~Prototypes and Betas">
+    <rom name="Batman - The Movie (World) (Proto) (Aftermarket) (Pirate).md" size="3801088" sha1="c4da323ba8943857bdda41cb9dac5075b65e8129" crc="5be32ca7" />
   </game>
   <game name="01 - Games/Batman - The Video Game">
     <rom name="Batman (Europe).md" size="524288" sha1="c7279c6d45e6533f9de14f65098c289b7534beb3" crc="61c60c35" />
@@ -1151,6 +1170,9 @@
   </game>
   <game name="01 - Games/BattleTech - A Game of Armored Combat">
     <rom name="BattleTech - A Game of Armored Combat (USA).md" size="2097152" sha1="ee22ae12053928b652f9b9f513499181b01c8429" crc="409e5d14" />
+  </game>
+  <game name="01 - Games/BattleTech - A Game of Armored Combat/~Prototypes and Betas">
+    <rom name="BattleTech - A Game of Armored Combat (USA) (Beta).md" size="2097152" sha1="79f93cc98d04bb0b1126f7d2fd42a477480fff2f" crc="d167fa81" />
   </game>
   <game name="01 - Games/Battlemaster">
     <rom name="Battlemaster (USA).md" size="524288" sha1="c27ad7070ec068cb2eb13a9e6bdfb3b70e55d4ad" crc="fd2b35e3" />
@@ -1349,6 +1371,8 @@
   <game name="01 - Games/Black Tiger MD">
     <rom name="Black Tiger MD (World) (v1.9.7) (Aftermarket) (Pirate).md" size="4194304" sha1="03d022c5430f43e0ff89eddd5df93aecc8c7ae1a" crc="ca39cdfd" />
     <rom name="Black Tiger MD (World) (v1.9.8) (Aftermarket) (Pirate).md" size="4194304" sha1="3ae9795b6b50f843a73827953f18b41ba155b80e" crc="bb873771" />
+    <rom name="Black Tiger MD (World) (v2.0) (Aftermarket) (Pirate).md" size="4194304" sha1="f3f00073ea2d4b12c50015c98f56a2565e135dc0" crc="711f73b7" />
+    <rom name="Black Tiger MD (World) (v2.0.1) (Aftermarket) (Pirate).md" size="4194304" sha1="a6f3158be13bdc2e9c77a2501fccc948e722cf47" crc="4268185b" />
   </game>
   <game name="01 - Games/Blades of Vengeance">
     <rom name="Blades of Vengeance (USA, Europe).md" size="1048576" sha1="11f342ec4be17dcf7a4a6a80649b6b5ff19940a5" crc="74c65a49" />
@@ -1378,6 +1402,9 @@
   <game name="01 - Games/Blue and Red - Fight The Robots!">
     <rom name="Blue and Red - Fight The Robots! (World) (v1.7) (NTSC) (Aftermarket) (Unl).md" size="2359296" sha1="71901ff9e04dffe532aed03d4c4134ce17dfbc48" crc="a3bef481" />
     <rom name="Blue and Red - Fight The Robots! (World) (v1.7) (PAL) (Aftermarket) (Unl).md" size="2359296" sha1="30707ca193c787780b1fa1654c5bf0028d3aa7b1" crc="ad07c1e9" />
+  </game>
+  <game name="01 - Games/Blues Brothers, The">
+    <rom name="Blues Brothers, The (World) (Aftermarket) (Pirate).md" size="4144736" sha1="ae4b90f2b5aad15b7d85b72a8046a6156a636df7" crc="4489e1fa" />
   </game>
   <game name="01 - Games/Body Count">
     <rom name="Body Count (Brazil) (En).md" size="1048576" sha1="d881a5281c619d3b80bc740a2783634818a8fc4c" crc="649607d1" />
@@ -1414,6 +1441,8 @@
     <rom name="Bonk's Adventure (World) (Aftermarket) (Pirate).md" size="4194304" sha1="3453e00c33b6aade4154ce1d992014ad3d3c3200" crc="013de422" />
     <rom name="Bonk's Adventure (World) (v1.1) (Aftermarket) (Pirate).md" size="4194304" sha1="a05fd0ea1f383d7dff4df252d3ddfc4bba32b72f" crc="1c11d32b" />
     <rom name="Bonk's Adventure (World) (v1.2) (Aftermarket) (Pirate).md" size="4194304" sha1="c67b71231cedcbc9da2900d6a6397bf4917cddec" crc="bd390709" />
+    <rom name="Bonk's Adventure (World) (v1.3) (Aftermarket) (Pirate).md" size="4194304" sha1="430e363edfdfcb5b8d9d5163c99efcdf6e12e730" crc="c2c462f0" />
+    <rom name="Bonk's Adventure (World) (v1.4) (Aftermarket) (Pirate).md" size="4194304" sha1="e36024face9484b1a485b2b94839eaa0d34a1313" crc="a082fbb0" />
   </game>
   <game name="01 - Games/Bonkers">
     <rom name="Bonkers (USA, Europe).md" size="1048576" sha1="938642252fdb1c5aedc785bce2ba383fc683c917" crc="d1e66017" />
@@ -1434,9 +1463,15 @@
     <rom name="Bottle Taps Race (USA) (Unl).md" size="88070" sha1="5f07f90d17dcd06a461969fd2c709867e392cefe" crc="0af12b94" />
     <rom name="Corrida de Tampinhas (Brazil) (Mega Drive 4).md" size="88070" sha1="cb33d78d4af5a2cee2cede6cce333462d34eff82" crc="b0f5fed3" />
   </game>
+  <game name="01 - Games/Boulder Dash">
+    <rom name="Boulder Dash (World) (Aftermarket) (Pirate).md" size="2097152" sha1="beea0ff35ec17f0c500695877b29a4a4befacff5" crc="f24009cf" />
+  </game>
   <game name="01 - Games/Boxing Legends of the Ring">
     <rom name="Boxing Legends of the Ring (USA).md" size="1048576" sha1="4004af082d0e917d6b05c137ab5cff55e11c12a9" crc="00f225ac" />
-    <rom name="Chavez II (Mexico).md" size="1048576" sha1="5df09bfd8523166d5ad514eaeaf4f4dc76a8a06d" crc="5bc0dbb8" />
+    <rom name="Chavez II (Mexico) (Es-MX).md" size="1048576" sha1="5df09bfd8523166d5ad514eaeaf4f4dc76a8a06d" crc="5bc0dbb8" />
+  </game>
+  <game name="01 - Games/Boxing Legends of the Ring/~Prototypes and Betas">
+    <rom name="Chavez II (Mexico) (Es-MX) (Beta).md" size="1048576" sha1="b9e2a93a0596dc5194b7c34c6900f8db8ee7bb82" crc="5d92fabf" />
   </game>
   <game name="01 - Games/Bram Stoker's Dracula">
     <rom name="Bram Stoker's Dracula (Europe).md" size="1048576" sha1="d1e2bb4febf973e3510118d2ea71b4c6594480a9" crc="9ba5a063" />
@@ -1843,6 +1878,9 @@
     <rom name="Cave Story - Doukutsu Monogatari (World) (Zh) (v0.8.8) (Aftermarket) (Unl).md" size="4194304" sha1="8ba5fdf8fd1470929bcf89fa107d94c310c1ac9d" crc="a342ab5e" />
     <rom name="Doukutsu Monogatari (World) (Ja) (v0.8.8) (Aftermarket) (Unl).md" size="4194304" sha1="98287e78fb5a709ec8629e4dbf4f3082f39c8394" crc="baa38769" />
   </game>
+  <game name="01 - Games/Caveman Panic">
+    <rom name="Caveman Panic (World) (v1.2) (Aftermarket) (Unl).md" size="393216" sha1="5f485a01844178e11c7bdc88ceea51d7c1a1b23e" crc="90675d09" />
+  </game>
   <game name="01 - Games/Cells &amp; Bombs">
     <rom name="Cells &amp; Bombs (World) (Aftermarket) (Unl).md" size="262144" sha1="28245e7596207b055e80929cc3a885a349f6ba6d" crc="ac40f726" />
   </game>
@@ -1866,6 +1904,9 @@
   <game name="01 - Games/Championship Bowling">
     <rom name="Boogie Woogie Bowling (Japan).md" size="524288" sha1="57599254461bf05ac0822c42e0bb223a68d4cd71" crc="ccf52828" />
     <rom name="Championship Bowling (USA).md" size="524288" sha1="ffb469106bc7f475cd89d717035a54cab149c818" crc="1bf92520" />
+  </game>
+  <game name="01 - Games/Championship Bowling/~Prototypes and Betas">
+    <rom name="Championship Bowling (USA) (Beta).md" size="524288" sha1="92cd61263026982c2ab5acfd173c9547affa737a" crc="07000277" />
   </game>
   <game name="01 - Games/Championship Pool">
     <rom name="Championship Pool (USA).md" size="1048576" sha1="443b96c518120078fb33f3ff9586a2b7ebc141c7" crc="253512cf" />
@@ -2083,6 +2124,9 @@
   </game>
   <game name="01 - Games/Chuck Rock/~Pirate">
     <rom name="Chuck Rock (China) (En) (Pirate).md" size="1048576" sha1="ab273f303efcfad6c758ad58d73116a29d8d1d6d" crc="60a2ee79" />
+  </game>
+  <game name="01 - Games/Circus Charlie">
+    <rom name="Circus Charlie (World) (v1.1) (Aftermarket) (Pirate).md" size="4186112" sha1="bbc751dfe474c73136ca9ace24017c0d411344e9" crc="fe5ea19c" />
   </game>
   <game name="01 - Games/Citadel of Chaos, The">
     <rom name="Citadel of Chaos, The (World) (En,Fr) (v2.0) (Aftermarket) (Unl).md" size="3807254" sha1="7b610cfdf1dad92689894c327d9397c10e3924a9" crc="48bf71e9" />
@@ -2499,6 +2543,10 @@
   <game name="01 - Games/Dan Marino's Power Play Football/~Prototypes and Betas">
     <rom name="Dan Marino's Power Play Football (USA) (Proto).md" size="2097152" sha1="8285d49093f183002bc760f5cdd4b256871862ab" crc="05fcb837" />
   </game>
+  <game name="01 - Games/Dance 2000">
+    <rom name="Dance 2000 Volumes 1 (World) (Aftermarket) (Unl).bin" size="2097152" sha1="f1d3b78acd2da699503e9fb0b44190e8d175d9f4" crc="558edc40" />
+    <rom name="Dance 2000 Volumes 4 (World) (Aftermarket) (Unl).bin" size="2097152" sha1="326a66cbea1033ecd78b821af66748dbb39d35e1" crc="f61ee354" />
+  </game>
   <game name="01 - Games/Dangerous Seed">
     <rom name="Dangerous Seed (Japan) (En).md" size="524288" sha1="32b2b1de0947fb713787020679efacffd29ec04e" crc="a2990031" />
   </game>
@@ -2620,9 +2668,15 @@
     <rom name="Midway Presents Arcade's Greatest Hits (Europe).md" size="524288" sha1="97e35e8fbe1546b9cf075ab75c8f790edcd9db93" crc="c0dce0e5" />
     <rom name="Williams Arcade's Greatest Hits (USA).md" size="524288" sha1="8c648318fdd54e2c75c44429a72c1c1a846e67cb" crc="d68e9c00" />
   </game>
+  <game name="01 - Games/Defender (Classic arcade port)/~Prototypes and Betas">
+    <rom name="Williams Arcade's Greatest Hits (USA) (Beta).md" size="524288" sha1="1a5f7e4b1d2503296c36c07da4f370dbcfd50db7" crc="4d8541b7" />
+  </game>
   <game name="01 - Games/Defender II - Stargate (Classic arcade port)">
     <rom name="Midway Presents Arcade's Greatest Hits (Europe).md" size="524288" sha1="97e35e8fbe1546b9cf075ab75c8f790edcd9db93" crc="c0dce0e5" />
     <rom name="Williams Arcade's Greatest Hits (USA).md" size="524288" sha1="8c648318fdd54e2c75c44429a72c1c1a846e67cb" crc="d68e9c00" />
+  </game>
+  <game name="01 - Games/Defender II - Stargate (Classic arcade port)/~Prototypes and Betas">
+    <rom name="Williams Arcade's Greatest Hits (USA) (Beta).md" size="524288" sha1="1a5f7e4b1d2503296c36c07da4f370dbcfd50db7" crc="4d8541b7" />
   </game>
   <game name="01 - Games/Deflektor">
     <rom name="Deflektor (World) (Aftermarket) (Unl).md" size="655360" sha1="b83f4a594bfdfb495e6e22adf31866b87e78547a" crc="36a58102" />
@@ -2999,6 +3053,9 @@
   <game name="01 - Games/ESPN Baseball Tonight">
     <rom name="ESPN Baseball Tonight (USA).md" size="2097152" sha1="8353eb5ccf4fe6676465eb2619b8ecb594191e0a" crc="96d8440c" />
   </game>
+  <game name="01 - Games/ESPN Baseball Tonight/~Prototypes and Betas">
+    <rom name="ESPN Baseball Tonight (USA) (Beta).md" size="2097152" sha1="a32e36317b2bde61dfc531fa68bc2e3dadadcf5b" crc="4167af80" />
+  </game>
   <game name="01 - Games/ESPN National Hockey Night">
     <rom name="ESPN National Hockey Night (USA).md" size="2097152" sha1="cb312d6617574f5b9cccd56a83a0a45b734671ed" crc="401dc618" />
   </game>
@@ -3053,7 +3110,8 @@
   </game>
   <game name="01 - Games/Earthworm Jim 2/~Prototypes and Betas">
     <rom name="Earthworm Jim 2 (Europe) (Beta).md" size="3145728" sha1="f2f1b0c79c972e83b9ec67cbb41007434c02aad9" crc="f92a931d" />
-    <rom name="Earthworm Jim 2 (USA) (Beta).md" size="3145728" sha1="f698549c35265ebbc12a5ea8a7a3a5645e938e0c" crc="69e4b38e" />
+    <rom name="Earthworm Jim 2 (USA) (Beta 1).md" size="3145728" sha1="f698549c35265ebbc12a5ea8a7a3a5645e938e0c" crc="69e4b38e" />
+    <rom name="Earthworm Jim 2 (USA) (Beta 2).md" size="3145728" sha1="36ba910570be81703ff2c8bb913a2245b6c5275d" crc="930277de" />
   </game>
   <game name="01 - Games/Earthworm Jim">
     <rom name="Earthworm Jim (Europe).md" size="3145728" sha1="d5dc11009e3a5cc2381dd2a75cb81ce2e7428342" crc="1c07b337" />
@@ -3116,6 +3174,9 @@
   </game>
   <game name="01 - Games/Elitserien 96">
     <rom name="Elitserien 96 (Sweden).md" size="2097152" sha1="085fb8e6f0d2ff0f399de5c57eb13d9c9325dbae" crc="9821d0a3" />
+  </game>
+  <game name="01 - Games/Elvira - The Arcade Game/~Prototypes and Betas">
+    <rom name="Elvira - The Arcade Game (World) (En,Fr,De,Es,It) (Proto) (Aftermarket) (Pirate).md" size="4063232" sha1="e7f4007d84413b4d26c1186581eb1ab1ea6e3964" crc="4f33d9ce" />
   </game>
   <game name="01 - Games/Enryuu Seiken Xiao-Mei">
     <rom name="Enryuu Seiken Xiao-Mei (Japan) (Aftermarket) (Unl).md" size="4194304" sha1="79e3f129b1b3d09ebdce9fe210ff01160cffec7d" crc="d7dd3791" />
@@ -3796,6 +3857,11 @@
   <game name="01 - Games/Flashback - The Quest for Identity/~Prototypes and Betas">
     <rom name="Flashback (Europe) (En,Fr) (Beta).md" size="2097152" sha1="3c0b25e090d0c1167714e1a7346a289ffb808b49" crc="82095cb6" />
   </game>
+  <game name="01 - Games/Flashgal">
+    <rom name="Flashgal (World) (Aftermarket) (Pirate).md" size="2097152" sha1="9da0167755171ceb48c0f6803e0c258db58039e8" crc="1b672315" />
+    <rom name="Flashgal (World) (v1.1) (Aftermarket) (Pirate).md" size="2097152" sha1="8a0ea4c3d96e6642466c424a12c55c8d6cbd7795" crc="5d3106c9" />
+    <rom name="Flashgal (World) (v1.2) (Aftermarket) (Pirate).md" size="2097152" sha1="ad0d84bad2ceefda8a8868e534fe4bbe09854071" crc="4419d008" />
+  </game>
   <game name="01 - Games/Flicky">
     <rom name="Flicky (USA, Europe).md" size="131072" sha1="83d8bbf0a9b38c42a0bf492d105cc3abe9644a96" crc="4291c8ab" />
     <rom name="Game no Kanzume Otokuyou (Japan) (Sega Channel).md" size="3145728" sha1="31c66bd13abf4ae8271c09ec5286a0ee0289dbbc" crc="cdad7e6b" />
@@ -3893,6 +3959,9 @@
   <game name="01 - Games/Forrest Gump - A Life in Motion">
     <rom name="Forrest Gump - A Life in Motion (World) (Aftermarket) (Unl).md" size="524288" sha1="a4ddffe5df1032f38ab84ae2d3414a15578eedf7" crc="1d113636" />
     <rom name="Forrest Gump - A Life in Motion (World) (v1.4) (Aftermarket) (Unl).md" size="524288" sha1="7cc8efdee767158e349f765d068572610ac630d3" crc="ad41af1c" />
+  </game>
+  <game name="01 - Games/Fort Apocalypse">
+    <rom name="Fort Apocalypse (World) (PAL) (Aftermarket) (Pirate).md" size="1048576" sha1="15d20430f70bf814a33fe28be378fad69e96e1a0" crc="d54446fc" />
   </game>
   <game name="01 - Games/Foxy Land">
     <rom name="Foxy Land (World) (Digital) (Aftermarket) (Unl).md" size="3014656" sha1="bf550fb78337f2b2b3c866a4ee53c325d968db5a" crc="ba322eee" />
@@ -3999,6 +4068,10 @@
   </game>
   <game name="01 - Games/Game no Kanzume Otokuyou">
     <rom name="Game no Kanzume Otokuyou (Japan) (Sega Channel).md" size="3145728" sha1="31c66bd13abf4ae8271c09ec5286a0ee0289dbbc" crc="cdad7e6b" />
+  </game>
+  <game name="01 - Games/Gaplus + Galaga 3">
+    <rom name="Gaplus + Galaga 3 (World) (Aftermarket) (Pirate).md" size="8126464" sha1="9a8502fb13096580adb03dae283ca5d26d49ff77" crc="e69a0151" />
+    <rom name="Gaplus + Galaga 3 (World) (v1.1) (Aftermarket) (Pirate).md" size="8126464" sha1="cbe7ed913e29052c59e4209076dbbcbee7fc6131" crc="1a4b6cb1" />
   </game>
   <game name="01 - Games/Garfield - Caught in the Act">
     <rom name="Garfield - Caught in the Act (USA, Europe).md" size="2097152" sha1="9fff7dea16c4d0e6c9d6dbaade20c7048bb485ec" crc="f0ff078e" />
@@ -4170,6 +4243,7 @@
     <rom name="Ghosts'n Goblins MD (World) (Proto 4) (Aftermarket) (Pirate).md" size="4194304" sha1="a7028c1a3387799275ee5ea0c5d808c93d507850" crc="07769963" />
     <rom name="Ghosts'n Goblins MD (World) (Proto 5) (Aftermarket) (Pirate).md" size="4194304" sha1="c161ae325d2a89ca9c338b8312aff6745e50efd7" crc="89a93b85" />
     <rom name="Ghosts'n Goblins MD (World) (Proto 6) (Aftermarket) (Pirate).md" size="4194304" sha1="dc2f9719e6f9b901363dc6a54c60c9bd08bf98e0" crc="0660eb9e" />
+    <rom name="Ghosts'n Goblins MD (World) (Proto 7) (Aftermarket) (Pirate).md" size="4194304" sha1="a1a55d776e6fa06b21419cbde57cf5e26d1b94da" crc="6bffec1d" />
   </game>
   <game name="01 - Games/Ghouls'n Ghosts">
     <rom name="Daimakaimura (Japan).md" size="655360" sha1="a08a5764dc8651d31ef72466028cfb87fb6dd166" crc="5659f379" />
@@ -4846,6 +4920,11 @@
   <game name="01 - Games/Guerra dos Monstros">
     <rom name="Guerra dos Monstros (Brazil) (Mega Drive 4).md" size="156588" sha1="6ae7639c506ad457dbeed970c5b88bd963426799" crc="38f51f5a" />
   </game>
+  <game name="01 - Games/Gun.Smoke MD/~Prototypes and Betas">
+    <rom name="Gun.Smoke MD (World) (Proto 1) (Aftermarket) (Pirate).md" size="4063232" sha1="07ff39ea8b992ae87f5c04ac5399aec57f8cd157" crc="d6f7f72d" />
+    <rom name="Gun.Smoke MD (World) (Proto 2) (Aftermarket) (Pirate).md" size="4063232" sha1="9730941e4d9ba8f3f572f9d333f26f053559d2a7" crc="8652e1e3" />
+    <rom name="Gun.Smoke MD (World) (Proto 3) (Aftermarket) (Pirate).md" size="4194304" sha1="a6b5b9a92af2da45c9cb55ee6b9ea5c1ff104bac" crc="c7ad35ee" />
+  </game>
   <game name="01 - Games/GunSlugs">
     <rom name="GunSlugs (World) (Aftermarket) (Unl).md" size="1048576" sha1="1cbb8d706db9a1edbb003b8ef2b11c04ddeb4917" crc="727563a2" />
     <rom name="GunSlugs (World) (Digital) (Aftermarket) (Unl).md" size="4194304" sha1="15a4b1bd1ff0c3e2bfbbc90cf1eae597baff5054" crc="7697d655" />
@@ -4989,6 +5068,9 @@
   </game>
   <game name="01 - Games/Headship MD - With Lasers">
     <rom name="Headship MD - With Lasers (World) (Aftermarket) (Unl).md" size="722176" sha1="4a57b920aa162317fe3531361049520c6e04a24e" crc="f72f3705" />
+  </game>
+  <game name="01 - Games/Heavy Metal/~Prototypes and Betas">
+    <rom name="Heavy Metal (World) (Proto) (Aftermarket) (Pirate).md" size="4194304" sha1="44b5f7683cbf096815b4dab89c7fabac29e52c11" crc="f88a1cb2" />
   </game>
   <game name="01 - Games/Heavy Nova">
     <rom name="Heavy Nova (USA).md" size="1048576" sha1="f5bda60615c7436a40b5a31a726099583ed85413" crc="f6b6a9d8" />
@@ -5232,6 +5314,13 @@
     <rom name="Iron Man (World) (Aftermarket) (Unl).md" size="917504" sha1="9ed5d4571e37fe4401b376c40ecfdd80db19ef99" crc="d9117899" />
     <rom name="Iron Man (World) (v1.01) (Aftermarket) (Unl).md" size="917504" sha1="5bca280816c5988f9349b70633ba8adbf707858b" crc="5fd1cf02" />
   </game>
+  <game name="01 - Games/Iron Sector">
+    <rom name="Iron Sector (World) (Aftermarket) (Unl).md" size="524288" sha1="6c6d99a8eb3347677d8c040f00bca24ab0e47db4" crc="c2b8c06f" />
+    <rom name="Iron Sector (World) (v1.1) (Aftermarket) (Unl).md" size="1048576" sha1="6d63b37b94c1f7da267cb3d9b13395683fd4908e" crc="1c5d8822" />
+    <rom name="Iron Sector (World) (v1.4) (Aftermarket) (Unl).md" size="1048576" sha1="7d059c25dbc6b73a95680b7d5c0401ba14737215" crc="9983a894" />
+    <rom name="Iron Sector (World) (v1.4.5b) (Aftermarket) (Unl).md" size="2097152" sha1="20db61e20a0653b127fb57c47de6d0481314f741" crc="e44e0762" />
+    <rom name="Iron Sector (World) (v1.4.5c) (Aftermarket) (Unl).md" size="2097152" sha1="6dd8fbe952b84698bf41389c603074b2cbe36428" crc="d58e6215" />
+  </game>
   <game name="01 - Games/Ishido - The Way of Stones">
     <rom name="Ishido - The Way of Stones (USA) (Unl).md" size="131072" sha1="3bd159e323d86e69031bf1ee9febeb6f9bb078d4" crc="b1de7d5e" />
   </game>
@@ -5242,7 +5331,8 @@
     <rom name="It Came from the Desert (USA) (Proto).md" size="524288" sha1="245816c9744552856fc2745253db7b37ce9d9251" crc="25afb4f7" />
   </game>
   <game name="01 - Games/Itchy &amp; Scratchy Game, The/~Prototypes and Betas">
-    <rom name="Itchy &amp; Scratchy Game, The (USA) (Proto).md" size="1048576" sha1="860d9bd7501d59da8304ab284b385afa4def13a0" crc="81b7725d" />
+    <rom name="Itchy &amp; Scratchy Game, The (USA) (Proto 1).md" size="1048576" sha1="7891c61f293c3f8b98a03b36986cf50314e0eff0" crc="4428c424" />
+    <rom name="Itchy &amp; Scratchy Game, The (USA) (Proto 2).md" size="1048576" sha1="860d9bd7501d59da8304ab284b385afa4def13a0" crc="81b7725d" />
   </game>
   <game name="01 - Games/Ivanhoe/~Prototypes and Betas">
     <rom name="Ivanhoe (World) (Proto) (Aftermarket) (Unl).md" size="1703936" sha1="e0e71ba9e8dd4efed81fa4020b9fdbd5e4f6bb13" crc="fd9ff851" />
@@ -5415,6 +5505,9 @@
     <rom name="Midway Presents Arcade's Greatest Hits (Europe).md" size="524288" sha1="97e35e8fbe1546b9cf075ab75c8f790edcd9db93" crc="c0dce0e5" />
     <rom name="Williams Arcade's Greatest Hits (USA).md" size="524288" sha1="8c648318fdd54e2c75c44429a72c1c1a846e67cb" crc="d68e9c00" />
   </game>
+  <game name="01 - Games/Joust (Classic arcade port)/~Prototypes and Betas">
+    <rom name="Williams Arcade's Greatest Hits (USA) (Beta).md" size="524288" sha1="1a5f7e4b1d2503296c36c07da4f370dbcfd50db7" crc="4d8541b7" />
+  </game>
   <game name="01 - Games/Judge Dredd">
     <rom name="Judge Dredd (World).md" size="2097152" sha1="6553b4eabcba9d2823cbffd08554408a9f1067c9" crc="ea342ed8" />
   </game>
@@ -5476,6 +5569,10 @@
   <game name="01 - Games/Ka-Ge-Ki - Fists of Steel">
     <rom name="Ka-Ge-Ki (Japan).md" size="1048576" sha1="9424e8b759609004748dd6cd4779f917211264ae" crc="391866a1" />
     <rom name="Ka-Ge-Ki - Fists of Steel (USA).md" size="1048576" sha1="893b1bae5242f25494b6de64a861b1aa1dc6cf14" crc="effc0fa6" />
+  </game>
+  <game name="01 - Games/Karnov">
+    <rom name="Karnov (World) (Aftermarket) (Pirate).md" size="4063232" sha1="778df305d1e7c992a4fa6f3c517cbe7df845bfba" crc="0e0758d9" />
+    <rom name="Karnov (World) (v1.0a) (Aftermarket) (Pirate).md" size="4063232" sha1="32860e561e277e98e9be36245d1f7b881e10e3ac" crc="89f63c6b" />
   </game>
   <game name="01 - Games/Kawasaki Superbike Challenge">
     <rom name="Kawasaki Superbike Challenge (USA, Europe).md" size="1048576" sha1="fa7e07bbab70a7b5c32a0f2713494b2c10ce8e1e" crc="631cc8e9" />
@@ -5916,7 +6013,8 @@
     <rom name="Lion King, The (World) (MD+).md" size="4194304" sha1="3097b338544f60dcf507985cd21db365075cda36" crc="9a67a2b8" />
   </game>
   <game name="01 - Games/Lion King, The/~Prototypes and Betas">
-    <rom name="Lion King, The (World) (Beta).md" size="3145728" sha1="3ab9e47923a0962615ed93209d1fcaf0e1fdf4f6" crc="4381eab2" />
+    <rom name="Lion King, The (World) (Beta 1).md" size="3145728" sha1="3ab9e47923a0962615ed93209d1fcaf0e1fdf4f6" crc="4381eab2" />
+    <rom name="Lion King, The (World) (Beta 2).md" size="3145728" sha1="4d10e9a41f9c02be91e5c70a6e0326c67414ea36" crc="db43ee9d" />
   </game>
   <game name="01 - Games/Little Medusa">
     <rom name="Little Medusa (World) (Aftermarket) (Unl).md" size="2097152" sha1="6d7bbb1bbd64ba0373b1e5788231fdde13f365e4" crc="cbf43975" />
@@ -8626,6 +8724,9 @@
   <game name="01 - Games/Mega Pang/~Prototypes and Betas">
     <rom name="Mega Pang (World) (Proto) (Aftermarket) (Unl).md" size="1441792" sha1="b1842ca68a59e5a21105e7f1d7881e5672782a18" crc="540e06ad" />
   </game>
+  <game name="01 - Games/Mega Pinball Fantasies">
+    <rom name="Mega Pinball Fantasies (World) (v0.99B) (Aftermarket) (Unl).md" size="5242880" sha1="f13e93304a3e7607c0aea5d098b32f3742b39dde" crc="1a6d4de4" />
+  </game>
   <game name="01 - Games/Mega Platform Countdown">
     <rom name="Mega Platform Countdown (World) (Aftermarket) (Unl).md" size="393216" sha1="650a0149b927107e15b62c9b4257992b7494abf3" crc="259ca10f" />
   </game>
@@ -8649,6 +8750,9 @@
   <game name="01 - Games/Mega Slow Mole/~Prototypes and Betas">
     <rom name="Mega Slow Mole (World) (Beta 1) (Aftermarket) (Unl).md" size="1966080" sha1="55cdfef8a2ccc00eefa3fced17234f942f4e3460" crc="f4ce72ad" />
     <rom name="Mega Slow Mole (World) (Beta 2) (Aftermarket) (Unl).md" size="1966080" sha1="5c966233a5ff7dd7bfc30737e3a3bda145f0107b" crc="72f504b7" />
+  </game>
+  <game name="01 - Games/Mega Tetris/~Prototypes and Betas">
+    <rom name="Mega Tetris (World) (Proto) (Aftermarket) (Unl).md" size="1441792" sha1="3a16846a2404cd4025dbbfd8e39f51123f8ea95e" crc="8d647d1f" />
   </game>
   <game name="01 - Games/Mega Turrican">
     <rom name="Mega Turrican (Europe).md" size="1048576" sha1="00ad2cf231bedbd373253b169e170e8b0db4c86a" crc="b1d15d0f" />
@@ -9052,7 +9156,8 @@
     <rom name="Mikie (World) (v1.1) (Aftermarket) (Pirate).md" size="4194304" sha1="2cb5c47ed973331c9b4a61297799bfb39a5e5442" crc="6d542544" />
   </game>
   <game name="01 - Games/MinTee Golf MD">
-    <rom name="MinTee Golf MD (World) (v1.4.4) (Aftermarket) (Unl).md" size="524288" sha1="452c40d53334c9ecc77886cfe5f132b2886bb15d" crc="6f27e1c8" />
+    <rom name="MinTee Golf MD (World) (v1.4.4) (Aftermarket) (Pirate).md" size="524288" sha1="452c40d53334c9ecc77886cfe5f132b2886bb15d" crc="6f27e1c8" />
+    <rom name="MinTee Golf MD (World) (v1.5) (Aftermarket) (Pirate).md" size="524288" sha1="d6fe764ef15a45993ef3554365d5cc48760e74d3" crc="667629ff" />
   </game>
   <game name="01 - Games/Miner Mole/~Prototypes and Betas">
     <rom name="Miner Mole (World) (Proto) (Aftermarket) (Unl).md" size="3801088" sha1="c71dd63a7109158396f64a7ed083889dde015b6b" crc="d5db4972" />
@@ -9067,6 +9172,9 @@
   <game name="01 - Games/Minnesota Fats - Pool Legend">
     <rom name="Minnesota Fats - Pool Legend (USA).md" size="1048576" sha1="cf3086b664312d03c749f5439f1bdc6785f035cc" crc="38174f40" />
   </game>
+  <game name="01 - Games/Minnesota Fats - Pool Legend/~Prototypes and Betas">
+    <rom name="Minnesota Fats - The Pool Master (USA) (Beta).md" size="1048576" sha1="bce1b419ed71b824c3dabdefd1a8edeaabf51150" crc="fc9f2847" />
+  </game>
   <game name="01 - Games/Miracle Piano Teaching System, The">
     <rom name="Miracle Piano Teaching System, The (USA).md" size="524288" sha1="5141cb7cc03bc087c17cc663ea3cd889e6faa16c" crc="a719542e" />
   </game>
@@ -9079,6 +9187,10 @@
   </game>
   <game name="01 - Games/Mission - Cleanup">
     <rom name="Mission - Cleanup (World) (Aftermarket) (Unl).md" size="393216" sha1="a8499d2517b1499ba71adbff482bf572aa518921" crc="e83fc03c" />
+  </game>
+  <game name="01 - Games/Moktar + Titus the Fox">
+    <rom name="Moktar + Titus the Fox (World) (Aftermarket) (Pirate).md" size="4194304" sha1="9fcc5426ff9b54f72b391c79b148f4d35c8d65d1" crc="9ffb9347" />
+    <rom name="Moktar + Titus the Fox (World) (v1.1) (Aftermarket) (Pirate).md" size="4194304" sha1="d7956252b31d1679df5ef6ef2d697ae8e71ac334" crc="881bcfe7" />
   </game>
   <game name="01 - Games/Monopoly">
     <rom name="Monopoly (USA).md" size="524288" sha1="8ff34d2557270f91e2032cba100cd65eb51129ca" crc="c10268da" />
@@ -9192,7 +9304,8 @@
     <rom name="Mortal Kombat 3 (China) (En) (Pirate).md" size="4194304" sha1="46f86181857a2da0ee3114e36bbf91afef476295" crc="92528ab9" />
   </game>
   <game name="01 - Games/Mortal Kombat 3/~Prototypes and Betas">
-    <rom name="Mortal Kombat 3 (USA) (Beta).md" size="4194304" sha1="e220766fefc1dacd052724bd705a6ceade12059e" crc="7ab140e1" />
+    <rom name="Mortal Kombat 3 (USA) (Beta 1).md" size="4194304" sha1="1c5e98a588f1264b8ccfe9caae9e59c094f9e61c" crc="65714a21" />
+    <rom name="Mortal Kombat 3 (USA) (Beta 2).md" size="4194304" sha1="e220766fefc1dacd052724bd705a6ceade12059e" crc="7ab140e1" />
   </game>
   <game name="01 - Games/Mortal Kombat II">
     <rom name="Mortal Kombat II (World).md" size="3145728" sha1="af6d2db16f2b76940ff5a9738f1e00c4e7ea485e" crc="a9e013d8" />
@@ -9319,6 +9432,9 @@
     <rom name="9-TheTomb_Critical.wav" size="268580" sha1="4057a78d1138d77766c6141c853179240611cbaa" crc="05a4ff17" />
     <rom name="Mortal Kombat II Unlimited (World) (MD+) [n].cue" size="3597" sha1="78032c4743276da99d2a12fec6d16ef839f25c23" crc="f14a2b00" />
     <rom name="Mortal Kombat II Unlimited (World) (MD+) [n].md" size="4194304" sha1="1f8efd647f255bd4382992de2439065e467cadc2" crc="cac10bb5" />
+  </game>
+  <game name="01 - Games/Mortal Kombat II/~Prototypes and Betas">
+    <rom name="Mortal Kombat II (World) (Beta).md" size="3145728" sha1="5c4abc6c00f4d2ac79b357893749d7551c8a7ab5" crc="55b36aa5" />
   </game>
   <game name="01 - Games/Mortal Kombat">
     <rom name="Mortal Kombat (World).md" size="2097152" sha1="c098bf38ddd755ab7caa4612d025be2039009eb2" crc="1aa3a207" />
@@ -9701,6 +9817,7 @@
   <game name="01 - Games/Neo Glide">
     <rom name="Neo Glide (World) (v1.01) (Aftermarket) (Unl).md" size="1572864" sha1="79d641c519eadb89c5d64589fc05ec98c254f6a8" crc="b46467b1" />
     <rom name="Neo Glide (World) (v1.1) (Aftermarket) (Unl).md" size="1572864" sha1="ed98469b93269b50ba45be8008147e4e0afeda7c" crc="1df24bd0" />
+    <rom name="Neo Glide (World) (v2.1) (Aftermarket) (Unl).md" size="2490368" sha1="21c4d3d1d60e80692d5519771cf9732cd7a17486" crc="a5e89c9d" />
   </game>
   <game name="01 - Games/New 3D Golf Simulation - Devil's Course">
     <rom name="New 3D Golf Simulation - Devil's Course (Japan).md" size="1572864" sha1="4509c10ab263175c605111c72c6c63c57321046a" crc="bd090c67" />
@@ -9950,6 +10067,11 @@
   <game name="01 - Games/Ordinary Gerbil">
     <rom name="Ordinary Gerbil (World) (Aftermarket) (Unl).md" size="131072" sha1="69dd4f5cef216b274fb5045cc4fd2ef5e7e1bc74" crc="d77ac26e" />
   </game>
+  <game name="01 - Games/Oscillation">
+    <rom name="Oscillation (World) (Aftermarket) (Unl).md" size="1835008" sha1="2967a81bd7d515460ab0ee0796558246773b2a6e" crc="299f91a0" />
+    <rom name="Oscillation (World) (v1.1) (Aftermarket) (Unl).md" size="1835008" sha1="4fe4de5e1a4a61b5b54badf5ac8b77e67014e1f0" crc="409f6c3a" />
+    <rom name="Oscillation (World) (v1.2) (Aftermarket) (Unl).md" size="1835008" sha1="585dfa3615bc79bbd606fca087397d8d36e3a6ef" crc="148dbafb" />
+  </game>
   <game name="01 - Games/Osomatsu-kun Hachamecha Gekijou">
     <rom name="Osomatsu-kun Hachamecha Gekijou (Japan).md" size="262144" sha1="bf82cb1c4d2144bd0e0d45629f346988cc4cc5b2" crc="2453350c" />
   </game>
@@ -10145,8 +10267,14 @@
     <rom name="Pac-Attack (USA).md" size="1048576" sha1="c541dadc944882bcd3defe7fde9d5cebafe969ba" crc="79587507" />
     <rom name="Pac-Panic (Europe).md" size="1048576" sha1="d12be8da7d72f62a9e1d0e744c75f247f9f0c177" crc="ebd6d5ba" />
   </game>
+  <game name="01 - Games/Pac-Attack/~Prototypes and Betas">
+    <rom name="Pac-Attack (USA) (Beta).md" size="262144" sha1="577f85fade0ff87e7c8faea7d9cddd1383653717" crc="a00b4a02" />
+  </game>
   <game name="01 - Games/Pac-Junior (Pac-Man 2 bonus game)">
     <rom name="Pac-Man 2 - The New Adventures (USA).md" size="2097152" sha1="9ed27068b00345d04d9dd1052ba0606c172e0090" crc="fe7a7ed1" />
+  </game>
+  <game name="01 - Games/Pac-Land">
+    <rom name="Pac-Land (World) (Aftermarket) (Pirate).md" size="4194304" sha1="7ccb5e4fbbd0537ffa1cc13e2709f859db05cfb9" crc="61462a50" />
   </game>
   <game name="01 - Games/Pac-Man (Classic arcade port)">
     <rom name="Pac-Man 2 - The New Adventures (USA).md" size="2097152" sha1="9ed27068b00345d04d9dd1052ba0606c172e0090" crc="fe7a7ed1" />
@@ -10195,7 +10323,8 @@
     <rom name="Pandora's Palace (World) (v1.05) (Aftermarket) (Pirate).md" size="4194304" sha1="7f45c8ddcddd0b3ea3dc6358e8e1b3f3e87e4444" crc="a1933f4e" />
   </game>
   <game name="01 - Games/Pang">
-    <rom name="Pang (World) (Aftermarket) (Pirate).md" size="3909708" sha1="cf877e4200ec4b0226ce4db53e8710c4842edf76" crc="2022a547" />
+    <rom name="Pang (World) (davidsgame) (Aftermarket) (Pirate).md" size="1310720" sha1="08b60ea76938c85c5194faef737104ba1a0806d6" crc="2d816dcb" />
+    <rom name="Pang (World) (mlouvet) (Aftermarket) (Pirate).md" size="3909708" sha1="cf877e4200ec4b0226ce4db53e8710c4842edf76" crc="2022a547" />
   </game>
   <game name="01 - Games/Panorama Cotton">
     <rom name="Panorama Cotton (Japan).md" size="2621440" sha1="63d9b71cfe0b7aaa6913ae06c1f2547d6d2aae5c" crc="9e57d92e" />
@@ -10592,6 +10721,9 @@
   <game name="01 - Games/Pikachu II - Pocket Monster II">
     <rom name="Pikachu II - Pocket Monster II (Taiwan) (En) (Unl).md" size="2097152" sha1="dae100dfaee1b5b7816731cb2f43bcda3da273b7" crc="30f7031f" />
   </game>
+  <game name="01 - Games/Pinball Dreams/~Prototypes and Betas">
+    <rom name="Pinball Dreams (Europe) (Proto).md" size="1048576" sha1="1a1d7a5abca6c5a9437440af3b7d0fb140e462e2" crc="925cac21" />
+  </game>
   <game name="01 - Games/Pink Goes to Hollywood">
     <rom name="Pink Goes to Hollywood (USA, Europe).md" size="1048576" sha1="fc63d2a2a723f60f2141bc50bd94acef74ba9ab3" crc="b5804771" />
   </game>
@@ -10718,6 +10850,12 @@
     <rom name="Prehistoric Isle MD (World) (v0.9) (4MB) (Aftermarket) (Pirate).md" size="4194304" sha1="464ed7e3b2ac2af4a520365258a17e69d69feefb" crc="cd0e459a" />
     <rom name="Prehistoric Isle MD (World) (v0.9) (5MB) (Aftermarket) (Pirate).md" size="5242880" sha1="27b6759a7b0c8693a583b68c5757a9f2a5e2b62d" crc="4fa9bdc0" />
     <rom name="Prehistoric Isle MD (World) (v0.9) (7MB) (Aftermarket) (Pirate).md" size="7340032" sha1="3ab6d03ca5d01a682fd76dd0f2ed602379188d23" crc="87a35665" />
+    <rom name="Prehistoric Isle MD (World) (v0.91) (4MB) (Aftermarket) (Pirate).md" size="4194304" sha1="ff280b9dd4b527e454f1a295419f3a21a18cb9d4" crc="4cfead6c" />
+    <rom name="Prehistoric Isle MD (World) (v0.91) (5MB) (Aftermarket) (Pirate).md" size="5242880" sha1="24c01647d6b8e46ce7b51df54c1aab259b62fa4e" crc="357fcf6d" />
+    <rom name="Prehistoric Isle MD (World) (v0.91) (7MB) (Aftermarket) (Pirate).md" size="7340032" sha1="07ca7bf9468717ed917bfd4b0716860db43aa0d2" crc="d6d028e4" />
+  </game>
+  <game name="01 - Games/Prehistorik">
+    <rom name="Prehistorik (World) (v1.1) (Aftermarket) (Pirate).md" size="3310784" sha1="d6b1aa51521fdb3d812d22c06084ce8739d85a64" crc="8a8d315b" />
   </game>
   <game name="01 - Games/Premier Manager 97">
     <rom name="Premier Manager 97 (Europe).md" size="1048576" sha1="e2df3b48170e1a7bde46af2adbf939803e267e13" crc="fccbf69b" />
@@ -10801,6 +10939,7 @@
     <rom name="Psycho Soldier MD (World) (Proto 1) (Aftermarket) (Pirate).md" size="4063232" sha1="8f34e2012127d2791ad866e8c070ff893f73978e" crc="96a62998" />
     <rom name="Psycho Soldier MD (World) (Proto 2) (Aftermarket) (Pirate).md" size="4194304" sha1="f674c056057164248f8f2d77b573d101911517cb" crc="1bbb2384" />
     <rom name="Psycho Soldier MD (World) (Proto 3) (Aftermarket) (Pirate).md" size="4194304" sha1="c650b3afd14016ea2125c1ef039fabc6eb4833eb" crc="4f05b044" />
+    <rom name="Psycho Soldier MD (World) (Proto 4) (Aftermarket) (Pirate).md" size="4194304" sha1="98367183a4b26620f19064ff2362b1a73a0eeefb" crc="78493c3d" />
   </game>
   <game name="01 - Games/Puggsy">
     <rom name="Puggsy (Europe).md" size="1048576" sha1="89a347f35c4d0d364c284f2f32f708d0378b8735" crc="5d5c9ade" />
@@ -11207,6 +11346,9 @@
     <rom name="Rainbow Islands Extra (Japan) (En) (MD+).cue" size="1397" sha1="70cca2269fffbcf2a7781dc39882b6b97c63eeb8" crc="21251898" />
     <rom name="Rainbow Islands Extra (Japan) (En) (MD+).md" size="1048576" sha1="59203ddd3cbcf212b41db5bc2122be1b5d14287f" crc="886655e1" />
   </game>
+  <game name="01 - Games/Rally-X">
+    <rom name="Rally-X (World) (Aftermarket) (Pirate).md" size="2097152" sha1="ddbbb65ac82ff715dc91a1c5249d4576d5151522" crc="7b724f30" />
+  </game>
   <game name="01 - Games/Rambo III">
     <rom name="Rambo III (Japan, USA) (En,Ja).md" size="262144" sha1="ece53156a43fe14597a44f36a4e65e13cfc6d9d5" crc="2232f03d" />
     <rom name="Rambo III (USA, Europe, Korea) (En,Ja) (Rev A).md" size="262144" sha1="e337e618653830f84c77789e81724c5fc69888be" crc="4d47a647" />
@@ -11546,6 +11688,9 @@
     <rom name="Midway Presents Arcade's Greatest Hits (Europe).md" size="524288" sha1="97e35e8fbe1546b9cf075ab75c8f790edcd9db93" crc="c0dce0e5" />
     <rom name="Williams Arcade's Greatest Hits (USA).md" size="524288" sha1="8c648318fdd54e2c75c44429a72c1c1a846e67cb" crc="d68e9c00" />
   </game>
+  <game name="01 - Games/Robotron 2084 (Classic arcade port)/~Prototypes and Betas">
+    <rom name="Williams Arcade's Greatest Hits (USA) (Beta).md" size="524288" sha1="1a5f7e4b1d2503296c36c07da4f370dbcfd50db7" crc="4d8541b7" />
+  </game>
   <game name="01 - Games/Rock n' Roll Racing">
     <rom name="Rock 'n' Roll Racing (Europe).md" size="1048576" sha1="c4d84425c007711f006a67d6577fd90f421605e5" crc="bc5a0562" />
     <rom name="Rock n' Roll Racing (USA).md" size="1048576" sha1="9793572b6d64c85c1add0721c3be388ac18777d6" crc="6abab577" />
@@ -11594,6 +11739,7 @@
   </game>
   <game name="01 - Games/Rockman X3">
     <rom name="Rockman X3 (Taiwan) (En) (Unl).md" size="2097152" sha1="37024d0088fab1d76c082014663c58921cdf33df" crc="3ee639f0" />
+    <rom name="Rockman X3 (World) (Raw) (Original 1990s) (Aftermarket) (Unl).bin" size="2097152" sha1="808d29751b572ada0780dc35d587d99c08ba95b0" crc="188da9f0" />
   </game>
   <game name="01 - Games/Roger Clemens' MVP Baseball">
     <rom name="Roger Clemens' MVP Baseball (USA).md" size="1048576" sha1="10b4be6f7e8046ec527ea487ce5f2678990e92c6" crc="83699e34" />
@@ -11654,6 +11800,9 @@
     <rom name="Rolling Thunder MD (World) (Proto 1) (Aftermarket) (Pirate).md" size="4194304" sha1="7835fc6e74dae7e303ee3f11f17cb5bf092a9ffd" crc="7d13dd68" />
     <rom name="Rolling Thunder MD (World) (Proto 2) (Aftermarket) (Pirate).md" size="4194304" sha1="b17ff3ec9e0e3bf54c23a9f008b32bfe7137e7b3" crc="51f1f60d" />
     <rom name="Rolling Thunder MD (World) (Proto 3) (Aftermarket) (Pirate).md" size="4194304" sha1="37721bfa710f8bdc4b8729876e6d620aac62757b" crc="fec7358d" />
+    <rom name="Rolling Thunder MD (World) (Proto 4) (Aftermarket) (Pirate).md" size="4194304" sha1="5ef5fb928a85235b3cf364e2ee2559312ee4cfdb" crc="3dc4b1d4" />
+    <rom name="Rolling Thunder MD (World) (Proto 5) (Aftermarket) (Pirate).md" size="4194304" sha1="2d64112da1986979abe132b979f83c70393be5aa" crc="4a2b8c12" />
+    <rom name="Rolling Thunder MD (World) (Proto 6) (Aftermarket) (Pirate).md" size="4194304" sha1="874c31e850dc0cd56811e4b12637ba80e7b76913" crc="86d4cf08" />
   </game>
   <game name="01 - Games/Rolo to the Rescue">
     <rom name="Rolo to the Rescue (USA, Europe).md" size="524288" sha1="8f27907df777124311b7415cd52775641276cf0d" crc="306861a2" />
@@ -11687,7 +11836,9 @@
     <rom name="SEGA Master System Brawl (World) (Aftermarket) (Unl).md" size="2773736" sha1="85567da210c005a1d2b43faab21c978c56b572f9" crc="8ad82cf6" />
   </game>
   <game name="01 - Games/SMB4MD">
-    <rom name="SMB4MD (World) (Aftermarket) (Pirate).md" size="65536" sha1="94562ae81db3a041ec875b59288ae268503ca459" crc="87a8c533" />
+    <rom name="SMB4MD (World) (Aftermarket) (Pirate).md" size="65536" sha1="cb4e766c7a3e8405de4cc58298b5b68de2b246c8" crc="8a111af9" />
+    <rom name="SMB4MD (World) (v1.4.1) (Aftermarket) (Pirate).md" size="65536" sha1="367a25693320d0298e2857994c4b4080a72708de" crc="10b05e44" />
+    <rom name="SMB4MD (World) (v1.4.2) (Aftermarket) (Pirate).md" size="65536" sha1="94562ae81db3a041ec875b59288ae268503ca459" crc="87a8c533" />
   </game>
   <game name="01 - Games/Sacred Line Genesis">
     <rom name="Sacred Line Genesis (World) (Aftermarket) (Unl).md" size="4194304" sha1="3d09c0ea4cdc03178f0dc18cb8c9af032fe56037" crc="06b219c0" />
@@ -11944,6 +12095,9 @@
   </game>
   <game name="01 - Games/Sansan">
     <rom name="Sansan (Japan).md" size="1048576" sha1="e882c3af57884862bafc764226c88c287752e9d6" crc="5b85deed" />
+  </game>
+  <game name="01 - Games/Santa's Christmas Panic">
+    <rom name="Santa's Christmas Panic (World) (v1.1) (Aftermarket) (Unl).md" size="262144" sha1="2123028f3d051e25cf82ced3e5caacb9f25da0e8" crc="8014116e" />
   </game>
   <game name="01 - Games/Satan Claus">
     <rom name="Satan Claus (World) (Aftermarket) (Unl).md" size="3058530" sha1="5d2157573cad2501ec6d4c6f9fa35e14aa3a4acc" crc="f6b9aea0" />
@@ -12543,6 +12697,9 @@
   <game name="01 - Games/Shisan Zhang Mahjong - Zhongguo Meinu Pian">
     <rom name="Shisan Zhang Mahjong - Zhongguo Meinu Pian (Taiwan) (Unl).md" size="1048576" sha1="68313fb5be300375e7908bf1e3bf2d4c40fbd82c" crc="9b691779" />
   </game>
+  <game name="01 - Games/Shmupthulhu">
+    <rom name="Shmupthulhu (World) (Aftermarket) (Unl).bin" size="524288" sha1="bc8de8401c96b5d0253b3daeaa161e476f151b80" crc="866a7937" />
+  </game>
   <game name="01 - Games/Shougi no Hoshi">
     <rom name="Shougi no Hoshi (Japan).md" size="262144" sha1="097fc6e7b7d9152f538d973a1837c09b711bf9d2" crc="4148f816" />
   </game>
@@ -12595,6 +12752,9 @@
     <rom name="Midway Presents Arcade's Greatest Hits (Europe).md" size="524288" sha1="97e35e8fbe1546b9cf075ab75c8f790edcd9db93" crc="c0dce0e5" />
     <rom name="Williams Arcade's Greatest Hits (USA).md" size="524288" sha1="8c648318fdd54e2c75c44429a72c1c1a846e67cb" crc="d68e9c00" />
   </game>
+  <game name="01 - Games/Sinistar (Classic arcade port)/~Prototypes and Betas">
+    <rom name="Williams Arcade's Greatest Hits (USA) (Beta).md" size="524288" sha1="1a5f7e4b1d2503296c36c07da4f370dbcfd50db7" crc="4d8541b7" />
+  </game>
   <game name="01 - Games/Sir Ababol">
     <rom name="Sir Ababol (World) (Aftermarket) (Unl).md" size="655360" sha1="7fca38635d9f76db6f74e3df8a7f6a6b1221f1c9" crc="a34319a6" />
     <rom name="Sir Ababol (World) (v1.01) (Aftermarket) (Unl).md" size="655360" sha1="7d678be4dafb49004a5c8e87b5174a9c89b4a901" crc="45875ed8" />
@@ -12642,6 +12802,10 @@
   </game>
   <game name="01 - Games/Snake Rattle n Roll">
     <rom name="Snake Rattle n Roll (Europe).md" size="524288" sha1="0773ae487319b68695e9a6c3dcd0223695c02609" crc="543bed30" />
+  </game>
+  <game name="01 - Games/Snorks Ocean Defender">
+    <rom name="Snorks Ocean Defender (World) (v1.1) (Aftermarket) (Unl).md" size="3407872" sha1="745eda0c989b027f90e7cebd4997694c113935c5" crc="80ce3b26" />
+    <rom name="Snorks Ocean Defender (World) (v1.2) (Aftermarket) (Unl).md" size="3407872" sha1="a1ba12861affa65220689a21ab87d27d687ee006" crc="5582bed6" />
   </game>
   <game name="01 - Games/Snow Bros. - Nick &amp; Tom">
     <rom name="Snow Bros. - Nick &amp; Tom (Japan) (En).md" size="1048576" sha1="27caf554f48d2e3c9c6745f32dbff231eca66744" crc="11b56228" />
@@ -12810,6 +12974,7 @@
   <game name="01 - Games/Sonic &amp; Knuckles + Sonic The Hedgehog">
     <rom name="Sonic &amp; Knuckles + Sonic The Hedgehog (Japan, Europe, Korea) (En) (Rev A) (Lock-On).md" size="2621440" sha1="252fdd1e3f1dc630e13a5ff51162bb454e6fed34" crc="b6c67eac" />
     <rom name="Sonic &amp; Knuckles + Sonic The Hedgehog (USA, Europe) (Lock-On).md" size="2621440" sha1="a3084262f5af481df1a5c5ab03c4862551a53c91" crc="e01f6ed5" />
+    <rom name="Sonic &amp; Knuckles + Sonic The Hedgehog (USA, Europe) (Sega Channel) (Lock-On).md" size="2621440" sha1="251218fcb8442a01a839d7c0ce81f19b298b001a" crc="3976c770" />
   </game>
   <game name="01 - Games/Sonic &amp; Knuckles">
     <rom name="Sonic &amp; Knuckles (USA) (Sega Channel).md" size="2097152" sha1="1723439e7990724076e11f614b6db3d69cad0cc1" crc="87f40b6a" />
@@ -13689,6 +13854,8 @@
     <rom name="Street Fighter (World) (v1.3) (Aftermarket) (Pirate).md" size="4194304" sha1="531a63f864d7c8a1955bbf119f0d6b4114e94e10" crc="bf349c0a" />
     <rom name="Street Fighter (World) (v1.5) (Aftermarket) (Pirate).md" size="4194304" sha1="38edefff29957674aa3b1d900a04c5809d0ef1fd" crc="d8167ba0" />
     <rom name="Street Fighter (World) (v1.5.1) (Aftermarket) (Pirate).md" size="4194304" sha1="0cf4c6284b7d20f764d8b2fdf5ee41ab333f7efe" crc="2a24293e" />
+    <rom name="Street Fighter (World) (v1.6) (Aftermarket) (Pirate).md" size="4194304" sha1="de4a25c429102a8af680742eb1637d60ee5b53d1" crc="c3a1bc24" />
+    <rom name="Street Fighter (World) (v1.6.1) (Aftermarket) (Pirate).md" size="4194304" sha1="239043254e21e50e3a14b1a935ffbc74c8af12f5" crc="2cd578a3" />
   </game>
   <game name="01 - Games/Street Racer">
     <rom name="Street Racer (Europe).md" size="1048576" sha1="95aa250ea47d14d60da9f0fed5b1aad1ff2c1862" crc="1a58d5fe" />
@@ -14123,7 +14290,8 @@
     <rom name="Streets of Rage 3 (USA) (MD+).md" size="3145728" sha1="b48869ef5157c5684cf3d7ce2df5dea9bb0419b5" crc="201fd99f" />
   </game>
   <game name="01 - Games/Streets of Rage 3/~Prototypes and Betas">
-    <rom name="Bare Knuckle III (Japan) (Beta).md" size="3145728" sha1="1d75372571ce970545f6ce63977cea9fa811e23f" crc="e7ff99db" />
+    <rom name="Bare Knuckle III (Japan) (Beta 1).md" size="3145728" sha1="f017e5829c7f538c61fed93f42667b65e4d6d1e6" crc="954487a9" />
+    <rom name="Bare Knuckle III (Japan) (Beta 2).md" size="3145728" sha1="1d75372571ce970545f6ce63977cea9fa811e23f" crc="e7ff99db" />
     <rom name="Streets of Rage 3 (Europe) (Beta 1).md" size="3145728" sha1="0b0fa81973bf2f0313e0f2041c8cdd1c220e9839" crc="a17ce5ab" />
     <rom name="Streets of Rage 3 (Europe) (Beta 2).md" size="3145728" sha1="32df74ccf217e8258dee9acc50db540bbc68ca02" crc="164e42ae" />
     <rom name="Streets of Rage 3 (Europe) (Beta 3).md" size="3145728" sha1="118e4a8a3891956e0b60bcf5a6dd631ba93794a3" crc="c64f1e6b" />
@@ -14400,6 +14568,9 @@
   <game name="01 - Games/Striker/~Prototypes and Betas">
     <rom name="Striker (Europe) (Beta).md" size="2097152" sha1="128395e635e948005e89c7f4a6cd5b209be1ffbc" crc="c10b270e" />
   </game>
+  <game name="01 - Games/Stunt Car Racer">
+    <rom name="Stunt Car Racer (World) (PAL) (Aftermarket) (Pirate).md" size="4194304" sha1="9f578f8c8bc9b9300e17eb659ddb70cd7fb28046" crc="85d4c4fb" />
+  </game>
   <game name="01 - Games/Sub-Terrania">
     <rom name="Sub-Terrania (Asia) (En).md" size="2097152" sha1="e4e25a7a9a583be0dd8e7aa0f1ab3e96b2180bc6" crc="7638ea91" />
     <rom name="Sub-Terrania (Europe).md" size="2097152" sha1="23c6a0616f170f6616bc8214f3d45f1f293bba9f" crc="e8ced28d" />
@@ -14429,6 +14600,9 @@
   </game>
   <game name="01 - Games/Sumo Slam">
     <rom name="Sumo Slam (World) (Digital) (Aftermarket) (Unl).md" size="131072" sha1="1c96ed94141507601e401090d2379dfccaabfc74" crc="b3501317" />
+  </game>
+  <game name="01 - Games/Sun Green Sichuan Mahjong">
+    <rom name="Sun Green Sichuan Mahjong (World) (Raw) (Aftermarket) (Unl).bin" size="1048576" sha1="33b8278864bc5fc1c9472aacdc2cdf104222cfa3" crc="9a100fa6" />
   </game>
   <game name="01 - Games/Sunset Riders">
     <rom name="Sunset Riders (Europe).md" size="524288" sha1="4a4f2cf397ade091e83e07bb3ffc7aa5862aeedd" crc="0ff33054" />
@@ -15148,6 +15322,7 @@
   <game name="01 - Games/Sylvester &amp; Tweety in Cagey Capers/~Prototypes and Betas">
     <rom name="Sylvester &amp; Tweety in Cagey Capers (USA, Europe) (Beta 1).md" size="2097152" sha1="d1ca731869b2ffd452bd4f2b40bb0afdc997936d" crc="9d9c786b" />
     <rom name="Sylvester &amp; Tweety in Cagey Capers (USA, Europe) (Beta 2).md" size="2097152" sha1="4982f904fa9a6f42695ab91d40ac283d651d19e3" crc="5b3ea17b" />
+    <rom name="Sylvester &amp; Tweety in Cagey Capers (USA, Europe) (Beta 3).md" size="2097152" sha1="95c023216389f31fa623b1e1c0d92ddcf6aa0f1a" crc="2ee2b8e5" />
   </game>
   <game name="01 - Games/Syndicate">
     <rom name="Syndicate (USA, Europe) (En,Fr,De).md" size="2097152" sha1="87442ecc50df508d54d241cbd468b41c926b974d" crc="95bbf87b" />
@@ -15466,8 +15641,9 @@
     <rom name="Tetris (USA) (Mega Drive Mini, Genesis Mini).md" size="524288" sha1="1079fee1fd044f16caf641d6b96f84143a6ceceb" crc="c8dd8841" />
   </game>
   <game name="01 - Games/Tetris/~Pirate">
-    <rom name="Tetris (World) (v1.02) (Aftermarket) (Pirate).md" size="2097152" sha1="ad954f4b05f5c70f841a14f2dda3db1142922aac" crc="4b5be3f5" />
-    <rom name="Tetris (World) (v1.04) (Aftermarket) (Pirate).md" size="2097152" sha1="6c573c45cebb8f4174c62534e9abdfcc37e3015d" crc="1aad8339" />
+    <rom name="Atari Tetris (World) (v1.02) (Aftermarket) (Pirate).md" size="2097152" sha1="ad954f4b05f5c70f841a14f2dda3db1142922aac" crc="4b5be3f5" />
+    <rom name="Atari Tetris (World) (v1.04) (Aftermarket) (Pirate).md" size="2097152" sha1="6c573c45cebb8f4174c62534e9abdfcc37e3015d" crc="1aad8339" />
+    <rom name="Atari Tetris (World) (v1.1) (Aftermarket) (Pirate).md" size="2097152" sha1="ab8b30abe3558be22f0567910694d4b3b1d0705d" crc="db3ae419" />
   </game>
   <game name="01 - Games/Tetrogen Classic">
     <rom name="Tetrogen Classic (World) (v1.13) (Aftermarket) (Unl).md" size="2483390" sha1="5eb804cad16af04ecb129bf3923480ff0fec4c2b" crc="372a80ce" />
@@ -15484,6 +15660,11 @@
   <game name="01 - Games/Thunder Force II">
     <rom name="Thunder Force II (USA, Europe).md" size="524288" sha1="b81e7ebc4ceb6c1ae2975d27e0a78ba1e8546b5f" crc="9b1561b3" />
     <rom name="Thunder Force II MD (Japan) (En).md" size="524288" sha1="44b173b74225e5b562cdf3982926a051f05ed98e" crc="e75ec3e0" />
+  </game>
+  <game name="01 - Games/Thunder Force II/~Pirate">
+    <rom name="Thunder Force II Deluxe (World) (Aftermarket) (Pirate).md" size="9437184" sha1="8c4093c0e8c4dca31e69f619224e6986fe0bc037" crc="3b18693a" />
+    <rom name="Thunder Force II Deluxe (World) (v1.1) (Aftermarket) (Pirate).md" size="9437184" sha1="aa04438b2bc07fc03971eaebee3ebc2c202ae177" crc="d02f32ba" />
+    <rom name="Thunder Force II Deluxe (World) (v1.2) (Aftermarket) (Pirate).md" size="9437184" sha1="bbfe7a556d7f80f26bd2374ee096e5d6fe78eaf7" crc="e6523121" />
   </game>
   <game name="01 - Games/Thunder Force III">
     <rom name="Thunder Force III (Japan, USA) (En).md" size="524288" sha1="9eadee76eb0509d5a0f16372fc9eac7a883e5f2d" crc="1b3f399a" />
@@ -15558,9 +15739,12 @@
     <rom name="Tiger Bureaucrat (World) (v1.0.1) (Aftermarket) (Unl).md" size="1048576" sha1="e9d4b2cae42e5df735f611768ffe3a4e5b4ce815" crc="bca8bcef" />
     <rom name="Tiger Bureaucrat (World) (v1.0.2) (Aftermarket) (Unl).md" size="917504" sha1="1658a99489cf23e5dc7e4d09e903a920440c3df4" crc="bbe76b5f" />
   </game>
-  <game name="01 - Games/Tiger Road/~Prototypes and Betas">
-    <rom name="Tiger Road (World) (Proto 1) (Aftermarket) (Pirate).md" size="2490368" sha1="4024372d4d0e719a14e4f9728d140d38145aa329" crc="88cba784" />
-    <rom name="Tiger Road (World) (Proto 2) (Aftermarket) (Pirate).md" size="2490368" sha1="f6580894525b7b8d2f9bc213d2223c982f4f3fca" crc="47875570" />
+  <game name="01 - Games/Tiger Road">
+    <rom name="Tiger Road (World) (Aftermarket) (Pirate).md" size="2490368" sha1="4024372d4d0e719a14e4f9728d140d38145aa329" crc="88cba784" />
+    <rom name="Tiger Road (World) (v1.1) (Aftermarket) (Pirate).md" size="2490368" sha1="f6580894525b7b8d2f9bc213d2223c982f4f3fca" crc="47875570" />
+    <rom name="Tiger Road (World) (v1.2) (Aftermarket) (Pirate).md" size="2490368" sha1="26f59182ce8f96fcdb2ee6f060f23d0bdd6f6ac1" crc="b9f03188" />
+    <rom name="Tiger Road (World) (v1.3) (Aftermarket) (Pirate).md" size="2490368" sha1="5419730ec8b1ea315c769ae7064228681f9f39de" crc="ceeb7e03" />
+    <rom name="Tiger Road (World) (v1.4) (Aftermarket) (Pirate).md" size="2490368" sha1="86257f3764c87fa0fec5488a08df51036a6a05ea" crc="ca9c339b" />
   </game>
   <game name="01 - Games/Time Killers">
     <rom name="Time Killers (Europe).md" size="2097152" sha1="5bc883edd092602aac162b42462442e462d3c881" crc="a4f48a1a" />
@@ -15689,6 +15873,9 @@
   </game>
   <game name="01 - Games/Top Gear 2">
     <rom name="Top Gear 2 (USA).md" size="1048576" sha1="e548e2ed4f69c32dd601a2b90bcf4eeb34d36c49" crc="bd3074d2" />
+  </game>
+  <game name="01 - Games/Top Gear 2/~Pirate">
+    <rom name="Top Gear 2 (World) (Glorysun Shaking) (Aftermarket) (Unl).bin" size="1048576" sha1="790bd9d99b663dc6c7644a3fc7e7e342b044dc92" crc="892417eb" />
   </game>
   <game name="01 - Games/Top Pro Golf">
     <rom name="Top Pro Golf (Japan) (En).md" size="1048576" sha1="1663289933b37526e4e07a6ee7fcd5e6cc2b489a" crc="62bad606" />
@@ -15977,6 +16164,10 @@
     <rom name="Turrican (USA, Europe) (Unl) (MD+).cue" size="1645" sha1="eabcec007ebd33e1a03d08dfc229e79ad08eba31" crc="89001626" />
     <rom name="Turrican (USA, Europe) (Unl) (MD+).md" size="524288" sha1="3e5cca11b25475d60f4034a4213d75853b1ba317" crc="e221c20f" />
   </game>
+  <game name="01 - Games/Tutankham">
+    <rom name="Tutankham (World) (Aftermarket) (Pirate).md" size="1310720" sha1="e7d8f01a8089a48cb669537ced235e55be2dd979" crc="956b163d" />
+    <rom name="Tutankham (World) (v1.0.1) (Aftermarket) (Pirate).md" size="1441792" sha1="84e9d6a32f0db80262407911095081db33aedcc6" crc="ae1fef8f" />
+  </game>
   <game name="01 - Games/Twin Cobra - Desert Attack Helicopter">
     <rom name="Kyuukyoku Tiger (Japan) (En) (Toaplan Arcade Garage).md" size="655360" sha1="bcbfe717dc6fd3c1b3f59e9529d7ab2fd95c5f82" crc="157332b6" />
     <rom name="Kyuukyoku Tiger (Japan) (En).md" size="655360" sha1="cbe207732c6ce5e5e5846e44847ce902315f2bc3" crc="61276d21" />
@@ -16247,6 +16438,9 @@
     <rom name="37-TitleTheme.wav" size="1688636" sha1="12a4fb92fff6aa03147b24559117881aaebe1020" crc="ec1761b9" />
     <rom name="Ultimate Mortal Kombat 3 (USA) (MD+).cue" size="3713" sha1="40bd73e5f1de5739ff59bc7f09aa83c42816aafc" crc="7b104f2d" />
     <rom name="Ultimate Mortal Kombat 3 (USA) (MD+).md" size="4194304" sha1="d38fc55425e33b425c835df7eeb46fa434607b77" crc="d6f9e176" />
+  </game>
+  <game name="01 - Games/Ultimate Mortal Kombat 3/~Prototypes and Betas">
+    <rom name="Ultimate Mortal Kombat 3 (USA) (Beta).md" size="4194304" sha1="63feee157306eda05410c346174d32f4e3614b2d" crc="fdf5da12" />
   </game>
   <game name="01 - Games/Ultimate QIX">
     <rom name="Ultimate QIX (USA).md" size="262144" sha1="400edf467e20f8f43b7f7c8f18f5f46ed54eac86" crc="d83369d9" />
@@ -16629,11 +16823,18 @@
     <rom name="Midway Presents Arcade's Greatest Hits (Europe).md" size="524288" sha1="97e35e8fbe1546b9cf075ab75c8f790edcd9db93" crc="c0dce0e5" />
     <rom name="Williams Arcade's Greatest Hits (USA).md" size="524288" sha1="8c648318fdd54e2c75c44429a72c1c1a846e67cb" crc="d68e9c00" />
   </game>
+  <game name="01 - Games/Williams Arcade's Greatest Hits/~Prototypes and Betas">
+    <rom name="Williams Arcade's Greatest Hits (USA) (Beta).md" size="524288" sha1="1a5f7e4b1d2503296c36c07da4f370dbcfd50db7" crc="4d8541b7" />
+  </game>
   <game name="01 - Games/Willow/~Prototypes and Betas">
     <rom name="Willow MD (World) (Proto 1) (Aftermarket) (Pirate).md" size="5242880" sha1="dc487b504ee13f08b88a3f1c09e2e8036ced9ac0" crc="a5dec081" />
     <rom name="Willow MD (World) (Proto 2) (Aftermarket) (Pirate).md" size="5242880" sha1="a55fe7edcf4cbe78d2448ec5acb0cc50ed1a6eae" crc="4c8e6c88" />
     <rom name="Willow MD (World) (Proto 3) (Aftermarket) (Pirate).md" size="5242880" sha1="ec097c205116c37f8cdc3b16f7bfb0ef7360af87" crc="0a4b43ce" />
     <rom name="Willow MD (World) (Proto 4) (Aftermarket) (Pirate).md" size="5242880" sha1="374f6afb04a9ecb5c28906607723467ac37c8498" crc="1395a764" />
+    <rom name="Willow MD (World) (Proto 5) (Aftermarket) (Pirate).md" size="5242880" sha1="38cf003452b375d79fe413f011a774d99a0af520" crc="0f05b981" />
+  </game>
+  <game name="01 - Games/Willy's Triple Trouble/~Prototypes and Betas">
+    <rom name="Willy's Triple Trouble (World) (En,Es) (Proto) (Aftermarket) (Unl).md" size="3670016" sha1="cc825915a9bd92118291ebaaa5daad2c9f122ba5" crc="20065d8c" />
   </game>
   <game name="01 - Games/Wimbledon Championship Tennis">
     <rom name="Sega Sports 1 (Europe).md" size="2621440" sha1="ff03bb2aced48c82de0ddfb048b114ec84daf16a" crc="07fedaf1" />
@@ -16686,6 +16887,8 @@
   <game name="01 - Games/Wonder Boy - Monster Land">
     <rom name="Wonder Boy - Monster Land (World) (Aftermarket) (Pirate).md" size="2097152" sha1="8ebf1ec309df6b28662a5d2bfbcb16ed4a3f7665" crc="538b911f" />
     <rom name="Wonder Boy - Monster Land (World) (v1.1) (Aftermarket) (Pirate).md" size="2097152" sha1="cdebfebf6665a9b572805a735b5c96127b027158" crc="b9f6c7a2" />
+    <rom name="Wonder Boy - Monster Land (World) (v1.2) (Aftermarket) (Pirate).md" size="2097152" sha1="7c19aa887a4539a1864e03cc0cad32377550b83e" crc="dd98aa8a" />
+    <rom name="Wonder Boy - Monster Land (World) (v1.3) (Test Version) (Aftermarket) (Pirate).md" size="2097152" sha1="d91fe29417c9c084a684cff23bcbc59f255fe1c9" crc="ede822ae" />
   </game>
   <game name="01 - Games/Wonder Boy III - Monster Lair">
     <rom name="Wonder Boy III - Monster Lair (Japan, Europe) (En).md" size="524288" sha1="1fd3f77a2223ebeda547b81e49f3dfc9d0197439" crc="c24bc5e4" />
@@ -16892,6 +17095,9 @@
   </game>
   <game name="01 - Games/XDR - X-Dazedly-Ray">
     <rom name="XDR - X-Dazedly-Ray (Japan) (En).md" size="524288" sha1="5c700cd69964645f80a852d308d0f0de22d88f83" crc="ab22d002" />
+  </game>
+  <game name="01 - Games/Xain'd Sleena">
+    <rom name="Xain'd Sleena (World) (v1.1) (Aftermarket) (Pirate).md" size="2097152" sha1="ce0155f75a2cd2306f940860677f50f9b09c6a14" crc="7d0c70a9" />
   </game>
   <game name="01 - Games/XenTank">
     <rom name="XenTank (World) (v1.1e) (Aftermarket) (Unl).md" size="2621440" sha1="57f1bd7b4a1d6908df67c5cabcf9c23ede6e3fa5" crc="aa27beee" />
@@ -17443,6 +17649,12 @@
   </game>
   <game name="02 - Software and Utilities/Mega Net">
     <rom name="Mega Net (Brazil) (Program).md" size="262144" sha1="7969fe1b43d29b65a1e24e118f4a6fea27437e9c" crc="fab33cc2" />
+  </game>
+  <game name="02 - Software and Utilities/NewStar Basic">
+    <rom name="NewStar Basic (World) (Aftermarket) (Unl).bin" size="524288" sha1="f096e1c6191c04cf89a48c0a2be932206e2ca52b" crc="1b72118d" />
+  </game>
+  <game name="02 - Software and Utilities/NewStar English Professor">
+    <rom name="NewStar English Professor (World) (Aftermarket) (Unl).bin" size="1048576" sha1="49bfe7fdebbf3cd277f4ed3cd67fab426323e1e3" crc="20d6c2a6" />
   </game>
   <game name="02 - Software and Utilities/Pro Action Replay 2">
     <rom name="Pro Action Replay 2 (Europe) (v2.1) (Program) (Unl) (Alt).md" size="65536" sha1="00e4266f3cd7ab2178ca37d564bc5315efdbe967" crc="e6669a61" />

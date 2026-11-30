@@ -2,7 +2,7 @@
 <datafile>
   <header>
     <name>TGFX16</name>
-    <version>2026-10-17</version>
+    <version>2026-11-22</version>
     <romvault forcepacking="fileonly" />
   </header>
   <game name="01 - Games/1941 - Counter Attack">
@@ -1142,7 +1142,7 @@
     <rom name="Strip Fighter II (Japan) (Unl).pce" size="1048576" sha1="8dd63c3c499261af9ea43fcdd23066b0140e3ea1" crc="d6fc51ce" />
   </game>
   <game name="01 - Games/Super Mario Bros/~Prototypes and Betas">
-    <rom name="Super Mario Bros. (World) (v0.21) (Proto) (Aftermarket) (Unl).pce" size="524288" sha1="926a64923cc880aa6b67949dbcd78f775ba03910" crc="317bc765" />
+    <rom name="Super Mario Bros. (World) (v0.21) (Proto) (Aftermarket) (Pirate).pce" size="524288" sha1="926a64923cc880aa6b67949dbcd78f775ba03910" crc="317bc765" />
   </game>
   <game name="01 - Games/Super Metal Crusher">
     <rom name="Super Metal Crusher (Japan) (En).pce" size="262144" sha1="6050eb365dcc42b90e8ddacf44685d72744ab4f0" crc="56488b36" />

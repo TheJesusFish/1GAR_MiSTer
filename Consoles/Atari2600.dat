@@ -2,7 +2,7 @@
 <datafile>
   <header>
     <name>Atari2600</name>
-    <version>2026-11-07</version>
+    <version>2026-11-29</version>
     <romvault forcepacking="fileonly" />
   </header>
   <game name="01 - Games/3-D Genesis/~Prototypes and Betas">
@@ -2095,6 +2095,7 @@
     <rom name="Treasure Island (Europe).a26" size="4096" sha1="d1437e291fbc1927fcce14abc21a58a423e15368" crc="907f1d90" />
   </game>
   <game name="01 - Games/Trick Shot">
+    <rom name="Billard (Germany).a26" size="4096" sha1="92c4996ef658bdcc9ae227ba2e3f69ed7a6ba082" crc="9171d624" />
     <rom name="Trick Shot (Europe).a26" size="4096" sha1="799e24a0cf4c0695e34e94847f223706a40fccac" crc="4d84e90b" />
     <rom name="Trick Shot (USA).a26" size="4096" sha1="86c563db11db9afbffbd73c55e9fae9b2f69be4f" crc="d1ce4634" />
   </game>

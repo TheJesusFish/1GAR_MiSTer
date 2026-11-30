@@ -2,7 +2,7 @@
 <datafile>
   <header>
     <name>SMS</name>
-    <version>2026-10-17</version>
+    <version>2026-11-22</version>
     <romvault forcepacking="fileonly" />
   </header>
   <game name="01 - Games/007 James Bond">
@@ -181,14 +181,6 @@
   <game name="01 - Games/Altered Beast">
     <rom name="Altered Beast (Taiwan) (En) (Unl).sms" size="262144" sha1="223662f5fa6e373c60268adbf543a2a875a4435e" crc="90d5f16b" />
     <rom name="Altered Beast (USA, Europe, Brazil) (En).sms" size="262144" sha1="413986f174799f094a8dd776d91dcf018ee17290" crc="bba2fe98" />
-  </game>
-  <game name="01 - Games/Reggie Jackson Baseball">
-    <rom name="American Baseball (Europe, Brazil) (En).sms" size="262144" sha1="fff4006fe47de8138db246af8863e28b81718abe" crc="7b27202f" />
-    <rom name="Reggie Jackson Baseball (USA).sms" size="262144" sha1="b7c387256e58a95bd3c3c4358a8a106f2304e9f2" crc="6d94bb0e" />
-  </game>
-  <game name="01 - Games/Walter Payton Football">
-    <rom name="American Pro Football (Europe).sms" size="262144" sha1="986b860465fc9748c6be1815c0e4c0ea94473040" crc="3727d8b2" />
-    <rom name="Walter Payton Football (USA).sms" size="262144" sha1="2d1201523540ae1673fe75bd2c9d1db1cc61987d" crc="3d55759b" />
   </game>
   <game name="01 - Games/Andre Agassi Tennis">
     <rom name="Andre Agassi Tennis (Europe, Brazil) (En).sms" size="262144" sha1="81dbacad4739b98281c750d9af21606275398fc8" crc="f499034d" />
@@ -1222,14 +1214,6 @@
   <game name="01 - Games/Geometry Blaster/~Prototypes and Betas">
     <rom name="Geometry Blaster (World) (Proto) (Aftermarket) (Unl).sms" size="32768" sha1="4d30f2540b733177189371957f19df822d1b94a3" crc="ba02ec46" />
   </game>
-  <game name="01 - Games/James 'Buster' Douglas Knockout Boxing">
-    <rom name="George Foreman's KO Boxing (Europe, Brazil) (En).sms" size="262144" sha1="d0ddb71c6ca823c53d7e927a0de7de4b56745331" crc="a64898ce" />
-    <rom name="Heavyweight Champ (Europe, Brazil) (En).sms" size="262144" sha1="7e2523061df0c08b7df7b446b5504c4eb0fea163" crc="fdab876a" />
-    <rom name="James 'Buster' Douglas Knockout Boxing (USA).sms" size="262144" sha1="b07000feb0c74824f2e3e74fd415631a8f3c4da6" crc="6a664405" />
-  </game>
-  <game name="01 - Games/James 'Buster' Douglas Knockout Boxing/~Prototypes and Betas">
-    <rom name="James 'Buster' Douglas Knockout Boxing (USA) (Sample).sms" size="262144" sha1="d96c174e63393406d4b442e5796228eebb7deb93" crc="cfb4bd7b" />
-  </game>
   <game name="01 - Games/Ghost House">
     <rom name="Chapolim x Dracula - Um Duelo Assustador (Brazil).sms" size="131072" sha1="6590080f5db87afab1286f11ce77c60c3167b2b7" crc="492c7c6e" />
     <rom name="Ghost House (Japan) (En).sms" size="32768" sha1="051e74c499c6792f891668a7be23a11c2c4087af" crc="c0f3ce7e" />
@@ -1501,6 +1485,14 @@
   <game name="01 - Games/Iron Man">
     <rom name="Iron Man (World) (Aftermarket) (Unl).sms" size="507904" sha1="3cc965dcda7064616005770765c6cfd3645c0a1f" crc="d2f3fed6" />
     <rom name="Iron Man (World) (Other Control) (Aftermarket) (Unl).sms" size="507904" sha1="4ed8b9c3cdd3ab1ebeb869b64311a28e44d6abe7" crc="2b8ae15d" />
+  </game>
+  <game name="01 - Games/James 'Buster' Douglas Knockout Boxing">
+    <rom name="George Foreman's KO Boxing (Europe, Brazil) (En).sms" size="262144" sha1="d0ddb71c6ca823c53d7e927a0de7de4b56745331" crc="a64898ce" />
+    <rom name="Heavyweight Champ (Europe, Brazil) (En).sms" size="262144" sha1="7e2523061df0c08b7df7b446b5504c4eb0fea163" crc="fdab876a" />
+    <rom name="James 'Buster' Douglas Knockout Boxing (USA).sms" size="262144" sha1="b07000feb0c74824f2e3e74fd415631a8f3c4da6" crc="6a664405" />
+  </game>
+  <game name="01 - Games/James 'Buster' Douglas Knockout Boxing/~Prototypes and Betas">
+    <rom name="James 'Buster' Douglas Knockout Boxing (USA) (Sample).sms" size="262144" sha1="d96c174e63393406d4b442e5796228eebb7deb93" crc="cfb4bd7b" />
   </game>
   <game name="01 - Games/James Bond 007 - The Duel">
     <rom name="James Bond 007 - The Duel (Brazil) (En).sms" size="262144" sha1="cc3eec4da3758fe9e407ab80fa88dc952d33cdd5" crc="8feff688" />
@@ -2254,6 +2246,13 @@
     <rom name="Rally-X (Taiwan) (Chinese Logo) (Unl).sg" size="32768" sha1="21770691191b62bafec9099bbe0f9942f5480f83" crc="306d5f78" />
     <rom name="Rally-X (Taiwan) (English Logo) (Unl).sg" size="32768" sha1="0c1957a5faae5254c69f3331e79d87499dd7cf48" crc="aaac12cf" />
   </game>
+  <game name="01 - Games/Rambo - First Blood Part II">
+    <rom name="Ashura (Japan) (En).sms" size="131072" sha1="e9f90d63320295e4bd9a87e6078186c5efb7e84e" crc="ae705699" />
+    <rom name="Ashura (Taiwan) (En) (Unl).sms" size="131072" sha1="380b70c5dacba3a233897e7f84d0916ce6baa085" crc="ace7ef28" />
+    <rom name="Rambo - First Blood Part II (USA).sms" size="131072" sha1="dc44b090a01d6a4d9b5700ada764b00c62c00e91" crc="bbda65f0" />
+    <rom name="Secret Command (Europe).sms" size="131072" sha1="e7a952f8bd6dddbb365870e906801021b240a533" crc="00529114" />
+    <rom name="Secret Command (Taiwan) (En) (Unl).sms" size="131072" sha1="3b699b84b7ebaa3a2cc7443b34909771e6518c55" crc="89efcc22" />
+  </game>
   <game name="01 - Games/Rambo III">
     <rom name="Rambo III (USA, Europe, Brazil) (En).sms" size="262144" sha1="6d9746c0e3c50e87fa773a64e2f0bb76f722d76c" crc="da5a7013" />
   </game>
@@ -2277,6 +2276,10 @@
   </game>
   <game name="01 - Games/Rastan/~Prototypes and Betas">
     <rom name="Rastan (USA, Europe, Brazil) (En) (Beta).sms" size="262144" sha1="1988ef92f982d19755754ea499aaaf3f45d7641e" crc="f063bfc8" />
+  </game>
+  <game name="01 - Games/Reggie Jackson Baseball">
+    <rom name="American Baseball (Europe, Brazil) (En).sms" size="262144" sha1="fff4006fe47de8138db246af8863e28b81718abe" crc="7b27202f" />
+    <rom name="Reggie Jackson Baseball (USA).sms" size="262144" sha1="b7c387256e58a95bd3c3c4358a8a106f2304e9f2" crc="6d94bb0e" />
   </game>
   <game name="01 - Games/Renegade">
     <rom name="Renegade (Europe, Brazil) (En).sms" size="262144" sha1="c07a04f3ab811b52c97b9bf850670057148de6f0" crc="3be7f641" />
@@ -2402,13 +2405,6 @@
   </game>
   <game name="01 - Games/Scramble Spirits/~Prototypes and Betas">
     <rom name="Scramble Spirits (Europe, Brazil) (En) (Beta).sms" size="262144" sha1="69d3d5934a93e2593dd2a4bdc85f62b2168b1709" crc="b45d4700" />
-  </game>
-  <game name="01 - Games/Rambo - First Blood Part II">
-    <rom name="Ashura (Japan) (En).sms" size="131072" sha1="e9f90d63320295e4bd9a87e6078186c5efb7e84e" crc="ae705699" />
-    <rom name="Ashura (Taiwan) (En) (Unl).sms" size="131072" sha1="380b70c5dacba3a233897e7f84d0916ce6baa085" crc="ace7ef28" />
-    <rom name="Rambo - First Blood Part II (USA).sms" size="131072" sha1="dc44b090a01d6a4d9b5700ada764b00c62c00e91" crc="bbda65f0" />
-    <rom name="Secret Command (Europe).sms" size="131072" sha1="e7a952f8bd6dddbb365870e906801021b240a533" crc="00529114" />
-    <rom name="Secret Command (Taiwan) (En) (Unl).sms" size="131072" sha1="3b699b84b7ebaa3a2cc7443b34909771e6518c55" crc="89efcc22" />
   </game>
   <game name="01 - Games/Sega Chess">
     <rom name="Sega Chess (Europe, Brazil) (En).sms" size="262144" sha1="2c386825dce99b340084b28bdf90fb4ee7107317" crc="a8061aef" />
@@ -2777,6 +2773,19 @@
   <game name="01 - Games/Super Kick Off">
     <rom name="Super Kick Off (Europe, Brazil) (En,Fr,De,Es,It,Nl,Pt,Sv).sms" size="262144" sha1="4116e4a742e3209ca5db9887cd92219d15cf3c9a" crc="406aa0c2" />
   </game>
+  <game name="01 - Games/Super Mario Bros">
+    <rom name="Super Mario Bros. (World) (Aftermarket) (Pirate) (PAL).sms" size="262144" sha1="ca923ba4ddce1f242c7c6e25036536eec7560166" crc="a9428f1e" />
+    <rom name="Super Mario Bros. (World) (Aftermarket) (Pirate).sms" size="262144" sha1="ba19f09d40381a1d53ce1d2ff68ca40419ccce91" crc="5a74f2b6" />
+    <rom name="Super Mario Bros. (World) (v1.1) (Aftermarket) (Pirate) (224p).sms" size="262144" sha1="58a8f3d18a24427e4c728fda187a0fe9d9e87d65" crc="cf970915" />
+    <rom name="Super Mario Bros. (World) (v1.1) (Aftermarket) (Pirate) (PAL 240p).sms" size="262144" sha1="2ee70ea938ff1059c81bad00fec073717e6d0936" crc="ae8b50a8" />
+    <rom name="Super Mario Bros. (World) (v1.1) (Aftermarket) (Pirate) (PAL).sms" size="262144" sha1="d1b23c56b090ecac070b95b7456c69c6ac6aca5e" crc="7f4056e3" />
+    <rom name="Super Mario Bros. (World) (v1.1) (Aftermarket) (Pirate).sms" size="262144" sha1="e28e82401c687ac3d4b287fe662040d53d1700e7" crc="d8bce987" />
+  </game>
+  <game name="01 - Games/Super Mario Bros/~Prototypes and Betas">
+    <rom name="Super Mario Bros. (World) (v0.1) (Beta) (Aftermarket) (Pirate).sms" size="262144" sha1="a93d020402949aa28620796474ffa2c8da3608f4" crc="5ca26ac5" />
+    <rom name="Super Mario Bros. (World) (v0.11) (Beta) (Aftermarket) (Pirate).sms" size="262144" sha1="4a94e18673a792d7ede10363cddcdd60799fed4b" crc="f0cac76b" />
+    <rom name="Super Mario Bros. (World) (v0.12) (Beta) (Aftermarket) (Pirate).sms" size="262144" sha1="0be750ca8c1a4cfec2ff0af2379159d77bde5777" crc="03cfb75f" />
+  </game>
   <game name="01 - Games/Super Monaco GP">
     <rom name="Super Monaco GP (Europe, Brazil) (En).sms" size="262144" sha1="0f11b9d7d6d16b09f7be0dace3b6c7d3524da725" crc="55bf81a0" />
     <rom name="Super Monaco GP (USA).sms" size="262144" sha1="fc933d9ec3a7e699c1e2cda89b957665e7321a80" crc="3ef12baa" />
@@ -3022,6 +3031,10 @@
   </game>
   <game name="01 - Games/Waimanu - Scary Monsters Saga">
     <rom name="Waimanu - Scary Monsters Saga (World) (Aftermarket) (Unl).sms" size="131072" sha1="be2bf382b651e15e86979ca99cb41e469a396c07" crc="195c3f78" />
+  </game>
+  <game name="01 - Games/Walter Payton Football">
+    <rom name="American Pro Football (Europe).sms" size="262144" sha1="986b860465fc9748c6be1815c0e4c0ea94473040" crc="3727d8b2" />
+    <rom name="Walter Payton Football (USA).sms" size="262144" sha1="2d1201523540ae1673fe75bd2c9d1db1cc61987d" crc="3d55759b" />
   </game>
   <game name="01 - Games/Wanted">
     <rom name="Wanted (USA, Europe, Brazil) (En).sms" size="131072" sha1="6135e4d0f76812f9d35ddb5b3e7d34d56a5458b3" crc="5359762d" />

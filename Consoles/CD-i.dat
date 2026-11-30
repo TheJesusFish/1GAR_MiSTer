@@ -2,7 +2,7 @@
 <datafile>
   <header>
     <name>CD-i</name>
-    <version>2026-11-07</version>
+    <version>2026-11-29</version>
     <romvault forcepacking="fileonly" />
   </header>
   <game name="01 - Games/3rd Degree/3rd Degree (USA)">
@@ -7767,9 +7767,9 @@
   </game>
   <game name="02 - Software and Utilities/Loving for a Lifetime - Sex, Lust und Leben/Loving for a Lifetime - Sex, Lust und Leben (Germany)">
     <rom name="Loving for a Lifetime - Sex, Lust und Leben (Germany) (Disc 1).bin" size="657442800" sha1="616c3b24c00c8280969a0dd3e7e3a9ac63d9c061" crc="7c04bfc5" />
-    <rom name="Loving for a Lifetime - Sex, Lust und Leben (Germany) (Disc 1).cue" size="151" sha1="e7edbcebe7aba047d4f1e654125fb97fd52665f0" crc="0bd5777e" />
+    <rom name="Loving for a Lifetime - Sex, Lust und Leben (Germany) (Disc 1).cue" size="149" sha1="e8edb97bc8687653f3d16a1558891ee81c3852af" crc="362b3603" />
     <rom name="Loving for a Lifetime - Sex, Lust und Leben (Germany) (Disc 2).bin" size="605934000" sha1="b5a2324772e6d4dd8a7b23190adc2575e11466c3" crc="e748643f" />
-    <rom name="Loving for a Lifetime - Sex, Lust und Leben (Germany) (Disc 2).cue" size="151" sha1="6afca93f7ebbd62f251c184122f33cbb7abe312b" crc="0a8851af" />
+    <rom name="Loving for a Lifetime - Sex, Lust und Leben (Germany) (Disc 2).cue" size="149" sha1="dabcf5efd50793f9409d2ad2fa8c0893e9c638dc" crc="b22ea3d3" />
   </game>
   <game name="02 - Software and Utilities/Loving for a Lifetime/Loving for a Lifetime (Europe)">
     <rom name="Loving for a Lifetime (Europe) (Disc 1).bin" size="668556000" sha1="44a48c604e0737ae6e30dd7ac9850197323823d0" crc="991233e8" />

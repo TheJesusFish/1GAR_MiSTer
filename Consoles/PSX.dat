@@ -2,7 +2,7 @@
 <datafile>
   <header>
     <name>PSX</name>
-    <version>2026-11-15</version>
+    <version>2026-11-29</version>
     <romvault forcepacking="fileonly" />
   </header>
   <game name="01 - Games/'98 Koushien - Koukou Yakyuu Simulation/'98 Koushien - Koukou Yakyuu Simulation (Japan)">
@@ -39724,13 +39724,13 @@
     <rom name="Nickelodeon Rugrats - Search for Reptar (Europe).bin" size="608476512" sha1="a08a5ebfd5151908059ae1acff40466288adaee1" crc="454fbea5" />
     <rom name="Nickelodeon Rugrats - Search for Reptar (Europe).cue" size="114" sha1="dd29116e8675815a95196a2b7bfdb843fbac832e" crc="9bb4d8ab" />
   </game>
-  <game name="01 - Games/Nickelodeon Rugrats - Search for Reptar/Nickelodeon Rugrats - Search for Reptar (USA) (Retro Rewind Collection)">
-    <rom name="Nickelodeon Rugrats - Search for Reptar (USA) (Retro Rewind Collection).bin" size="608424768" sha1="48e0512e4180c9dc417397fa2b07cd81c695e30d" crc="5260b44b" />
-    <rom name="Nickelodeon Rugrats - Search for Reptar (USA) (Retro Rewind Collection).cue" size="137" sha1="bf5d5d8b7a71a5241f6cdba5aa816685da562f7a" crc="66bf878b" />
-  </game>
   <game name="01 - Games/Nickelodeon Rugrats - Search for Reptar/Nickelodeon Rugrats - Search for Reptar (USA)">
     <rom name="Nickelodeon Rugrats - Search for Reptar (USA).bin" size="608424768" sha1="b547ef42310a5b04ccfd62d12aa9c41af1c5d6f5" crc="f7bbe7de" />
     <rom name="Nickelodeon Rugrats - Search for Reptar (USA).cue" size="111" sha1="d1eb062230158a43f899eae4a41be702e575a512" crc="3df526de" />
+  </game>
+  <game name="01 - Games/Nickelodeon Rugrats - Search for Reptar/Rugrats - Search for Reptar (USA) (Retro Rewind Collection)">
+    <rom name="Rugrats - Search for Reptar (USA) (Retro Rewind Collection).bin" size="608424768" sha1="48e0512e4180c9dc417397fa2b07cd81c695e30d" crc="5260b44b" />
+    <rom name="Rugrats - Search for Reptar (USA) (Retro Rewind Collection).cue" size="125" sha1="21adef3cc180980364e9fbf99374cd8a75d9c4b9" crc="a46f072a" />
   </game>
   <game name="01 - Games/Nickelodeon Rugrats - Studio Tour/Nickelodeon Rugrats - Studio Tour (Europe)">
     <rom name="Nickelodeon Rugrats - Studio Tour (Europe).bin" size="505884624" sha1="a7cc5ef7193b7133e250e46d58368df69e15d41e" crc="af953378" />
@@ -39744,13 +39744,13 @@
     <rom name="Nickelodeon Rugrats - Studio Tour (Italy).bin" size="498548736" sha1="ef22a38533a9e6033bbed5d56eb271f14ec62ade" crc="aa23eb4d" />
     <rom name="Nickelodeon Rugrats - Studio Tour (Italy).cue" size="107" sha1="c4725ccd37614018e426375a4eaf479b60a59044" crc="6464045a" />
   </game>
-  <game name="01 - Games/Nickelodeon Rugrats - Studio Tour/Nickelodeon Rugrats - Studio Tour (USA) (Retro Rewind Collection)">
-    <rom name="Nickelodeon Rugrats - Studio Tour (USA) (Retro Rewind Collection).bin" size="505830528" sha1="ad71525e46903276e0eb5d8f02e81e79d1582bdc" crc="004e312f" />
-    <rom name="Nickelodeon Rugrats - Studio Tour (USA) (Retro Rewind Collection).cue" size="131" sha1="0bfad2c91c5c81698741dec0b72095f8a630207b" crc="798754f0" />
-  </game>
   <game name="01 - Games/Nickelodeon Rugrats - Studio Tour/Nickelodeon Rugrats - Studio Tour (USA)">
     <rom name="Nickelodeon Rugrats - Studio Tour (USA).bin" size="505830528" sha1="9b5ff700d9b10365f5d16a12409b9ccd4a1bbd84" crc="ccf6571a" />
     <rom name="Nickelodeon Rugrats - Studio Tour (USA).cue" size="105" sha1="94ddb991787089eaadc7cea0fd45d95220f29445" crc="59f31d34" />
+  </game>
+  <game name="01 - Games/Nickelodeon Rugrats - Studio Tour/Rugrats - Studio Tour (USA) (Retro Rewind Collection)">
+    <rom name="Rugrats - Studio Tour (USA) (Retro Rewind Collection).bin" size="505830528" sha1="ad71525e46903276e0eb5d8f02e81e79d1582bdc" crc="004e312f" />
+    <rom name="Rugrats - Studio Tour (USA) (Retro Rewind Collection).cue" size="119" sha1="a0c6a8077cb52431bfc951839bfe57fdf4b21675" crc="38e4e58d" />
   </game>
   <game name="01 - Games/Nickelodeon Rugrats - Totally Angelica/Nickelodeon Rugrats - Totally Angelica (Europe)">
     <rom name="Nickelodeon Rugrats - Totally Angelica (Europe).bin" size="179753952" sha1="63d074b8160adad9b939aa43fb74d95d481e2f08" crc="c43b9f00" />
@@ -39768,13 +39768,13 @@
     <rom name="Nickelodeon Rugrats in Paris - The Movie (Europe).bin" size="169228752" sha1="1ebc25a992a9edcc7a32a784dc600d4deccfb0f7" crc="69950b54" />
     <rom name="Nickelodeon Rugrats in Paris - The Movie (Europe).cue" size="115" sha1="b8baec012bd24d6c8a2afe1241a87b029f33d025" crc="efaa9540" />
   </game>
-  <game name="01 - Games/Nickelodeon Rugrats in Paris - The Movie/Nickelodeon Rugrats in Paris - The Movie (USA) (Retro Rewind Collection)">
-    <rom name="Nickelodeon Rugrats in Paris - The Movie (USA) (Retro Rewind Collection).bin" size="124938240" sha1="068b268a17b83098a154b92b80c204cf6aa25346" crc="ef6f548e" />
-    <rom name="Nickelodeon Rugrats in Paris - The Movie (USA) (Retro Rewind Collection).cue" size="138" sha1="96da4a8746381efdacffe0f0d2ccd4a2d67cf449" crc="3dd88662" />
-  </game>
   <game name="01 - Games/Nickelodeon Rugrats in Paris - The Movie/Nickelodeon Rugrats in Paris - The Movie (USA)">
     <rom name="Nickelodeon Rugrats in Paris - The Movie (USA).bin" size="124938240" sha1="3e7ee1bc2b8d18bdeec7bafea5c98e978ebf6681" crc="d1f2a7b6" />
     <rom name="Nickelodeon Rugrats in Paris - The Movie (USA).cue" size="112" sha1="f612cdef6b8ba8d6262061897920a13617167996" crc="e8700d16" />
+  </game>
+  <game name="01 - Games/Nickelodeon Rugrats in Paris - The Movie/Rugrats in Paris - The Movie (USA) (Retro Rewind Collection)">
+    <rom name="Rugrats in Paris - The Movie (USA) (Retro Rewind Collection).bin" size="124938240" sha1="068b268a17b83098a154b92b80c204cf6aa25346" crc="ef6f548e" />
+    <rom name="Rugrats in Paris - The Movie (USA) (Retro Rewind Collection).cue" size="126" sha1="77248d6b9dc79d9d5b05cc22e7ccada9abba8da1" crc="9ccbc59c" />
   </game>
   <game name="01 - Games/Nickelodeon SpongeBob SquarePants - SuperSponge/Nickelodeon SpongeBob SquarePants - SuperSponge (Europe)">
     <rom name="Nickelodeon SpongeBob SquarePants - SuperSponge (Europe).bin" size="218919456" sha1="16567785ce0ce64d9917dd353c4cab4c5e4b4705" crc="1f4de728" />
@@ -41299,9 +41299,9 @@
     <rom name="Official Yarudora Fan Book - Kisetsu o Dakishimete (Japan).bin" size="538469232" sha1="4505a8e6f54132e1f9ba3f7b14b37ca7db3b4fd1" crc="fc0874b4" />
     <rom name="Official Yarudora Fan Book - Kisetsu o Dakishimete (Japan).cue" size="124" sha1="539f37f6765065a122fcffd6004f9fc3fef0861a" crc="cfb39f22" />
   </game>
-  <game name="01 - Games/Official Yarudora Fan Book - Sampaguita/Official Yarudora Fan Book - Sampaguita (Japan)">
-    <rom name="Official Yarudora Fan Book - Sampaguita (Japan).bin" size="597793728" sha1="7e3d4cd038b795a1beea61afa6660e7bc5c92daf" crc="1734928d" />
-    <rom name="Official Yarudora Fan Book - Sampaguita (Japan).cue" size="113" sha1="726096c433375c97a8136a46bfdca0e775ae2ab3" crc="c066b3fb" />
+  <game name="01 - Games/Official Yarudora Fan Book - Sampaguita - CD-ROM Special Data-shuu/Official Yarudora Fan Book - Sampaguita - CD-ROM Special Data-shuu (Japan)">
+    <rom name="Official Yarudora Fan Book - Sampaguita - CD-ROM Special Data-shuu (Japan).bin" size="597793728" sha1="7e3d4cd038b795a1beea61afa6660e7bc5c92daf" crc="1734928d" />
+    <rom name="Official Yarudora Fan Book - Sampaguita - CD-ROM Special Data-shuu (Japan).cue" size="140" sha1="b998eef62170803c803cb9087bd8a78d9ba40765" crc="627fd983" />
   </game>
   <game name="01 - Games/Ogre Battle - Limited Edition/Densetsu no Ogre Battle (Japan)">
     <rom name="Densetsu no Ogre Battle (Japan) (Track 1).bin" size="432140016" sha1="59373c7e4f41d4d7afcb540fce67dd3d147ccdf0" crc="eb89d50a" />
@@ -44100,19 +44100,6 @@
     <rom name="Play with the Teletubbies (USA) (Track 1).bin" size="716649696" sha1="99b3cda54614ad1cecaf4595ab027d378d0f2cef" crc="5c600354" />
     <rom name="Play with the Teletubbies (USA) (Track 2).bin" size="32356464" sha1="0fd16cbb03e546647dee93fdd2a62a916efbcac6" crc="f6f33c3b" />
     <rom name="Play with the Teletubbies (USA).cue" size="232" sha1="b768ef4c6d1930a79f3cfa5ca12e4dcab0550e55" crc="f8ebb192" />
-  </game>
-  <game name="01 - Games/Play-Pre Vol. 8/Play-Pre Vol. 8 (Japan)">
-    <rom name="Play-Pre Vol. 8 (Japan) (Track 01).bin" size="455650608" sha1="e0249ec40af9543d82ca956333ed3dfd28dfae10" crc="1e863b2f" />
-    <rom name="Play-Pre Vol. 8 (Japan) (Track 02).bin" size="24587808" sha1="ae224b5c46d76023bf6ed1891c7e6c51ccafce3d" crc="5f618484" />
-    <rom name="Play-Pre Vol. 8 (Japan) (Track 03).bin" size="5571888" sha1="b00c45c0268a2d3f16ddd807fdcfdd1927153eda" crc="134b8912" />
-    <rom name="Play-Pre Vol. 8 (Japan) (Track 04).bin" size="12145728" sha1="f5270377dfc904fcf661230634225943424a3b7e" crc="aa340497" />
-    <rom name="Play-Pre Vol. 8 (Japan) (Track 05).bin" size="3264576" sha1="a03bc3bfcef4c5cff84a0cd59076f900f3069865" crc="521e380f" />
-    <rom name="Play-Pre Vol. 8 (Japan) (Track 06).bin" size="17388336" sha1="0681664b7af881ac79a392dd7a356ace69a7f4f9" crc="d2406e31" />
-    <rom name="Play-Pre Vol. 8 (Japan) (Track 07).bin" size="18140976" sha1="4289c6397060a876ffaa835587bdcebae870a03c" crc="e84735be" />
-    <rom name="Play-Pre Vol. 8 (Japan) (Track 08).bin" size="12044592" sha1="8d79b1e9c67f8dac91ff0a51ce77ea3f9a58d02f" crc="e5c17309" />
-    <rom name="Play-Pre Vol. 8 (Japan) (Track 09).bin" size="11468352" sha1="4e686030dcec1c675eb4d9403262e1aec020426b" crc="ffa52bc7" />
-    <rom name="Play-Pre Vol. 8 (Japan) (Track 10).bin" size="42789936" sha1="3db2ed0464ac53c6f1da35bdcc0c08694d91788a" crc="a2cc3bd5" />
-    <rom name="Play-Pre Vol. 8 (Japan).cue" size="1162" sha1="75f6c4c8ab6990012c10a32359880f65bc0357c6" crc="2997ab52" />
   </game>
   <game name="01 - Games/PlayStadium 2/PlayStadium 2 (Japan)">
     <rom name="PlayStadium 2 (Japan) (Track 1).bin" size="175692048" sha1="ef1b50768eeb1cffeb378f9783050d838e580fd7" crc="8a66c00a" />
@@ -51147,9 +51134,9 @@
   <game name="01 - Games/Shaolin/~Prototypes and Betas/Shaolin (USA) (Proto) (1999-08-24)">
     <rom name="Shaolin (USA) (Proto) (1999-08-24).chd" size="298327644" sha1="720ee91da6c6497cf6f4e6a8e5551f86b9f6747c" />
   </game>
-  <game name="01 - Games/Shediao Yingxiongzhuan/Shediao Yingxiongzhuan (Asia)">
-    <rom name="Shediao Yingxiongzhuan (Asia).bin" size="669849600" sha1="c096b030f1c36849912dd6bc2bd8ed3a621ab0a4" crc="addd10d1" />
-    <rom name="Shediao Yingxiongzhuan (Asia).cue" size="95" sha1="b936eac48283c890f1bea3bdb19166e279f14199" crc="0ab17653" />
+  <game name="01 - Games/Shediao Yingxiong Chuan/Shediao Yingxiong Chuan (Asia)">
+    <rom name="Shediao Yingxiong Chuan (Asia).bin" size="669849600" sha1="c096b030f1c36849912dd6bc2bd8ed3a621ab0a4" crc="addd10d1" />
+    <rom name="Shediao Yingxiong Chuan (Asia).cue" size="96" sha1="a2d245434f0de086619378a91cf0abdc55015214" crc="a85c7a2c" />
   </game>
   <game name="01 - Games/Sheep/Sheep (Europe) (En,Fr,De,Es,It)">
     <rom name="Sheep (Europe) (En,Fr,De,Es,It) (Track 01).bin" size="223639920" sha1="964dae1d097b88029e21200ec357ac229341bde6" crc="589f77f4" />
@@ -54614,10 +54601,10 @@
     <rom name="Spyro - Year of the Dragon (USA) (Beta) (1999-07-12) (Track 2).bin" size="32358816" sha1="f6ec0cbcf8a13927b3ee0bddc834517f1051baae" crc="5debefd4" />
     <rom name="Spyro - Year of the Dragon (USA) (Beta) (1999-07-12).cue" size="297" sha1="7156e357ce7290c81f84783ead2d5a65b93a2abf" crc="e181aa27" />
   </game>
-  <game name="01 - Games/Spyro 2 - Ripto's Rage!/Spyro 2 - Gateway to Glimmer (Europe) (En,Fr,De,Es,It)">
-    <rom name="Spyro 2 - Gateway to Glimmer (Europe) (En,Fr,De,Es,It).bin" size="747300960" sha1="c394b2d061b7ea6f693275f92a622191db57c7e5" crc="d7443009" />
-    <rom name="Spyro 2 - Gateway to Glimmer (Europe) (En,Fr,De,Es,It).cue" size="120" sha1="755818a3b4967e1e458313711f71d3c973245e7d" crc="1a192ec2" />
-    <rom name="Spyro 2 - Gateway to Glimmer (Europe) (En,Fr,De,Es,It).sbi" size="452" sha1="754858f8f7794de34c602e6e67504ce845594dd3" crc="71683db9" />
+  <game name="01 - Games/Spyro 2 - Ripto's Rage!/Spyro 2 - Gateway to Glimmer (Europe, Australia) (En,Fr,De,Es,It)">
+    <rom name="Spyro 2 - Gateway to Glimmer (Europe, Australia) (En,Fr,De,Es,It).bin" size="747300960" sha1="c394b2d061b7ea6f693275f92a622191db57c7e5" crc="d7443009" />
+    <rom name="Spyro 2 - Gateway to Glimmer (Europe, Australia) (En,Fr,De,Es,It).cue" size="131" sha1="b5ce5f0f1579c3afbce7b9b8fc994e82e78bb413" crc="6b9aa715" />
+    <rom name="Spyro 2 - Gateway to Glimmer (Europe, Australia) (En,Fr,De,Es,It).sbi" size="452" sha1="754858f8f7794de34c602e6e67504ce845594dd3" crc="71683db9" />
   </game>
   <game name="01 - Games/Spyro 2 - Ripto's Rage!/Spyro 2 - Ripto's Rage! (USA)">
     <rom name="Spyro 2 - Ripto's Rage! (USA).bin" size="565371408" sha1="b3a28f8c5ec02dfbd1f9bd47adbe1d75186a5d3f" crc="bc8734f8" />

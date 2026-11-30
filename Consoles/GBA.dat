@@ -2,7 +2,7 @@
 <datafile>
   <header>
     <name>GBA</name>
-    <version>2026-11-15</version>
+    <version>2026-11-22</version>
     <romvault forcepacking="fileonly" />
   </header>
   <game name="01 - Games/007 - Everything or Nothing">
@@ -827,6 +827,9 @@
   <game name="01 - Games/Bee Game, The">
     <rom name="Bee Game, The (USA).gba" size="4194304" sha1="3a073625e7d0f844b940d0d8a71216cdce335a47" crc="da747c99" />
     <rom name="Biene Maja, Die - Klatschmohnwiese in Gefahr (Germany).gba" size="4194304" sha1="f176dfd53fb108919961b71e25093c6e840d2ce3" crc="0363c23f" />
+  </game>
+  <game name="01 - Games/Belzebub">
+    <rom name="Belzebub (World) (En,De) (v1.1) (Aftermarket) (Unl).gba" size="16502740" sha1="56b32c3021a83b850f1ea4420baa900da4a70aee" crc="0e4dbfba" />
   </game>
   <game name="01 - Games/Bengt Swinger of Longarm">
     <rom name="Bengt Swinger of Longarm (World) (Unl).gba" size="434844" sha1="5ce8574548fe0ebd587eddf974f837b44a2d3c6c" crc="e514de30" />
@@ -1975,6 +1978,7 @@
   </game>
   <game name="01 - Games/Donkey Kong 2">
     <rom name="Donkey Kong 2 (USA) (Unl).gba" size="33554432" sha1="b62e1625416f67981cb834c8428603f7800fee5b" crc="006a6afa" />
+    <rom name="Donkey Kong 2 (USA) (Unl).unl" size="120072" sha1="eab454998934260f7b76fb6595543ea114339505" crc="beff35ab" />
   </game>
   <game name="01 - Games/Donkey Kong Country 2">
     <rom name="Donkey Kong Country 2 (Europe) (En,Fr,De,Es,It).gba" size="8388608" sha1="2243e9b8c299744e351bdd9e28bc2212f0840782" crc="aef11223" />
@@ -3184,6 +3188,7 @@
     <rom name="Goodboy Galaxy (World) (En,Ja,Fr,De,Es,Pt-BR,Zh,Ar) (Evercade) (Aftermarket) (Unl).gba" size="32524164" sha1="273bae3d794f2b5a6bea637f67f7d5163ae4bb62" crc="ebb81069" />
     <rom name="Goodboy Galaxy (World) (En,Ja,Fr,De,Es,Pt-BR,Zh,Ar) (v1.2) (Aftermarket) (Unl).gba" size="33554432" sha1="d5574e9180967a323243bde6c90c431ecdd27061" crc="a4a932b1" />
     <rom name="Goodboy Galaxy (World) (En,Ja,Fr,De,Es,Pt-BR,Zh,Ar) (v1.3) (Aftermarket) (Unl).gba" size="33554432" sha1="df5473dbb005816293238095076e8f8c75484f93" crc="159ff629" />
+    <rom name="Goodboy Galaxy (World) (En,Ja,Fr,De,Es,Pt-BR,Zh,Ko,Ar) (v1.4) (Aftermarket) (Unl).gba" size="33554432" sha1="307d28923ebeed4d5f94e7f5837f39c4cb107801" crc="ec2c7f1d" />
   </game>
   <game name="01 - Games/Google Dino Advance">
     <rom name="Google Dino Advance (World) (v1.0.1) (Aftermarket) (Unl).gba" size="109072" sha1="33cc0afc7fbac8948deb75c66b8e097c1d05b2e3" crc="6534185e" />

@@ -2,7 +2,7 @@
 <datafile>
   <header>
     <name>GBC</name>
-    <version>2026-11-15</version>
+    <version>2026-11-29</version>
     <romvault forcepacking="fileonly" />
   </header>
   <game name="01 - Games/007 - The World Is Not Enough">
@@ -1016,6 +1016,9 @@
   <game name="01 - Games/Cruis'n Exotica">
     <rom name="Cruis'n Exotica (USA).gbc" size="2097152" sha1="e3f7bab776d76048a6cf1745fb4d8ecaf2d44f46" crc="9562e7e8" />
   </game>
+  <game name="01 - Games/Crystal Depths">
+    <rom name="Crystal Depths (World) (v1.4) (Aftermarket) (Unl).gbc" size="524288" sha1="90f7b200619207c6f494d1a8b39be048102e7109" crc="b9802c21" />
+  </game>
   <game name="01 - Games/Crystalis">
     <rom name="Crystalis (USA).gbc" size="2097152" sha1="85d9cfaae2ae4995d834cc9b95ec3126707a6332" crc="909bb02d" />
   </game>
@@ -1762,6 +1765,7 @@
   <game name="01 - Games/First Contact Protocol">
     <rom name="First Contact Protocol (World) (Digital) (Aftermarket) (Unl).gbc" size="2097152" sha1="e6d206d460a1c9ef76e59064f58b29283bbe8506" crc="7980e6e4" />
     <rom name="First Contact Protocol (World) (ModRetro Chromatic) (Aftermarket) (Unl).gbc" size="2097152" sha1="ec3c47bb37c8189ca78bf7adf43fee5c1f44d16a" crc="e77be766" />
+    <rom name="First Contact Protocol (World) (v1.1.2) (Digital) (Aftermarket) (Unl).gbc" size="2097152" sha1="325bb9ef796d5624c8d9f823ddea0311e8ddefcd" crc="194e9fcf" />
   </game>
   <game name="01 - Games/Fish Files, The">
     <rom name="Fish Files, The (Europe) (En,Fr,De,Es,It).gbc" size="4194304" sha1="07b071cbbca12234d9ee9bfb0a3f3a47aa2b0bfa" crc="d6abc1f8" />
@@ -2277,6 +2281,7 @@
     <rom name="Green Knight, The (World) (v3.3.3) (Aftermarket) (Unl).gbc" size="1048576" sha1="b5df1e65fed036e5849c8a751e13f5ae84232906" crc="08df9a2e" />
     <rom name="Green Knight, The (World) (v3.4) (Aftermarket) (Unl).gbc" size="1048576" sha1="012b5721a52f9b71dc8a8db6558f950c9a1eec8e" crc="cfed97af" />
     <rom name="Green Knight, The (World) (v4.0) (Aftermarket) (Unl).gbc" size="1048576" sha1="9bf0c9eb14c5409c197fc87dd4793716facda8ce" crc="5997de9d" />
+    <rom name="Green Knight, The (World) (v5.0) (Aftermarket) (Unl).gbc" size="1048576" sha1="13d55eb3d930dd62977a3043ac070f87d9fc0d3c" crc="1e8663c5" />
   </game>
   <game name="01 - Games/Gremlins - Unleashed">
     <rom name="Gremlins - Unleashed (Europe) (En,Fr,De,Es,It,Pt).gbc" size="1048576" sha1="d18e30a434262f7bf46a8db2e5f62ce19b7ecfaa" crc="053bc315" />
@@ -2802,6 +2807,9 @@
   <game name="01 - Games/Joust">
     <rom name="Midway Presents Arcade Hits - Joust &amp; Defender (USA, Europe) (GB Compatible).gbc" size="1048576" sha1="f0f35970517090165797568448b5ef5cad8e4952" crc="4c1ececb" />
   </game>
+  <game name="01 - Games/Judy's Adventure DX">
+    <rom name="Judy's Adventure DX (World) (Aftermarket) (Unl).gbc" size="2097152" sha1="c3b7d37c9532db211c818bb54946734bacc25385" crc="06a88c54" />
+  </game>
   <game name="01 - Games/Judy's Adventure">
     <rom name="Judy's Adventure (World) (v11.3) (GB Compatible) (Aftermarket) (Unl).gbc" size="1048576" sha1="1ccbf555412a417135acea0b7b185a7f795a89da" crc="570a8043" />
   </game>
@@ -2953,6 +2961,9 @@
   <game name="01 - Games/King of Fighters R2">
     <rom name="Gedou Zhizun 2003 (Taiwan) (Unl).gbc" size="1048576" sha1="f43c4055f69a1ff6b325494b5b34c8043914cd9d" crc="f7630d88" />
     <rom name="King of Fighters R2 (Taiwan) (Unl).gbc" size="1048576" sha1="43c2b6f0c3559ed90032cba6569811047f9e20d0" crc="9913e18b" />
+  </game>
+  <game name="01 - Games/King's Return, The">
+    <rom name="King's Return, The (World) (En,Fr) (v1.1) (Aftermarket) (Unl).gbc" size="2097152" sha1="dc2a5e3522aed358c673637bb5c57dd550ae8e97" crc="12516614" />
   </game>
   <game name="01 - Games/Kinniku Banzuke GB - Chousensha wa Kimida!">
     <rom name="Kinniku Banzuke GB - Chousensha wa Kimida! (Japan) (SGB Enhanced) (GB Compatible).gbc" size="1048576" sha1="75d7e35fea257d8da4c1efcdd6ebdca020c648a6" crc="e2e4328b" />
@@ -3193,6 +3204,9 @@
   <game name="01 - Games/Lil' Monster">
     <rom name="Gem Gem Monster (Japan) (SGB Enhanced) (GB Compatible).gbc" size="1048576" sha1="8b1396cf9dbc77246b3443810282b8b9bcb65a67" crc="de7505c0" />
     <rom name="Lil' Monster (USA) (SGB Enhanced) (GB Compatible).gbc" size="1048576" sha1="cb812599f23f8812ff756e269a621de39b1b1def" crc="c6859b34" />
+  </game>
+  <game name="01 - Games/Lilith Complex">
+    <rom name="Lilith Complex (World) (v0.04) (Aftermarket) (Unl).gbc" size="524288" sha1="9e5e03a1a124664221b5eeb48531d1a44afc1534" crc="80e85418" />
   </game>
   <game name="01 - Games/Lion King, The - Simba's Mighty Adventure">
     <rom name="Koenig der Loewen, Der - Simbas grosses Abenteuer (Germany).gbc" size="1048576" sha1="e04daabfdb6c9147a030ffb892bf77eafb1b0ba2" crc="ea11e39c" />
@@ -4030,6 +4044,9 @@
   <game name="01 - Games/Nakayoshi Pet Series 5 - Kawaii Hamster 2">
     <rom name="Nakayoshi Pet Series 5 - Kawaii Hamster 2 (Japan).gbc" size="1048576" sha1="8465423089e87bc5a8f3485403c1b8a9b32915a1" crc="e5ec7be5" />
   </game>
+  <game name="01 - Games/Nathan &amp; Luke - Badasses @ Law">
+    <rom name="Nathan &amp; Luke - Badasses @ Law (World) (GB Compatible) (Aftermarket) (Unl).gbc" size="1048576" sha1="a5900cd91375e69bc6cdeac703a64dfe2a818a93" crc="9825076d" />
+  </game>
   <game name="01 - Games/Nations, The - Land of Legends">
     <rom name="Nations, The - Land of Legends (Europe) (En,De).gbc" size="1048576" sha1="2fa6767632e37dc70d97061cbece2cdbace7ab1c" crc="8c195f49" />
   </game>
@@ -4143,6 +4160,9 @@
   <game name="01 - Games/O'Leary Manager 2000">
     <rom name="O'Leary Manager 2000 (Europe) (En,Fr,De,Es,It,Nl,Ca).gbc" size="1048576" sha1="724aa0f905d7a6e7b9b2b01a477f424ac95eadf9" crc="3485761a" />
   </game>
+  <game name="01 - Games/OXO">
+    <rom name="OXO (World) (Aftermarket) (Unl).gbc" size="65536" sha1="8c6e0373b1b22dc49e6755ff74166b5d61751dd1" crc="d79e63eb" />
+  </game>
   <game name="01 - Games/Octopus Stressus">
     <rom name="Octopus Stressus (World) (GB Compatible) (Aftermarket) (Unl).gbc" size="262144" sha1="e543c39f8e55b1788476b94028a54fc2fc9c7ea0" crc="7ed58128" />
     <rom name="Octopus Stressus (World) (v1.1) (GB Compatible) (Aftermarket) (Unl).gbc" size="262144" sha1="d4fa4e02753a9fe539f70d0927ba5bf9caa02d3c" crc="2c055ef9" />
@@ -4150,6 +4170,11 @@
   <game name="01 - Games/Oddworld Adventures 2">
     <rom name="Oddworld Adventures 2 (Europe) (En,Fr,De,Es,It) (GB Compatible).gbc" size="1048576" sha1="c9d4d1dd1c33a9fa9b54e9f2a7a5f6dd90069b91" crc="4b83b14f" />
     <rom name="Oddworld Adventures 2 (USA) (En,Fr,De,Es,It) (GB Compatible).gbc" size="1048576" sha1="a35ccdf0789ce84df3c12cfe7c4b9b98af08ca9a" crc="5c260d5a" />
+  </game>
+  <game name="01 - Games/Of the World">
+    <rom name="Of the World (World) (Embedded) (GB Compatible) (Aftermarket) (Unl).gbc" size="2097152" sha1="05f2c8131fc413c7de76ee2c4896e75df1e7ae6e" crc="9c7d1e49" />
+    <rom name="Of the World (World) (GB Compatible) (Aftermarket) (Unl).gbc" size="2097152" sha1="0d5e9576931f90de74621641a7aa98f1eecebd57" crc="beca381f" />
+    <rom name="Of the World (World) (v1.1) (GB Compatible) (Aftermarket) (Unl).gbc" size="2097152" sha1="01470fdcb9feb2db166a5c3ceb56b6c3eb249c30" crc="d708cb09" />
   </game>
   <game name="01 - Games/Office Combat">
     <rom name="Office Combat (World) (GB Compatible) (Aftermarket) (Unl).gbc" size="262144" sha1="cd8f18d6e5fabaa130a42e5618e29c5ff26f6a93" crc="9742276d" />
@@ -5944,6 +5969,9 @@
   <game name="01 - Games/Taiyaki Fabulous Museum of Fish">
     <rom name="Taiyaki Fabulous Museum of Fish (World) (v1.4.2) (SGB Enhanced) (GB Compatible) (Aftermarket) (Unl).gbc" size="2097152" sha1="940ec098d7df6db344b253f713d193ed01cb1219" crc="2d12223c" />
   </game>
+  <game name="01 - Games/Taiyaki Fabulous Test Kitchen">
+    <rom name="Taiyaki Fabulous Test Kitchen (World) (Aftermarket) (Unl).gbc" size="2097152" sha1="77bdb273442707f363fd1eebb02456ffd227622b" crc="b664e55c" />
+  </game>
   <game name="01 - Games/Take Your Medicine">
     <rom name="Take Your Medicine (World) (En,Pt) (v1.0) (GB Compatible) (Aftermarket) (Unl).gbc" size="262144" sha1="8c973fafc9576e57a7714bda6425d30cdf7edd2c" crc="255f67de" />
     <rom name="Take Your Medicine (World) (En,Pt) (v1.1) (GB Compatible) (Aftermarket) (Unl).gbc" size="262144" sha1="baa07cfb71e42487eb57490c5b6cdec72e6893f7" crc="31a6b0ff" />
@@ -6420,6 +6448,9 @@
   <game name="01 - Games/Vixen">
     <rom name="Vixen (World) (Aftermarket) (Unl).gbc" size="524288" sha1="90f251f8f481f157de5b3efe3c8e3356ed1314b4" crc="0c347734" />
   </game>
+  <game name="01 - Games/Volvy!">
+    <rom name="Volvy! (World) (Aftermarket) (Unl).gbc" size="524288" sha1="e3391178094a144ffa90d6e15b137e8490baf2ca" crc="d18fdfed" />
+  </game>
   <game name="01 - Games/WCW Mayhem">
     <rom name="WCW Mayhem (USA, Europe).gbc" size="1048576" sha1="ec4e5ab0b78b3a72778700907cccab6306bfd0ea" crc="9f8620d1" />
   </game>
@@ -6558,6 +6589,7 @@
   </game>
   <game name="01 - Games/Wing Warriors">
     <rom name="Wing Warriors (World) (En,Fr,Es) (EGS) (GB Compatible) (Aftermarket) (Unl).gbc" size="131072" sha1="039874148f27ffe533de4ef086f29e724a3217a9" crc="7328cfb6" />
+    <rom name="Wing Warriors (World) (En,Fr,Es) (Incube8 Games) (GB Compatible) (Aftermarket) (Unl).gbc" size="131072" sha1="3f6ef56b80d22dfe9d9dd1ff5a4e456de205613d" crc="b43267ce" />
     <rom name="Wing Warriors (World) (En,Fr,Es) (Kitmaker) (GB Compatible) (Aftermarket) (Unl).gbc" size="131072" sha1="20e8daa159ceddace966afd3cd19eae71bb3bf6f" crc="5179988b" />
   </game>
   <game name="01 - Games/Wing Warriors/~Prototypes and Betas">
@@ -6572,6 +6604,7 @@
     <rom name="Wink and the Broken Robot (World) (GB Compatible) (Aftermarket) (Unl).gbc" size="4194304" sha1="fb6831ee69253d170b6455dd9bf79eccae0ba17a" crc="25402b79" />
     <rom name="Wink and the Broken Robot (World) (SGB Enhanced) (GB Compatible) (Aftermarket) (Unl).gbc" size="4194304" sha1="8652620dc9c967ba5df0a66e04c1f70de8ff0092" crc="2fc91991" />
     <rom name="Wink and the Broken Robot (World) (v2.1) (Playtiles) (GB Compatible) (Aftermarket) (Unl).gbc" size="4194304" sha1="9c0ffeb539f90756c1dc76832373161ec37e58b6" crc="78b686c5" />
+    <rom name="Wink and the Broken Robot (World) (v2.2) (Aftermarket) (Unl).gbc" size="4194304" sha1="c4efe45ac84cef1483fc3f6945ece9e699e99f05" crc="56fcc17f" />
     <rom name="Wink and the Broken Robot (World) (v2.2) (Playtiles) (GB Compatible) (Aftermarket) (Unl).gbc" size="4194304" sha1="4b05e833e09911ea53749a805df288976c495235" crc="91b4831d" />
   </game>
   <game name="01 - Games/Wink and the Broken Robot/~Prototypes and Betas">
@@ -6662,7 +6695,7 @@
   <game name="01 - Games/Worms Armageddon">
     <rom name="Worms Armageddon (Europe) (En,Fr,De,Es,It,Nl).gbc" size="1048576" sha1="0bff9f46f2c455e98a5f0d9c0d560eda88d939de" crc="cb04f34d" />
     <rom name="Worms Armageddon (USA) (En,Fr,Es).gbc" size="1048576" sha1="ec587a3660298f95bf85f4471a626727b5fe6d7c" crc="e241edde" />
-    <rom name="Worms Armageddon (World) (Limited Run Games).gbc" size="1048576" sha1="5fce1d1b6a7cfa994808d473602f569537dc0231" crc="626dfadb" />
+    <rom name="Worms Armageddon (World) (En,Fr,Es) (Limited Run Games).gbc" size="1048576" sha1="5fce1d1b6a7cfa994808d473602f569537dc0231" crc="626dfadb" />
   </game>
   <game name="01 - Games/Worms Armageddon/~Prototypes and Betas">
     <rom name="Worms Armageddon (Europe) (Beta).gbc" size="1048576" sha1="b0b14b13ec7cffb04efbf0dcdd93a2eea679ea0c" crc="66fda365" />
@@ -6903,6 +6936,9 @@
   <game name="01 - Games/Yurivania III - Circle of the Polycule">
     <rom name="Yurivania III - Circle of the Polycule (World) (v1.4) (Aftermarket) (Unl).gbc" size="2097152" sha1="91178b5ba17e891060badf0c7681e6a76052de97" crc="439b087f" />
     <rom name="Yurivania III - Circle of the Polycule (World) (v1.5) (Aftermarket) (Unl).gbc" size="2097152" sha1="59dd1d43576c56c8843df2307a5c2ae0ec5331f7" crc="0ebd50fe" />
+  </game>
+  <game name="01 - Games/ZERO">
+    <rom name="ZERO (World) (Aftermarket) (Unl).gbc" size="1048576" sha1="8956f7c27506db3162c6314ef0cd50dfa3a33fa2" crc="bd6689be" />
   </game>
   <game name="01 - Games/Zagan Warrior">
     <rom name="Zagan Warrior (World) (Aftermarket) (Unl).gbc" size="262144" sha1="99d9267946e7bf26942a8276863ba50ef0b8f90e" crc="e770f71a" />

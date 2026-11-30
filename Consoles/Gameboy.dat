@@ -2,7 +2,7 @@
 <datafile>
   <header>
     <name>Gameboy</name>
-    <version>2026-11-15</version>
+    <version>2026-11-22</version>
     <romvault forcepacking="fileonly" />
   </header>
   <game name="01 - Games/10-Pin Bowling/~Prototypes and Betas">
@@ -152,6 +152,9 @@
   <game name="01 - Games/Alleyway">
     <rom name="Alleyway (World).gb" size="32768" sha1="0cf2b8d0428f389f5361f67a0cd1ace05a1c75cc" crc="5cc01586" />
     <rom name="Mani 4 in 1 - Tetris + Alleyway + Yakuman + Tennis (China) (Ja).gb" size="262144" sha1="dfe46e066c599c17e684ddda3fd74c5357910630" crc="0c38a775" />
+  </game>
+  <game name="01 - Games/Allie">
+    <rom name="Allie (World) (Aftermarket) (Unl).gb" size="524288" sha1="49e844c29557025f5f9ff58805f072a18688bb6c" crc="29a7ed1b" />
   </game>
   <game name="01 - Games/Alphamax">
     <rom name="Alphamax (World) (Aftermarket) (Unl).gb" size="131072" sha1="798dda34d04a06dcee32f44f8a4a045caf734927" crc="8b493b41" />
@@ -1068,6 +1071,9 @@
     <rom name="Super Mario 4 (Unknown) (Ja) (Pirate).gb" size="131072" sha1="f0da6eced7492bf51ae5575522cca58726c34feb" crc="d9f3eb9f" />
     <rom name="Super Mario Land 4 (Unknown) (Ja) (Pirate).gb" size="131072" sha1="475ecf3a537dc3c139969c148ee4423394fc247e" crc="e94ac677" />
   </game>
+  <game name="01 - Games/Crow's Hoard, The">
+    <rom name="Crow's Hoard, The (World) (Aftermarket) (Unl).gb" size="262144" sha1="4cfb458e92aca0ec0e5966b09c9d58f32433c3b7" crc="84670cb4" />
+  </game>
   <game name="01 - Games/Crow's Life, A">
     <rom name="Crow's Life, A (World) (Aftermarket) (Unl).gb" size="32768" sha1="08624040b2a69f064e381af92561356202884bc8" crc="b5b12311" />
   </game>
@@ -1468,6 +1474,9 @@
     <rom name="DuckTales (Europe).gb" size="65536" sha1="04aa9c515c2ede8fdf37b29e69c44481f8a8630c" crc="ac6483dc" />
     <rom name="DuckTales (Japan).gb" size="65536" sha1="ce734cc3548f1d5a0cb26017b29b714f23d80c0f" crc="5b5410f5" />
     <rom name="DuckTales (USA).gb" size="65536" sha1="93460364e33e8fb09a0659738044d0297cd4df69" crc="2bbbb54d" />
+  </game>
+  <game name="01 - Games/Dung03ns">
+    <rom name="Dung03ns (World) (Aftermarket) (Unl).gb" size="524288" sha1="90342baeab6b36a09e7af5f463686aff5c0c675b" crc="4b4df54f" />
   </game>
   <game name="01 - Games/Dungeon Land">
     <rom name="Dungeon Land (Japan).gb" size="131072" sha1="e354b0e78992f66bd598399998790231ff81b86f" crc="11be4b45" />
@@ -2018,6 +2027,9 @@
   <game name="01 - Games/Golf">
     <rom name="Golf (World).gb" size="131072" sha1="2acee1a14ba611e73b0b7d6bce170107213fcc0c" crc="6ed10383" />
   </game>
+  <game name="01 - Games/Goodbye.exe">
+    <rom name="Goodbye.exe (World) (Aftermarket) (Unl).gb" size="131072" sha1="e8a126f1cca482481cc3f159f2da99f7c7e1023e" crc="15a02afb" />
+  </game>
   <game name="01 - Games/Goukaku Boy GOLD - Shikakui Atama o Maruku Suru - Joushiki no Sho">
     <rom name="Goukaku Boy GOLD - Shikakui Atama o Maruku Suru - Joushiki no Sho (Japan) (IE Institute).gb" size="1048576" sha1="a6ab7420a2d69d62338bc03dc4e0e46b0dc8429b" crc="26772e04" />
     <rom name="Goukaku Boy GOLD - Shikakui Atama o Maruku Suru - Joushiki no Sho (Japan) (Imagineer).gb" size="1048576" sha1="d367f2dab5eacb10e785a13a2550ca7cc3e54177" crc="5d43a385" />
@@ -2319,6 +2331,9 @@
   </game>
   <game name="01 - Games/Hyper Lode Runner/~Prototypes and Betas">
     <rom name="Hyper Lode Runner (Japan) (En) (Possible Proto).gb" size="32768" sha1="37d0f2cbac0f95af8b22dea0c882612681ec5cc8" crc="3fc21b74" />
+  </game>
+  <game name="01 - Games/I Hope She's Doing Well">
+    <rom name="I Hope She's Doing Well (World) (Aftermarket) (Unl).gb" size="524288" sha1="88fddce54deaf792a2090ff2c2d256dafb40ac05" crc="39aa469d" />
   </game>
   <game name="01 - Games/If">
     <rom name="If (World) (Aftermarket) (Unl).gb" size="1048576" sha1="c11d8dc9ce96133f679678b07822a82f985e16f9" crc="be7e4454" />
@@ -5618,6 +5633,9 @@
   </game>
   <game name="01 - Games/Uno 2 - Small World">
     <rom name="Uno 2 - Small World (Japan) (SGB Enhanced).gb" size="131072" sha1="d2d281da240779a3605356513132687a485c0b39" crc="a7ad65ef" />
+  </game>
+  <game name="01 - Games/Until You Remember">
+    <rom name="Until You Remember (World) (Aftermarket) (Unl).gb" size="2097152" sha1="ed95d653ae28c0032529c46995c70ad6996dcab7" crc="f7fb2aa6" />
   </game>
   <game name="01 - Games/Urban Strike">
     <rom name="Urban Strike (USA, Europe) (SGB Enhanced).gb" size="524288" sha1="6bc1010aad73d2cde677f897adb77684d9b508ed" crc="89625945" />
