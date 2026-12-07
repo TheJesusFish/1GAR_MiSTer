@@ -2,7 +2,7 @@
 <datafile>
   <header>
     <name>GBC</name>
-    <version>2026-11-29</version>
+    <version>2026-12-06</version>
     <romvault forcepacking="fileonly" />
   </header>
   <game name="01 - Games/007 - The World Is Not Enough">
@@ -295,6 +295,9 @@
     <rom name="Asteroids (USA, Europe) (GB Compatible).gbc" size="1048576" sha1="026f031e1bb787a4390e7873227dcb52a069a6e0" crc="89d5d936" />
     <rom name="Asteroids (World) (ModRetro Chromatic).gbc" size="262144" sha1="6b126636bf79caa010425e31ac08d8e4f3bf1a8d" crc="56d61ded" />
   </game>
+  <game name="01 - Games/Astral Flux - Origins">
+    <rom name="Astral Flux - Origins (World) (ModRetro Chromatic) (Aftermarket) (Unl).gbc" size="2097152" sha1="1504d2884e54e76746a120a08a64f22607bf0f54" crc="9937fa1d" />
+  </game>
   <game name="01 - Games/Astral Possession">
     <rom name="Astral Possession (World) (GB Compatible) (Aftermarket) (Unl).gbc" size="262144" sha1="0d5e4098b62e93c68108cfd5b767d45241ec6963" crc="788043b5" />
   </game>
@@ -534,6 +537,9 @@
   </game>
   <game name="01 - Games/Blade">
     <rom name="Blade (USA, Europe).gbc" size="1048576" sha1="aaad2f4ed8dbb4455704896f8ff0bc70e7d50b65" crc="2dd5907f" />
+  </game>
+  <game name="01 - Games/Blast Girl">
+    <rom name="Blast Girl (World) (Aftermarket) (Unl).gbc" size="2097152" sha1="3a24fe1319d130e257880e818af11c3ed8e1ba83" crc="63fe514e" />
   </game>
   <game name="01 - Games/Blaster Master - Enemy Below">
     <rom name="Blaster Master - Enemy Below (USA, Europe) (SGB Enhanced) (GB Compatible).gbc" size="1048576" sha1="8b2e83d7f2b7d72d5cc1ac81c28c2173ad2fc9ba" crc="2f91e17c" />
@@ -1208,6 +1214,9 @@
     <rom name="Delia - The Traveling Witch (World) (v2.0) (Playtiles) (SGB Enhanced) (GB Compatible) (Aftermarket) (Unl).gbc" size="2097152" sha1="ca76c3b8cdf3bbb039c55054388281ca3686bd69" crc="0b0edb0d" />
     <rom name="Delia - The Traveling Witch (World) (v2.0) (SGB Enhanced) (GB Compatible) (Aftermarket) (Unl).gbc" size="2097152" sha1="f650416fdc132928c12cb3e42ab9269538331998" crc="2648ce84" />
   </game>
+  <game name="01 - Games/Demon Fish Dead Ahead">
+    <rom name="Demon Fish Dead Ahead (World) (v1.2) (Aftermarket) (Unl).gbc" size="2097152" sha1="505f850fb0743c6732f014bb5fb25188a2abfd7b" crc="c74c2db1" />
+  </game>
   <game name="01 - Games/Denki Blocks!">
     <rom name="Denki Blocks! (Europe) (En,Fr,De,Es,It).gbc" size="1048576" sha1="cf4037db23525937e6dceea7343a9ea7a22f928d" crc="38f00974" />
   </game>
@@ -1744,6 +1753,9 @@
   <game name="01 - Games/Fillo - Crystal Version">
     <rom name="Fillo - Crystal Version (World) (Aftermarket) (Unl).gbc" size="524288" sha1="2ffc4199d94f8b29b3f84b7bdb2694154a0bd285" crc="88bb855c" />
   </game>
+  <game name="01 - Games/Final Honor - Paid in Full">
+    <rom name="Final Honor - Paid in Full (World) (AI generated) (Aftermarket) (Unl).gbc" size="8388608" sha1="6244088ac7ffd35ec94279aa504a08aad6e52019" crc="5e3c7468" />
+  </game>
   <game name="01 - Games/Find Out">
     <rom name="Find Out (World) (GB Compatible) (Aftermarket) (Unl).gbc" size="262144" sha1="3605a96f6713157a88e4d88989d2e2f11b9db42f" crc="5f8b660e" />
   </game>
@@ -1796,6 +1808,9 @@
   </game>
   <game name="01 - Games/Flintstones, The - Burgertime in Bedrock/~Prototypes and Betas">
     <rom name="Flintstones, The - Burgertime in Bedrock (Europe) (En,Fr,De,Es,It) (Beta).gbc" size="1048576" sha1="80ec102f3cf45602c6facffcdd44232650897dab" crc="ecccd908" />
+  </game>
+  <game name="01 - Games/Fliplock - The Cosmic Blocks">
+    <rom name="Fliplock - The Cosmic Blocks (World) (Aftermarket) (Unl).gbc" size="262144" sha1="d7a512d2c524c33effdf5777de86efa2d398b41b" crc="f997409a" />
   </game>
   <game name="01 - Games/Flipper &amp; Lopaka">
     <rom name="Flipper &amp; Lopaka (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da).gbc" size="1048576" sha1="3d538b78ef5f1238f47531c069921056b00e33b3" crc="08b9e4aa" />
@@ -2669,6 +2684,7 @@
   <game name="01 - Games/Inspector Waffles Early Days">
     <rom name="Inspector Waffles Early Days (World) (En,Fr) (Digital) (GB Compatible) (Aftermarket) (Unl).gbc" size="2097152" sha1="afe34da00f3d169029b4962f3b1732488668b984" crc="b01db7d0" />
     <rom name="Inspector Waffles Early Days (World) (En,Fr) (Playtiles) (GB Compatible) (Aftermarket) (Unl).gbc" size="2097152" sha1="078615f8c0b282c2024b450f1ae4083b18220e5d" crc="56da5c78" />
+    <rom name="Inspector Waffles Early Days (World) (En,Fr) (SGB Enhanced) (GB Compatible) (Aftermarket) (Unl).gbc" size="2097152" sha1="99bd6a4b778a1ce2f987ea0264145c19d3eb1331" crc="90375e02" />
     <rom name="Inspector Waffles Early Days (World) (En,Fr) (v2) (Digital) (SGB Enhanced) (GB Compatible) (Aftermarket) (Unl).gbc" size="2097152" sha1="2da6bb0630f44ab3984d4b8bf63adee796631209" crc="d715af35" />
   </game>
   <game name="01 - Games/International Karate 2000">
@@ -3509,6 +3525,9 @@
     <rom name="Hejin Zhuangbei II (Taiwan) (Unl).gbc" size="2097152" sha1="6a15fc7dbb3b9d7c130b9a25b568d39c655d68ca" crc="ef4bbb34" />
     <rom name="Matel Gear II (Taiwan) (En) (Unl).gbc" size="2097152" sha1="64da797bb0b6fe97b1956443f7bed4555436af46" crc="55494332" />
   </game>
+  <game name="01 - Games/Matt Christiansen Media Mayhem">
+    <rom name="Matt Christiansen Media Mayhem (World) (Aftermarket) (Unl).gbc" size="1048576" sha1="c025af7452d30fa8f78ade592d484710e591a025" crc="0f372441" />
+  </game>
   <game name="01 - Games/Maus, Die - Verrueckte Olympiade">
     <rom name="Maus, Die - Verrueckte Olympiade (Germany).gbc" size="1048576" sha1="861f53ec6d5981b5f5237777fd776299d90f4cc0" crc="fd11138e" />
   </game>
@@ -4159,6 +4178,9 @@
   </game>
   <game name="01 - Games/O'Leary Manager 2000">
     <rom name="O'Leary Manager 2000 (Europe) (En,Fr,De,Es,It,Nl,Ca).gbc" size="1048576" sha1="724aa0f905d7a6e7b9b2b01a477f424ac95eadf9" crc="3485761a" />
+  </game>
+  <game name="01 - Games/ORBOTORY">
+    <rom name="ORBOTORY (World) (Aftermarket) (Unl).gbc" size="1048576" sha1="c8bfb6eb83df2c09f8d80fe731a7b08079876ef6" crc="c6b307bb" />
   </game>
   <game name="01 - Games/OXO">
     <rom name="OXO (World) (Aftermarket) (Unl).gbc" size="65536" sha1="8c6e0373b1b22dc49e6755ff74166b5d61751dd1" crc="d79e63eb" />
@@ -5969,6 +5991,9 @@
   <game name="01 - Games/Taiyaki Fabulous Museum of Fish">
     <rom name="Taiyaki Fabulous Museum of Fish (World) (v1.4.2) (SGB Enhanced) (GB Compatible) (Aftermarket) (Unl).gbc" size="2097152" sha1="940ec098d7df6db344b253f713d193ed01cb1219" crc="2d12223c" />
   </game>
+  <game name="01 - Games/Taiyaki Fabulous Test Kitchen Plus">
+    <rom name="Taiyaki Fabulous Test Kitchen Plus (World) (Aftermarket) (Unl).gbc" size="2097152" sha1="eccabd81095c13c37eac881a0cd5f55b94e832bd" crc="22e41383" />
+  </game>
   <game name="01 - Games/Taiyaki Fabulous Test Kitchen">
     <rom name="Taiyaki Fabulous Test Kitchen (World) (Aftermarket) (Unl).gbc" size="2097152" sha1="77bdb273442707f363fd1eebb02456ffd227622b" crc="b664e55c" />
   </game>
@@ -6021,11 +6046,11 @@
     <rom name="Tattoo Dungeon (World) (Aftermarket) (Unl).gbc" size="4194304" sha1="a1b3b515e0e037adfcb36b1a2c3d4d677fea0969" crc="eef1a440" />
     <rom name="Tattoo Dungeon (World) (Playtiles) (Aftermarket) (Unl).gbc" size="4194304" sha1="9d398cab07e90a063de77d803821125d7ce967e1" crc="f0761b80" />
     <rom name="Tattoo Dungeon (World) (v1.1) (Aftermarket) (Unl).gbc" size="4194304" sha1="518467c0720fdfed94a9cfd4c7a57029951c0958" crc="af47be29" />
+    <rom name="Tattoo Dungeon (World) (v1.1) (Playtiles) (Aftermarket) (Unl).gbc" size="4194304" sha1="a0b644846c6698fcf002e28a723eda00a6223f32" crc="b5a17e42" />
     <rom name="Tattoo Dungeon (World) (v1.2) (Aftermarket) (Unl).gbc" size="4194304" sha1="c9bd7220be7909e909e1c2642bb318cbb54bf82a" crc="88f976cb" />
     <rom name="Tattoo Dungeon (World) (v1.2) (Playtiles) (Aftermarket) (Unl).gbc" size="4194304" sha1="4e641f43b961552d701bd664bbbf4af54e6b71ce" crc="b244b90d" />
     <rom name="Tattoo Dungeon (World) (v1.2.1) (Aftermarket) (Unl).gbc" size="4194304" sha1="f56016afdb49b9b9c3b5defe9673d0ea51b9277a" crc="7795209c" />
     <rom name="Tattoo Dungeon (World) (v1.3) (Aftermarket) (Unl).gbc" size="4194304" sha1="04b6761629660c0e4204b3e0ee8b0f20c5a21823" crc="26e56c40" />
-    <rom name="playtiles_tattoo-dungeon.gbc" size="4194304" sha1="a0b644846c6698fcf002e28a723eda00a6223f32" crc="b5a17e42" />
   </game>
   <game name="01 - Games/Taxi 2">
     <rom name="Taxi 2 (France).gbc" size="1048576" sha1="76927fbf52a4c53dcd58208439eb3f285ec568fb" crc="0fd9fff0" />

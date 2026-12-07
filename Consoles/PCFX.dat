@@ -2,7 +2,7 @@
 <datafile>
   <header>
     <name>PCFX</name>
-    <version>2026-10-16</version>
+    <version>2026-12-05</version>
     <romvault forcepacking="fileonly" />
   </header>
   <game name="01 - Games/Aa Megami-sama/Aa Megami-sama (Japan)">
@@ -129,6 +129,11 @@
     <rom name="Blue Breaker - Ken yori mo Hohoemi o (Japan) (Track 2).bin" size="727650000" sha1="0a1dc5691bf64c6c35339db999f03fae5810b3c1" crc="af3882f4" />
     <rom name="Blue Breaker - Ken yori mo Hohoemi o (Japan).cue" size="2213" sha1="b642290e4f5b705a50d9e00f8e0d877a27bbb3a8" crc="6379669f" />
   </game>
+  <game name="01 - Games/Blue Breaker - Ken yori mo Hohoemi o/~Translations/Blue Breaker - Ken yori mo Hohoemi o (Japan) [T-En by TruMisery v0.5 (Public Beta)]">
+    <rom name="Blue Breaker - Ken yori mo Hohoemi o (Japan) (Track 1).bin" size="13121808" sha1="e29d875f28eae7d30faeacbe86f1c426c51f0a0d" crc="765e237a" />
+    <rom name="Blue Breaker - Ken yori mo Hohoemi o (Japan) (Track 2).bin" size="734548416" sha1="359a89441b82e7e227734b13d5351c8eb79f6485" crc="5eb08f96" />
+    <rom name="Blue Breaker - Ken yori mo Hohoemi o (Japan) [T-En by TruMisery v0.5 (Public Beta)].cue" size="2213" sha1="b642290e4f5b705a50d9e00f8e0d877a27bbb3a8" crc="6379669f" />
+  </game>
   <game name="01 - Games/Boundary Gate - Daughter of Kingdom/Boundary Gate - Daughter of Kingdom (Japan)">
     <rom name="Boundary Gate - Daughter of Kingdom (Japan) (Track 01).bin" size="9807840" sha1="f65d769a8f0ba60a5003aa985da6adc7c3c73eeb" crc="fe689557" />
     <rom name="Boundary Gate - Daughter of Kingdom (Japan) (Track 02).bin" size="64625904" sha1="7fca4196b5aed31ae2a3e2500b4ef1f537ea4576" crc="863f8084" />
@@ -223,6 +228,9 @@
     <rom name="Boundary Gate - Daughter of Kingdom (Japan) (Track 91).bin" size="710304" sha1="cc46812e203447add365f21c1b3e115dd1d2190f" crc="ca434be4" />
     <rom name="Boundary Gate - Daughter of Kingdom (Japan).cue" size="10539" sha1="6b44948376a338ec7b467574149955c205c3d503" crc="3def1a9d" />
   </game>
+  <game name="01 - Games/Boundary Gate - Daughter of Kingdom/~Translations/Boundary Gate - Daughter of Kingdom (Japan) [T-En by BeanutROM v1.0]">
+    <rom name="Boundary Gate - Daughter of Kingdom (Japan) [T-En by BeanutROM v1.0].chd" size="168159339" sha1="1437e4c0c4cc3a98d26906f1740fb322dc6ce759" crc="ba1f0568" />
+  </game>
   <game name="01 - Games/Can Can Bunny Extra DX/Can Can Bunny Extra DX (Japan)">
     <rom name="Can Can Bunny Extra DX (Japan) (Track 1).bin" size="6552672" sha1="966d4511ae5d160be51098c67762d6eec8178d40" crc="032abddc" />
     <rom name="Can Can Bunny Extra DX (Japan) (Track 2).bin" size="1260672" sha1="fdde0761a6f34382e12d95e0c540886b372fd288" crc="26ff271c" />
@@ -281,6 +289,9 @@
     <rom name="Cutey Honey FX (Japan) (Track 2).bin" size="656549040" sha1="1dd574364e40cb90dd0ff25940fe8df9e6793edf" crc="737d68bd" />
     <rom name="Cutey Honey FX (Japan).cue" size="237" sha1="bcf1b3b1036b6c5edadb119925e1525579a1a008" crc="04aa1bac" />
   </game>
+  <game name="01 - Games/Cutey Honey FX/~Translations/Cutey Honey FX (Japan) [T-En by Paul Daniel v1.1]">
+    <rom name="Cutey Honey FX (Japan) [T-En by Paul Daniel v1.1].chd" size="534149583" sha1="540adb3a0c1703c3463b7fde86790b894c28601f" crc="5dc0a59c" />
+  </game>
   <game name="01 - Games/Doukyuusei 2/Doukyuusei 2 (Japan)">
     <rom name="Doukyuusei 2 (Japan) (Track 1).bin" size="9984240" sha1="f9cefe79e72dc154952d60e80d16a84817e4b089" crc="fa6859da" />
     <rom name="Doukyuusei 2 (Japan) (Track 2).bin" size="1561728" sha1="bcf22fd6da0ae4d5bdd57a6dacf7fbcdc2c3e44c" crc="60c0de2d" />
@@ -307,16 +318,21 @@
     <rom name="Farland Story FX (Japan) (Track 5).bin" size="9495024" sha1="51026c02b8f16a8804a16f504191ec5b5407bddd" crc="b514239b" />
     <rom name="Farland Story FX (Japan).cue" size="549" sha1="8df651af71ccd1976bc1cb34657ee77cdd29834f" crc="5a87cd63" />
   </game>
-  <game name="01 - Games/Farland Story FX/~Translations/Farland Story FX (Japan) [T-En by Djlpap R2] [Add by hasnopants v4]">
-    <rom name="Farland Story FX (Japan) [T-En by Djlpap R2] [Add by hasnopants v4].chd" size="430199801" sha1="f120c24bded80f36965e9e8132456bbd199d9005" crc="b0d619cc" />
-  </game>
   <game name="01 - Games/Farland Story FX/~Translations/Farland Story FX (Japan) [T-En by Djlpap R2]">
     <rom name="Farland Story FX (Japan) [T-En by Djlpap R2].chd" size="429262275" sha1="e8e5ad270fb5470809a05ada1e53b513f4ecb9db" crc="f010b093" />
+  </game>
+  <game name="01 - Games/Farland Story FX/~Translations/Farland Story FX (Japan) [T-En by Djlpap R2] [Add by hasnopants v4]">
+    <rom name="Farland Story FX (Japan) [T-En by Djlpap R2] [Add by hasnopants v4].chd" size="430199801" sha1="f120c24bded80f36965e9e8132456bbd199d9005" crc="b0d619cc" />
   </game>
   <game name="01 - Games/Fire Woman Matoigumi/Fire Woman Matoigumi (Japan)">
     <rom name="Fire Woman Matoigumi (Japan) (Track 1).bin" size="11687088" sha1="d843849a3879560e0f53a4c126b6a43c368ddc82" crc="4d24ecd2" />
     <rom name="Fire Woman Matoigumi (Japan) (Track 2).bin" size="594573840" sha1="153c8a5c3bfedf1432ca4d8911984acf86004917" crc="ad52b608" />
     <rom name="Fire Woman Matoigumi (Japan).cue" size="410" sha1="7d05aaffff00dd94b2627dcbcc8933eb5298cedb" crc="c0227a89" />
+  </game>
+  <game name="01 - Games/Fire Woman Matoigumi/~Translations/Fire Woman Matoigumi (Japan) [T-En by suddenlythis v1.0.1]">
+    <rom name="Fire Woman Matoigumi (Japan) (Track 1).bin" size="11687088" sha1="d843849a3879560e0f53a4c126b6a43c368ddc82" crc="4d24ecd2" />
+    <rom name="Fire Woman Matoigumi (Japan) [T-En by suddenlythis v1.0.1].cue" size="390" sha1="4b4224966636c44309cde35570d9da52cb0d913f" crc="4170d794" />
+    <rom name="Fire Woman Matoigumi EN (Track 2).bin" size="705783456" sha1="0f88e8b62a068243a64b0fb581f8559a3866d35f" crc="cf9bb8e6" />
   </game>
   <game name="01 - Games/First Kiss Story/First Kiss Story (Japan)">
     <rom name="First Kiss Story (Japan) (Track 1).bin" size="2660112" sha1="21136318a2410973a30b497e996fc340c878c492" crc="b6c9a477" />
@@ -346,6 +362,13 @@
     <rom name="Hataraku Shoujo - Tekipaki Working Love FX (Japan) (Track 4).bin" size="31314528" sha1="551890ff71c3f6c93e90dba82b7388755b1bc920" crc="b34c7f64" />
     <rom name="Hataraku Shoujo - Tekipaki Working Love FX (Japan) (Track 5).bin" size="40202736" sha1="88b86298c198ba121fea95ec4f418010b80a3dfa" crc="0107b010" />
     <rom name="Hataraku Shoujo - Tekipaki Working Love FX (Japan).cue" size="684" sha1="47075d7776384f79c50758b1c7c4dd2531a56018" crc="a5d3b43b" />
+  </game>
+  <game name="01 - Games/HuneX Fighters '98/HuneX Fighters '98 (Japan) [T-En by Paul Daniel Remastered v1.0]">
+    <rom name="HuneX Fighters '98 (Japan) [T-En by Paul Daniel Remastered v1.0] (Track 01).bin" size="2660112" sha1="21136318a2410973a30b497e996fc340c878c492" crc="b6c9a477" />
+    <rom name="HuneX Fighters '98 (Japan) [T-En by Paul Daniel Remastered v1.0] (Track 02).bin" size="744948960" sha1="3d103d4afd9c67dc77956123148003bc6a9bacb7" crc="cb70d24d" />
+    <rom name="HuneX Fighters '98 (Japan) [T-En by Paul Daniel Remastered v1.0] (Track 03).bin" size="15676080" sha1="30444b20b46ae79d072f27064bc9e36f60b048b7" crc="00902e86" />
+    <rom name="HuneX Fighters '98 (Japan) [T-En by Paul Daniel Remastered v1.0] (Track 04).bin" size="1206576" sha1="30907381e21333f0d604387f8484d4a9aa1cdf9f" crc="054628fd" />
+    <rom name="HuneX Fighters '98 (Japan) [T-En by Paul Daniel Remastered v1.0].cue" size="735" sha1="e28caa7326d814c1bd07b0ccaed9181eb1b3d27f" crc="8df740a4" />
   </game>
   <game name="01 - Games/J. B. Harold - Blue Chicago Blues/J. B. Harold - Blue Chicago Blues (Japan)">
     <rom name="J. B. Harold - Blue Chicago Blues (Japan) (Disc 1) (Track 1).bin" size="9807840" sha1="f65d769a8f0ba60a5003aa985da6adc7c3c73eeb" crc="fe689557" />
@@ -380,6 +403,9 @@
     <rom name="Kishin Douji Zenki FX - Vajra Fight (Japan) (Track 19).bin" size="39372480" sha1="a3453bda7dab1622cda936fa2d58b31105a4cd9a" crc="00326a60" />
     <rom name="Kishin Douji Zenki FX - Vajra Fight (Japan) (Track 20).bin" size="15784272" sha1="ca8c8b358d30faaeae3824e1a9ce47dbfd2037a0" crc="82e69c1c" />
     <rom name="Kishin Douji Zenki FX - Vajra Fight (Japan).cue" size="2351" sha1="592903d02cad3195dbc605b20d6f375e4e18f60c" crc="3d4692b5" />
+  </game>
+  <game name="01 - Games/Kishin Douji Zenki FX - Vajra Fight/~Translations/Kishin Douji Zenki FX - Vajra Fight (Japan) [T-En by TruMisery v1.9]">
+    <rom name="Kishin Douji Zenki FX - Vajra Fight (Japan) [T-En by TruMisery v1.9].chd" size="517349862" sha1="dbe009feb93f74911b13e1675e2f16c300bb32c5" crc="1091e5ce" />
   </game>
   <game name="01 - Games/Kokuu Hyouryuu - Nirgends/Kokuu Hyouryuu - Nirgends (Japan)">
     <rom name="Kokuu Hyouryuu - Nirgends (Japan) (Track 1).bin" size="10035984" sha1="e430b7a467c2b2ea4cd4664f01e82a84cffe5d9e" crc="0208609f" />
@@ -568,6 +594,9 @@
     <rom name="Miraculum - The Last Revelation (Japan) (Track 2).bin" size="732779712" sha1="a95450e4ba2703989141a9d527193cabe248c24f" crc="a2e5e9e2" />
     <rom name="Miraculum - The Last Revelation (Japan).cue" size="271" sha1="2fde64eb6133b342a31208fb020025c61facc7f9" crc="cd59fb2b" />
   </game>
+  <game name="01 - Games/Miraculum - The Last Revelation/~Translations/Miraculum - The Last Revelation (Japan) [T-En by TruMisery 2026-11-28]">
+    <rom name="Miraculum - The Last Revelation (Japan) [T-En by TruMisery 2026-11-28].chd" size="484312017" sha1="04eaa689b909d5a2009579e29828450aa517b5f6" crc="40e0d27a" />
+  </game>
   <game name="01 - Games/Ojousama Sousamou/Ojousama Sousamou (Japan)">
     <rom name="Ojousama Sousamou (Japan) (Track 01).bin" size="20834016" sha1="8639fa03d039f12133c3a0e61f8395be5297b69a" crc="9bdc97dd" />
     <rom name="Ojousama Sousamou (Japan) (Track 02).bin" size="4885104" sha1="2b67306ca9d335e792ff5b970923f9bca807824d" crc="8594b98a" />
@@ -602,6 +631,9 @@
     <rom name="Ojousama Sousamou (Japan) (Track 31).bin" size="16560432" sha1="fc823d2322a9fd2c1395308aacb1c6bed79155f0" crc="f7a6cec4" />
     <rom name="Ojousama Sousamou (Japan).cue" size="3101" sha1="18706d06fac8cc205620d5ff9b5c63d38f8488ab" crc="9433f4fe" />
   </game>
+  <game name="01 - Games/Ojousama Sousamou/~Translations/Ojousama Sousamou (Japan) [T-En by Filler V287 (Public Beta 1)]">
+    <rom name="Ojousama Sousamou (Japan) [T-En by Filler V287 (Public Beta 1)].chd" size="346079714" sha1="976fb482936a5713c0307641a20bd1fc3a3829ee" crc="6722fdd5" />
+  </game>
   <game name="01 - Games/Pachio-kun FX - Maboroshi no Shima Daisakusen/Pachio-kun FX - Maboroshi no Shima Daisakusen (Japan)">
     <rom name="Pachio-kun FX - Maboroshi no Shima Daisakusen (Japan) (Track 01).bin" size="9807840" sha1="ffae85763f581d312abb6b5096f6f7d62e771aae" crc="aecbdc16" />
     <rom name="Pachio-kun FX - Maboroshi no Shima Daisakusen (Japan) (Track 02).bin" size="2039184" sha1="4a54909a142ff354c3d4dde1eb620db506d799f8" crc="26b479b7" />
@@ -626,6 +658,14 @@
     <rom name="Pia Carrot e Youkoso!! We've Been Waiting for You (Japan) (Track 4).bin" size="16127664" sha1="193a596bb1425a3a158d25e70f3477c3076d593a" crc="2692453d" />
     <rom name="Pia Carrot e Youkoso!! We've Been Waiting for You (Japan) (Track 5).bin" size="16132368" sha1="f1077511c3b31cd7ed882ed1b3524a107d2e9fd4" crc="628c016b" />
     <rom name="Pia Carrot e Youkoso!! We've Been Waiting for You (Japan).cue" size="852" sha1="b6dd7c877fd15c22918b5f9eecd8b8df99450bca" crc="d31bdc12" />
+  </game>
+  <game name="01 - Games/Pia Carrot e Youkoso!! We've Been Waiting for You/~Translations/Welcome to Pia Carrot!! We've Been Waiting for You (Japan) [T-En by David Michel &amp; Filler v1.1]">
+    <rom name="Welcome to Pia Carrot!! We've Been Waiting for You (Japan) [T-En by David Michel &amp; Filler v1.1] (Track 1).bin" size="15753696" sha1="9239a71c3d137b9f8c66aed6b48c3588b0c222ee" crc="df1bc605" />
+    <rom name="Welcome to Pia Carrot!! We've Been Waiting for You (Japan) [T-En by David Michel &amp; Filler v1.1] (Track 2).bin" size="675452064" sha1="8012a7e043ca8c82698be3234a2eec422600ccc5" crc="1172d29b" />
+    <rom name="Welcome to Pia Carrot!! We've Been Waiting for You (Japan) [T-En by David Michel &amp; Filler v1.1] (Track 3).bin" size="16205280" sha1="532414fefb19670ba2abd406bbe0f87d5aa0effd" crc="6af0533c" />
+    <rom name="Welcome to Pia Carrot!! We've Been Waiting for You (Japan) [T-En by David Michel &amp; Filler v1.1] (Track 4).bin" size="16127664" sha1="193a596bb1425a3a158d25e70f3477c3076d593a" crc="2692453d" />
+    <rom name="Welcome to Pia Carrot!! We've Been Waiting for You (Japan) [T-En by David Michel &amp; Filler v1.1] (Track 5).bin" size="16132368" sha1="f1077511c3b31cd7ed882ed1b3524a107d2e9fd4" crc="628c016b" />
+    <rom name="Welcome to Pia Carrot!! We've Been Waiting for You (Japan) [T-En by David Michel &amp; Filler v1.1].cue" size="1042" sha1="f9c7064135815c3b0864aef8ea848c8dbfd44189" crc="4a29d407" />
   </game>
   <game name="01 - Games/Pia Carrot e Youkoso!! We've Been Waiting for You/~Translations/Welcome to Pia Carrot!! We've Been Waiting for You (Japan) [T-En by David Michel &amp; Filler] [Add by BabaJeanmel v1.0] [n]">
     <rom name="Welcome to Pia Carrot!! We've Been Waiting for You (Japan) [T-En by David Michel &amp; Filler] [Add by BabaJeanmel v1.0] [n].chd" size="508426054" sha1="a05a2fe30aa899a868e5801b818f115b9edb8a79" crc="576d543c" />
@@ -816,8 +856,8 @@
     <rom name="Team Innocent - The Point of No Return - G.C.P.O.SS (Japan) (Track 14).bin" size="16372272" sha1="9cd230b46be078ec761a4fe725a37adbf32e7bd3" crc="a7a98ba1" />
     <rom name="Team Innocent - The Point of No Return - G.C.P.O.SS (Japan).cue" size="1885" sha1="3e94ad1c1e2d9fbc4454e4f3722d2f2b5af396d7" crc="6d74be2f" />
   </game>
-  <game name="01 - Games/Team Innocent - The Point of No Return - G.C.P.O.SS/~Translations/Team Innocent - The Point of No Return - G.C.P.O.SS (Japan) [T-En by Derek Pascarella v0.9.1]">
-    <rom name="Team Innocent - The Point of No Return - G.C.P.O.SS (Japan) [T-En by Derek Pascarella v0.9.1].chd" size="475047167" sha1="f64228a6a79467a6dc113b10d8874e7954ac0f6b" crc="6149ccd6" />
+  <game name="01 - Games/Team Innocent - The Point of No Return - G.C.P.O.SS/~Translations/Team Innocent - The Point of No Return - G.C.P.O.SS (Japan) [T-En by Derek Pascarella v1.0]">
+    <rom name="Team Innocent - The Point of No Return - G.C.P.O.SS (Japan) [T-En by Derek Pascarella v1.0].chd" size="481460086" sha1="1cce0a027df5c481a2d01f004308c3ae77d54e5a" crc="495d888d" />
   </game>
   <game name="01 - Games/Tenchi Muyou! Ryououki FX/Tenchi Muyou! Ryououki FX (Japan)">
     <rom name="Tenchi Muyou! Ryououki FX (Japan) (Disc A) (Hakua Kaikou) (Track 1).bin" size="9372720" sha1="74f1cca3e20608fb58d76027dc165c71637e30de" crc="cb54c760" />
@@ -842,6 +882,9 @@
     <rom name="Tengai Makyou - Dennou Karakuri Kakutouden (Japan) (Track 12).bin" size="48641712" sha1="3c9ca7d7a2039ae624b0e91a036339ed26e5c620" crc="104fbc7b" />
     <rom name="Tengai Makyou - Dennou Karakuri Kakutouden (Japan) (Track 13).bin" size="44135280" sha1="3d3b41911326268ce4a5293617471e19f9442b28" crc="51a51b3a" />
     <rom name="Tengai Makyou - Dennou Karakuri Kakutouden (Japan).cue" size="1692" sha1="161dd4d5c0581ddfe21361a26d3adb2e68d747c7" crc="f9ddba42" />
+  </game>
+  <game name="01 - Games/Tengai Makyou - Dennou Karakuri Kakutouden/~Translations/Tengai Makyou - Dennou Karakuri Kakutouden (Japan) [T-En by Second Save v1.1]">
+    <rom name="Tengai Makyou - Dennou Karakuri Kakutouden (Japan) [T-En by Second Save v1.1].chd" size="555028557" sha1="280c25a5d2e9045897cc27c94365f1572dfb27fc" crc="16e908b1" />
   </game>
   <game name="01 - Games/Tokimeki Card Paradise - Koi no Royal Straight Flush/Tokimeki Card Paradise - Koi no Royal Straight Flush (Japan)">
     <rom name="Tokimeki Card Paradise - Koi no Royal Straight Flush (Japan) (Track 01).bin" size="9807840" sha1="da578a38944986767e80a6c313c6ec51dfa662d8" crc="459bf3c2" />
@@ -988,6 +1031,14 @@
     <rom name="Zen Nihon Joshi Pro Wres - Queen of Queens (Japan) (Disc B) (Zenjo vs KWP) (Track 1).bin" size="5040336" sha1="3f2ff2482b08e15e0c90c2608e8828a6efc53f31" crc="234c61bd" />
     <rom name="Zen Nihon Joshi Pro Wres - Queen of Queens (Japan) (Disc B) (Zenjo vs KWP) (Track 2).bin" size="762835920" sha1="242655184a5bc894b71663c12707539f8acbd807" crc="339cb8c0" />
     <rom name="Zen Nihon Joshi Pro Wres - Queen of Queens (Japan) (Disc B) (Zenjo vs KWP).cue" size="916" sha1="dd8604ee9d641b03df3a204548488e07cd352276" crc="247687cc" />
+  </game>
+  <game name="01 - Games/Zen Nihon Joshi Pro Wres - Queen of Queens/~Translations/Zen Nihon Joshi Pro Wres - Queen of Queens (Japan) [T-En by Paul Daniel Remastered v1.0]">
+    <rom name="Zen Nihon Joshi Pro Wres - Queen of Queens (Japan) (Disc A) (Zenjo vs Zenjo) [T-En by Paul Daniel Remastered v1.0] (Track 01).bin" size="5040336" sha1="3d876e81bf8072f100fe02b2d69632995f4eeb78" crc="c33ea420" />
+    <rom name="Zen Nihon Joshi Pro Wres - Queen of Queens (Japan) (Disc A) (Zenjo vs Zenjo) [T-En by Paul Daniel Remastered v1.0] (Track 02).bin" size="592755744" sha1="166de55516210339d5854a68afc5ff48dd0c4ba9" crc="78078a36" />
+    <rom name="Zen Nihon Joshi Pro Wres - Queen of Queens (Japan) (Disc A) (Zenjo vs Zenjo) [T-En by Paul Daniel Remastered v1.0].cue" size="723" sha1="80eb34cd4fb343c0812795500b7474e207da8bd7" crc="0de1a4f6" />
+    <rom name="Zen Nihon Joshi Pro Wres - Queen of Queens (Japan) (Disc B) (Zenjo vs KWP) [T-En by Paul Daniel Remastered v1.0] (Track 01).bin" size="5040336" sha1="3f2ff2482b08e15e0c90c2608e8828a6efc53f31" crc="234c61bd" />
+    <rom name="Zen Nihon Joshi Pro Wres - Queen of Queens (Japan) (Disc B) (Zenjo vs KWP) [T-En by Paul Daniel Remastered v1.0] (Track 02).bin" size="762835920" sha1="412f50d3eaf80d7f721c1de288ed98c63c9a003d" crc="4cba17e2" />
+    <rom name="Zen Nihon Joshi Pro Wres - Queen of Queens (Japan) (Disc B) (Zenjo vs KWP) [T-En by Paul Daniel Remastered v1.0].cue" size="961" sha1="79e99bf8eebe52ae1123d2aea639637940b6409a" crc="96ffb056" />
   </game>
   <game name="01 - Games/Zen Nihon Joshi Pro Wres - Queen of Queens/~Translations/Zen Nihon Joshi Pro Wres - Queen of Queens (Japan) [T-En by Paul Daniel v1.6]">
     <rom name="Zen Nihon Joshi Pro Wres - Queen of Queens (Japan) (Disc A) (Zenjo vs Zenjo) [T-En by Paul Daniel v1.6].chd" size="496173596" sha1="96eebf32c88c3d9b5d1693582b7d6a9ca435eaa7" crc="379080a5" />

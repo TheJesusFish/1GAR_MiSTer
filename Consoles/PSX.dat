@@ -2,7 +2,7 @@
 <datafile>
   <header>
     <name>PSX</name>
-    <version>2026-11-29</version>
+    <version>2026-12-06</version>
     <romvault forcepacking="fileonly" />
   </header>
   <game name="01 - Games/'98 Koushien - Koukou Yakyuu Simulation/'98 Koushien - Koukou Yakyuu Simulation (Japan)">
@@ -25909,9 +25909,9 @@
     <rom name="Ikasama Mahjong (Japan).bin" size="206623200" sha1="93a2f9bbf0fb0102a2284087453d2897bec61f37" crc="9c0bb65b" />
     <rom name="Ikasama Mahjong (Japan).cue" size="89" sha1="304b5a79fef0a2b67aac7242cef3c65bd5e4c198" crc="6991f72d" />
   </game>
-  <game name="01 - Games/Ile LEGO 2, L' - La Revanche de Cassbrik/Ile LEGO 2, L' - La Revanche de Cassbrik (France)">
-    <rom name="Ile LEGO 2, L' - La Revanche de Cassbrik (France).bin" size="233280768" sha1="009a0311a7864a1f2a489c44597c3822436c7c11" crc="98f7639a" />
-    <rom name="Ile LEGO 2, L' - La Revanche de Cassbrik (France).cue" size="115" sha1="e1838dd45d89a0bfdc8cff67e14dbb64ad11fd9e" crc="4148b5ea" />
+  <game name="01 - Games/Ile LEGO 2, L' - La Revanche de Cassbrik/Ile Lego 2, L' - La Revanche de Cassbrik (France)">
+    <rom name="Ile Lego 2, L' - La Revanche de Cassbrik (France).bin" size="233280768" sha1="009a0311a7864a1f2a489c44597c3822436c7c11" crc="98f7639a" />
+    <rom name="Ile Lego 2, L' - La Revanche de Cassbrik (France).cue" size="115" sha1="b65223694027b4f3322ec64900ff2c6a37e11dbe" crc="7c399d55" />
   </game>
   <game name="01 - Games/Imadoki no Vampire - Bloody Bride/Imadoki no Vampire - Bloody Bride (Japan)">
     <rom name="Imadoki no Vampire - Bloody Bride (Japan).bin" size="748754496" sha1="116329ac99bb1bee4f28fca9e4cc3156a5b744a4" crc="e948498d" />
@@ -28913,9 +28913,9 @@
     <rom name="Kids Station - Kuma no Pooh-san - Mori no Tomodachi (Japan).bin" size="685617408" sha1="c48bd1ccfe755d25227ff121c37bcda72b8d11c3" crc="9786c6d7" />
     <rom name="Kids Station - Kuma no Pooh-san - Mori no Tomodachi (Japan).cue" size="125" sha1="2118c11c2c112d2fee5e134bf3ee49366038d45c" crc="9eb68f9d" />
   </game>
-  <game name="01 - Games/Kids Station - LEGO no Sekai/Kids Station - LEGO no Sekai (Japan)">
-    <rom name="Kids Station - LEGO no Sekai (Japan).bin" size="458362464" sha1="a7d6a3ce71ee35e77883f777ae3382b0c47d375e" crc="813e8bb7" />
-    <rom name="Kids Station - LEGO no Sekai (Japan).cue" size="102" sha1="df3a38d3866c4b9637cfa24699f081f0d6d9a48f" crc="9d0cf2d1" />
+  <game name="01 - Games/Kids Station - LEGO no Sekai/Kids Station - Lego no Sekai (Japan)">
+    <rom name="Kids Station - Lego no Sekai (Japan).bin" size="458362464" sha1="a7d6a3ce71ee35e77883f777ae3382b0c47d375e" crc="813e8bb7" />
+    <rom name="Kids Station - Lego no Sekai (Japan).cue" size="102" sha1="2cc967e6323a24d2c138d2a5cc58eaf011806d2c" crc="089e97ac" />
   </game>
   <game name="01 - Games/Kids Station - Magical Music - Eigo de One, Two, Three!/Kids Station - Magical Music - Eigo de One, Two, Three! (Japan) (En,Ja)">
     <rom name="Kids Station - Magical Music - Eigo de One, Two, Three! (Japan) (En,Ja).bin" size="584180352" sha1="47c8c637a0694e8bdb0e1c5b92c084183e0aa732" crc="a33c05bc" />
@@ -30830,95 +30830,95 @@
     <rom name="L no Kisetsu - A Piece of Memories (Japan).bin" size="389655840" sha1="431b9a89adebc42700114da38473813706103552" crc="1bbf8df1" />
     <rom name="L no Kisetsu - A Piece of Memories (Japan).cue" size="108" sha1="4fa1479094226215894061ec4a304239b66e0d95" crc="a1fe5fad" />
   </game>
-  <game name="01 - Games/LEGO Eiland 2 - De Wraak van Dondersteen/LEGO Eiland 2 - De Wraak van Dondersteen (Netherlands)">
-    <rom name="LEGO Eiland 2 - De Wraak van Dondersteen (Netherlands).bin" size="243904752" sha1="574a31e7636ebd69b23e289cc8ae23b137454389" crc="85db1e36" />
-    <rom name="LEGO Eiland 2 - De Wraak van Dondersteen (Netherlands).cue" size="120" sha1="36749ee75bf5944551b85b1d781f22ad1a6b3731" crc="c2175c72" />
+  <game name="01 - Games/LEGO Eiland 2 - De Wraak van Dondersteen/Lego Eiland 2 - De Wraak van Dondersteen (Netherlands)">
+    <rom name="Lego Eiland 2 - De Wraak van Dondersteen (Netherlands).bin" size="243904752" sha1="574a31e7636ebd69b23e289cc8ae23b137454389" crc="85db1e36" />
+    <rom name="Lego Eiland 2 - De Wraak van Dondersteen (Netherlands).cue" size="120" sha1="2ea919140331772583a286752f24da6f7f499c0e" crc="8da2e531" />
   </game>
-  <game name="01 - Games/LEGO Insel 2 - Der Steinbrecher kehrt zuruck/LEGO Insel 2 - Der Steinbrecher kehrt zuruck (Germany)">
-    <rom name="LEGO Insel 2 - Der Steinbrecher kehrt zuruck (Germany).bin" size="235451664" sha1="b232f27d587bd233b988929c0fd99702239635bf" crc="f4906cf4" />
-    <rom name="LEGO Insel 2 - Der Steinbrecher kehrt zuruck (Germany).cue" size="120" sha1="887e624ffc524512ee1a247ef857aba0e6dd412a" crc="e7df5292" />
+  <game name="01 - Games/LEGO Insel 2 - Der Steinbrecher kehrt zuruck/Lego Insel 2 - Der Steinbrecher kehrt zuruck (Germany)">
+    <rom name="Lego Insel 2 - Der Steinbrecher kehrt zuruck (Germany).bin" size="235451664" sha1="b232f27d587bd233b988929c0fd99702239635bf" crc="f4906cf4" />
+    <rom name="Lego Insel 2 - Der Steinbrecher kehrt zuruck (Germany).cue" size="120" sha1="edd991b2523fd20fa4d7abf9cc5ad5398efbc55c" crc="a86aebd1" />
   </game>
-  <game name="01 - Games/LEGO Island 2 - The Brickster's Revenge/LEGO Island 2 - The Brickster's Revenge (Europe)">
-    <rom name="LEGO Island 2 - The Brickster's Revenge (Europe).bin" size="233219616" sha1="1d215feb07700a492a22cbf82263091c1ecceb3d" crc="f1e4ef92" />
-    <rom name="LEGO Island 2 - The Brickster's Revenge (Europe).cue" size="114" sha1="26f6d284bbe63626e594f43fdbac58ba7e0869d8" crc="b3025b97" />
+  <game name="01 - Games/LEGO Island 2 - The Brickster's Revenge/Lego Island 2 - The Brickster's Revenge (Europe)">
+    <rom name="Lego Island 2 - The Brickster's Revenge (Europe).bin" size="233219616" sha1="1d215feb07700a492a22cbf82263091c1ecceb3d" crc="f1e4ef92" />
+    <rom name="Lego Island 2 - The Brickster's Revenge (Europe).cue" size="114" sha1="a8f1a54940aea27c69c738360b7ce2c01401d70e" crc="075f0d87" />
   </game>
-  <game name="01 - Games/LEGO Island 2 - The Brickster's Revenge/LEGO Island 2 - The Brickster's Revenge (Norway)">
-    <rom name="LEGO Island 2 - The Brickster's Revenge (Norway).bin" size="232492848" sha1="86decd42e045eac09eb9d23f191390df43f0f8a0" crc="548122e9" />
-    <rom name="LEGO Island 2 - The Brickster's Revenge (Norway).cue" size="114" sha1="e2dfc9cade9f43072f02a26e0f801cae082f69a0" crc="620e5e68" />
+  <game name="01 - Games/LEGO Island 2 - The Brickster's Revenge/Lego Island 2 - The Brickster's Revenge (Norway)">
+    <rom name="Lego Island 2 - The Brickster's Revenge (Norway).bin" size="232492848" sha1="86decd42e045eac09eb9d23f191390df43f0f8a0" crc="548122e9" />
+    <rom name="Lego Island 2 - The Brickster's Revenge (Norway).cue" size="114" sha1="999a7877d71f3bb11c273a6d58a1b1cc5a813e5f" crc="d6530878" />
   </game>
-  <game name="01 - Games/LEGO Island 2 - The Brickster's Revenge/LEGO Island 2 - The Brickster's Revenge (Portugal)">
-    <rom name="LEGO Island 2 - The Brickster's Revenge (Portugal).bin" size="234600240" sha1="de55529320292c6b6eee5e487a66be077ceb738b" crc="cbc12a73" />
-    <rom name="LEGO Island 2 - The Brickster's Revenge (Portugal).cue" size="116" sha1="26377d8f58e8e24e6a84adede1c1b7a71b60e35e" crc="456b787a" />
+  <game name="01 - Games/LEGO Island 2 - The Brickster's Revenge/Lego Island 2 - The Brickster's Revenge (Portugal)">
+    <rom name="Lego Island 2 - The Brickster's Revenge (Portugal).bin" size="234600240" sha1="de55529320292c6b6eee5e487a66be077ceb738b" crc="cbc12a73" />
+    <rom name="Lego Island 2 - The Brickster's Revenge (Portugal).cue" size="116" sha1="0f3fa7ef1f5ba92e1295aed1b368bb58e5959b9e" crc="8da12ab7" />
   </game>
-  <game name="01 - Games/LEGO Island 2 - The Brickster's Revenge/LEGO Island 2 - The Brickster's Revenge (Spain)">
-    <rom name="LEGO Island 2 - The Brickster's Revenge (Spain).bin" size="241545696" sha1="f614aeee035c33735d1b820d9d361b15230af601" crc="d9cb8015" />
-    <rom name="LEGO Island 2 - The Brickster's Revenge (Spain).cue" size="113" sha1="2fd4214e4cbddf3b8c31ec6f4abfabce0b1a17fc" crc="9881c1fe" />
+  <game name="01 - Games/LEGO Island 2 - The Brickster's Revenge/Lego Island 2 - The Brickster's Revenge (Spain)">
+    <rom name="Lego Island 2 - The Brickster's Revenge (Spain).bin" size="241545696" sha1="f614aeee035c33735d1b820d9d361b15230af601" crc="d9cb8015" />
+    <rom name="Lego Island 2 - The Brickster's Revenge (Spain).cue" size="113" sha1="d056e04852314ddccd70dffa113906c129fd2cea" crc="ce69e602" />
   </game>
-  <game name="01 - Games/LEGO Island 2 - The Brickster's Revenge/LEGO Island 2 - The Brickster's Revenge (Sweden)">
-    <rom name="LEGO Island 2 - The Brickster's Revenge (Sweden).bin" size="238377552" sha1="2aa6200456148e8340e1590992505301702cd8c5" crc="fdaf4220" />
-    <rom name="LEGO Island 2 - The Brickster's Revenge (Sweden).cue" size="114" sha1="48879ee7464cbb6f043842ffed6b7cf912f09845" crc="cc63c987" />
+  <game name="01 - Games/LEGO Island 2 - The Brickster's Revenge/Lego Island 2 - The Brickster's Revenge (Sweden)">
+    <rom name="Lego Island 2 - The Brickster's Revenge (Sweden).bin" size="238377552" sha1="2aa6200456148e8340e1590992505301702cd8c5" crc="fdaf4220" />
+    <rom name="Lego Island 2 - The Brickster's Revenge (Sweden).cue" size="114" sha1="a4e2c2bedce507bce0feec3287c5b7c79f9e52ab" crc="783e9f97" />
   </game>
-  <game name="01 - Games/LEGO Island 2 - The Brickster's Revenge/LEGO Island 2 - The Brickster's Revenge (USA)">
-    <rom name="LEGO Island 2 - The Brickster's Revenge (USA).bin" size="233605344" sha1="bcd18098aa04a2b562efd3488ffc2bd9ab33032a" crc="82bdc37b" />
-    <rom name="LEGO Island 2 - The Brickster's Revenge (USA).cue" size="111" sha1="201d77a0bb07c080070189488a13c2e7f4110fea" crc="94053331" />
+  <game name="01 - Games/LEGO Island 2 - The Brickster's Revenge/Lego Island 2 - The Brickster's Revenge (USA)">
+    <rom name="Lego Island 2 - The Brickster's Revenge (USA).bin" size="233605344" sha1="bcd18098aa04a2b562efd3488ffc2bd9ab33032a" crc="82bdc37b" />
+    <rom name="Lego Island 2 - The Brickster's Revenge (USA).cue" size="111" sha1="da555e03d851607324f40637df10cd4172eb8975" crc="a9741b8e" />
   </game>
-  <game name="01 - Games/LEGO Isola 2 - La Rivincita del Briccone/LEGO Isola 2 - La Rivincita del Briccone (Italy)">
-    <rom name="LEGO Isola 2 - La Rivincita del Briccone (Italy).bin" size="244513920" sha1="9627395e22781c9c8495350d9c72a125ac52855b" crc="b946d4fc" />
-    <rom name="LEGO Isola 2 - La Rivincita del Briccone (Italy).cue" size="114" sha1="99c9590e19c92c880da9eee46fccd2441169b88b" crc="669dba2f" />
+  <game name="01 - Games/LEGO Isola 2 - La Rivincita del Briccone/Lego Isola 2 - La Rivincita del Briccone (Italy)">
+    <rom name="Lego Isola 2 - La Rivincita del Briccone (Italy).bin" size="244513920" sha1="9627395e22781c9c8495350d9c72a125ac52855b" crc="b946d4fc" />
+    <rom name="Lego Isola 2 - La Rivincita del Briccone (Italy).cue" size="114" sha1="bc10c00ffcaddd04bcae9542a63e6b1914d34186" crc="d2c0ec3f" />
   </game>
-  <game name="01 - Games/LEGO Oen 2 - Kim Cool's Haevn/LEGO Oen 2 - Kim Cool's Haevn (Denmark)">
-    <rom name="LEGO Oen 2 - Kim Cool's Haevn (Denmark).bin" size="229555200" sha1="ee3247f58a43cb1f497efa65eb67e733174aaf83" crc="45aee38e" />
-    <rom name="LEGO Oen 2 - Kim Cool's Haevn (Denmark).cue" size="105" sha1="39c2054f78780bc93072714e1b8e063662c58053" crc="57239078" />
+  <game name="01 - Games/LEGO Oen 2 - Kim Cool's Haevn/Lego Oen 2 - Kim Cool's Haevn (Denmark)">
+    <rom name="Lego Oen 2 - Kim Cool's Haevn (Denmark).bin" size="229555200" sha1="ee3247f58a43cb1f497efa65eb67e733174aaf83" crc="45aee38e" />
+    <rom name="Lego Oen 2 - Kim Cool's Haevn (Denmark).cue" size="105" sha1="ca52ac7215d41a2af5e59dcb8c3a2f0e4faa38e7" crc="eeb3572f" />
   </game>
-  <game name="01 - Games/LEGO Racers/LEGO Racers (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi)">
-    <rom name="LEGO Racers (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi).bin" size="527760576" sha1="89a20fe7cda67d5f82fc5546ed008694fb7459d9" crc="2d909f02" />
-    <rom name="LEGO Racers (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi).cue" size="118" sha1="516860c8c517b95bbbc6e38efef879814ce83476" crc="dcbc8577" />
+  <game name="01 - Games/LEGO Racers/Lego Racers (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi)">
+    <rom name="Lego Racers (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi).bin" size="527760576" sha1="89a20fe7cda67d5f82fc5546ed008694fb7459d9" crc="2d909f02" />
+    <rom name="Lego Racers (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi).cue" size="118" sha1="9e61b5217c0fac1836229c5fdf575c0cd4298a51" crc="278dd466" />
   </game>
-  <game name="01 - Games/LEGO Racers/LEGO Racers (USA) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi)">
-    <rom name="LEGO Racers (USA) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi).bin" size="527746464" sha1="b18603d8ee85120fd27ac41f2e4bd652fa8fe6b1" crc="35a01906" />
-    <rom name="LEGO Racers (USA) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi).cue" size="115" sha1="bb774207e3961eef3337e7a05b573ac6ac07fc1b" crc="cc678293" />
+  <game name="01 - Games/LEGO Racers/Lego Racers (USA) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi)">
+    <rom name="Lego Racers (USA) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi).bin" size="527746464" sha1="b18603d8ee85120fd27ac41f2e4bd652fa8fe6b1" crc="35a01906" />
+    <rom name="Lego Racers (USA) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi).cue" size="115" sha1="78a6517705cf64d7a61dd039c4a6a9344fe4b6f2" crc="d164cfa1" />
   </game>
-  <game name="01 - Games/LEGO Rock Raiders/LEGO Rock Raiders (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi) (Rev 1)">
-    <rom name="LEGO Rock Raiders (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi) (Rev 1) (Track 01).bin" size="385779744" sha1="01a0403634f4e6db1796e68b4037df380ff4a936" crc="99a12dfb" />
-    <rom name="LEGO Rock Raiders (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi) (Rev 1) (Track 02).bin" size="24423168" sha1="5dc466b375d7ebb806e1950e0e24d39990684f83" crc="8a56e839" />
-    <rom name="LEGO Rock Raiders (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi) (Rev 1) (Track 03).bin" size="32695152" sha1="72b1387cdbc253d4254e1a924dda80056aea4564" crc="59ded62a" />
-    <rom name="LEGO Rock Raiders (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi) (Rev 1) (Track 04).bin" size="28779072" sha1="f158f8cea23e4c2c7dc4e59e3ceac32d9cb0a100" crc="d2fd176b" />
-    <rom name="LEGO Rock Raiders (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi) (Rev 1) (Track 05).bin" size="23040192" sha1="c4c2320e6ded37456115f33d3a5bc18ed4dbe42b" crc="3c584d9d" />
-    <rom name="LEGO Rock Raiders (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi) (Rev 1) (Track 06).bin" size="38815056" sha1="30da4743ea54c3ecb22cdb4d3aa6510a43d8fefd" crc="234c9f66" />
-    <rom name="LEGO Rock Raiders (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi) (Rev 1) (Track 07).bin" size="33198480" sha1="d38df780e27f142bc78d0aff63ed9b00ac74d850" crc="b40ea107" />
-    <rom name="LEGO Rock Raiders (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi) (Rev 1) (Track 08).bin" size="36277248" sha1="428d15ce394d0fd6cde2a9386eda32be3a5e9a9f" crc="9a025a24" />
-    <rom name="LEGO Rock Raiders (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi) (Rev 1) (Track 09).bin" size="26210688" sha1="a03bbc3ff03983666a0e1420961a723f060ea112" crc="0ab5a76a" />
-    <rom name="LEGO Rock Raiders (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi) (Rev 1) (Track 10).bin" size="28127568" sha1="29de9408342d5db70ae41e6d97be140c9333ef30" crc="4130692b" />
-    <rom name="LEGO Rock Raiders (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi) (Rev 1) (Track 11).bin" size="34045200" sha1="9dbb36087f436f6e03c0c383b9f5aa68a1fab935" crc="c53801c2" />
-    <rom name="LEGO Rock Raiders (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi) (Rev 1).cue" size="1753" sha1="abc7006fe2e34f2b8b1a56044220bde95d48e95b" crc="e06dd166" />
+  <game name="01 - Games/LEGO Rock Raiders/Lego Rock Raiders (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi) (Rev 1)">
+    <rom name="Lego Rock Raiders (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi) (Rev 1) (Track 01).bin" size="385779744" sha1="01a0403634f4e6db1796e68b4037df380ff4a936" crc="99a12dfb" />
+    <rom name="Lego Rock Raiders (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi) (Rev 1) (Track 02).bin" size="24423168" sha1="5dc466b375d7ebb806e1950e0e24d39990684f83" crc="8a56e839" />
+    <rom name="Lego Rock Raiders (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi) (Rev 1) (Track 03).bin" size="32695152" sha1="72b1387cdbc253d4254e1a924dda80056aea4564" crc="59ded62a" />
+    <rom name="Lego Rock Raiders (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi) (Rev 1) (Track 04).bin" size="28779072" sha1="f158f8cea23e4c2c7dc4e59e3ceac32d9cb0a100" crc="d2fd176b" />
+    <rom name="Lego Rock Raiders (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi) (Rev 1) (Track 05).bin" size="23040192" sha1="c4c2320e6ded37456115f33d3a5bc18ed4dbe42b" crc="3c584d9d" />
+    <rom name="Lego Rock Raiders (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi) (Rev 1) (Track 06).bin" size="38815056" sha1="30da4743ea54c3ecb22cdb4d3aa6510a43d8fefd" crc="234c9f66" />
+    <rom name="Lego Rock Raiders (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi) (Rev 1) (Track 07).bin" size="33198480" sha1="d38df780e27f142bc78d0aff63ed9b00ac74d850" crc="b40ea107" />
+    <rom name="Lego Rock Raiders (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi) (Rev 1) (Track 08).bin" size="36277248" sha1="428d15ce394d0fd6cde2a9386eda32be3a5e9a9f" crc="9a025a24" />
+    <rom name="Lego Rock Raiders (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi) (Rev 1) (Track 09).bin" size="26210688" sha1="a03bbc3ff03983666a0e1420961a723f060ea112" crc="0ab5a76a" />
+    <rom name="Lego Rock Raiders (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi) (Rev 1) (Track 10).bin" size="28127568" sha1="29de9408342d5db70ae41e6d97be140c9333ef30" crc="4130692b" />
+    <rom name="Lego Rock Raiders (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi) (Rev 1) (Track 11).bin" size="34045200" sha1="9dbb36087f436f6e03c0c383b9f5aa68a1fab935" crc="c53801c2" />
+    <rom name="Lego Rock Raiders (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi) (Rev 1).cue" size="1753" sha1="539e543ad874829de369c03110bd02a71e4c46ba" crc="1969c86d" />
   </game>
-  <game name="01 - Games/LEGO Rock Raiders/LEGO Rock Raiders (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi)">
-    <rom name="LEGO Rock Raiders (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi) (Track 01).bin" size="385779744" sha1="f8d659e79cdf25d1b1edf27ef5ae39dc1a869719" crc="4dbd142a" />
-    <rom name="LEGO Rock Raiders (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi) (Track 02).bin" size="24423168" sha1="5dc466b375d7ebb806e1950e0e24d39990684f83" crc="8a56e839" />
-    <rom name="LEGO Rock Raiders (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi) (Track 03).bin" size="32695152" sha1="72b1387cdbc253d4254e1a924dda80056aea4564" crc="59ded62a" />
-    <rom name="LEGO Rock Raiders (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi) (Track 04).bin" size="28779072" sha1="f158f8cea23e4c2c7dc4e59e3ceac32d9cb0a100" crc="d2fd176b" />
-    <rom name="LEGO Rock Raiders (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi) (Track 05).bin" size="23040192" sha1="c4c2320e6ded37456115f33d3a5bc18ed4dbe42b" crc="3c584d9d" />
-    <rom name="LEGO Rock Raiders (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi) (Track 06).bin" size="38815056" sha1="30da4743ea54c3ecb22cdb4d3aa6510a43d8fefd" crc="234c9f66" />
-    <rom name="LEGO Rock Raiders (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi) (Track 07).bin" size="33198480" sha1="d38df780e27f142bc78d0aff63ed9b00ac74d850" crc="b40ea107" />
-    <rom name="LEGO Rock Raiders (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi) (Track 08).bin" size="36277248" sha1="428d15ce394d0fd6cde2a9386eda32be3a5e9a9f" crc="9a025a24" />
-    <rom name="LEGO Rock Raiders (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi) (Track 09).bin" size="26210688" sha1="a03bbc3ff03983666a0e1420961a723f060ea112" crc="0ab5a76a" />
-    <rom name="LEGO Rock Raiders (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi) (Track 10).bin" size="28127568" sha1="29de9408342d5db70ae41e6d97be140c9333ef30" crc="4130692b" />
-    <rom name="LEGO Rock Raiders (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi) (Track 11).bin" size="34045200" sha1="9dbb36087f436f6e03c0c383b9f5aa68a1fab935" crc="c53801c2" />
-    <rom name="LEGO Rock Raiders (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi).cue" size="1665" sha1="663eedd9d2037fb837d83bad1db780511d34ea04" crc="fbde5cb8" />
+  <game name="01 - Games/LEGO Rock Raiders/Lego Rock Raiders (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi)">
+    <rom name="Lego Rock Raiders (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi) (Track 01).bin" size="385779744" sha1="f8d659e79cdf25d1b1edf27ef5ae39dc1a869719" crc="4dbd142a" />
+    <rom name="Lego Rock Raiders (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi) (Track 02).bin" size="24423168" sha1="5dc466b375d7ebb806e1950e0e24d39990684f83" crc="8a56e839" />
+    <rom name="Lego Rock Raiders (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi) (Track 03).bin" size="32695152" sha1="72b1387cdbc253d4254e1a924dda80056aea4564" crc="59ded62a" />
+    <rom name="Lego Rock Raiders (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi) (Track 04).bin" size="28779072" sha1="f158f8cea23e4c2c7dc4e59e3ceac32d9cb0a100" crc="d2fd176b" />
+    <rom name="Lego Rock Raiders (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi) (Track 05).bin" size="23040192" sha1="c4c2320e6ded37456115f33d3a5bc18ed4dbe42b" crc="3c584d9d" />
+    <rom name="Lego Rock Raiders (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi) (Track 06).bin" size="38815056" sha1="30da4743ea54c3ecb22cdb4d3aa6510a43d8fefd" crc="234c9f66" />
+    <rom name="Lego Rock Raiders (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi) (Track 07).bin" size="33198480" sha1="d38df780e27f142bc78d0aff63ed9b00ac74d850" crc="b40ea107" />
+    <rom name="Lego Rock Raiders (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi) (Track 08).bin" size="36277248" sha1="428d15ce394d0fd6cde2a9386eda32be3a5e9a9f" crc="9a025a24" />
+    <rom name="Lego Rock Raiders (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi) (Track 09).bin" size="26210688" sha1="a03bbc3ff03983666a0e1420961a723f060ea112" crc="0ab5a76a" />
+    <rom name="Lego Rock Raiders (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi) (Track 10).bin" size="28127568" sha1="29de9408342d5db70ae41e6d97be140c9333ef30" crc="4130692b" />
+    <rom name="Lego Rock Raiders (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi) (Track 11).bin" size="34045200" sha1="9dbb36087f436f6e03c0c383b9f5aa68a1fab935" crc="c53801c2" />
+    <rom name="Lego Rock Raiders (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi).cue" size="1665" sha1="84f381a7894fb857a6d5d79b8038c31fba1f83f6" crc="c0d0ed9b" />
   </game>
-  <game name="01 - Games/LEGO Rock Raiders/LEGO Rock Raiders (USA)">
-    <rom name="LEGO Rock Raiders (USA) (Track 01).bin" size="382371696" sha1="54da67bc0827b1fa4304f50f9d6a3e744bd4cd7c" crc="882d6f1d" />
-    <rom name="LEGO Rock Raiders (USA) (Track 02).bin" size="24775968" sha1="60e2d4cf2fc718b87fa74cc047aea2242d72310e" crc="7b715a33" />
-    <rom name="LEGO Rock Raiders (USA) (Track 03).bin" size="33047952" sha1="bfbce745d488b53b07e880b755cd7bb1719ab1e9" crc="f3b5f2ce" />
-    <rom name="LEGO Rock Raiders (USA) (Track 04).bin" size="29131872" sha1="a2a7e4bdf5e22afba8fa12eaf1ef2c66bd3f92cf" crc="8e700e6c" />
-    <rom name="LEGO Rock Raiders (USA) (Track 05).bin" size="23392992" sha1="03b454653cc9711d82e48375bdc9f675f5237ebc" crc="19210419" />
-    <rom name="LEGO Rock Raiders (USA) (Track 06).bin" size="39167856" sha1="ed23bbd7fbd3a32bf38d91bc31b24b0494bd171e" crc="45120c65" />
-    <rom name="LEGO Rock Raiders (USA) (Track 07).bin" size="33551280" sha1="792bcb6b5089287f284caeaeb0e8be5db042658b" crc="71ddeecc" />
-    <rom name="LEGO Rock Raiders (USA) (Track 08).bin" size="36599472" sha1="abb39d9d4558964537ff9911260f1aaa0a533553" crc="6a80a4be" />
-    <rom name="LEGO Rock Raiders (USA) (Track 09).bin" size="26563488" sha1="269c67d5b835401941e82c1ec046ae6640413b2d" crc="bfd95b4a" />
-    <rom name="LEGO Rock Raiders (USA) (Track 10).bin" size="28480368" sha1="84866c599b0fe15b216c22e918c454a466a1986f" crc="305cef8c" />
-    <rom name="LEGO Rock Raiders (USA) (Track 11).bin" size="34398000" sha1="4f854df71612937fd698cad58df2f6fa1508f926" crc="50edc493" />
-    <rom name="LEGO Rock Raiders (USA).cue" size="1280" sha1="fb9b74c5beddc3d81fd8d521b68a693f277d7a24" crc="bf82b258" />
+  <game name="01 - Games/LEGO Rock Raiders/Lego Rock Raiders (USA)">
+    <rom name="Lego Rock Raiders (USA) (Track 01).bin" size="382371696" sha1="54da67bc0827b1fa4304f50f9d6a3e744bd4cd7c" crc="882d6f1d" />
+    <rom name="Lego Rock Raiders (USA) (Track 02).bin" size="24775968" sha1="60e2d4cf2fc718b87fa74cc047aea2242d72310e" crc="7b715a33" />
+    <rom name="Lego Rock Raiders (USA) (Track 03).bin" size="33047952" sha1="bfbce745d488b53b07e880b755cd7bb1719ab1e9" crc="f3b5f2ce" />
+    <rom name="Lego Rock Raiders (USA) (Track 04).bin" size="29131872" sha1="a2a7e4bdf5e22afba8fa12eaf1ef2c66bd3f92cf" crc="8e700e6c" />
+    <rom name="Lego Rock Raiders (USA) (Track 05).bin" size="23392992" sha1="03b454653cc9711d82e48375bdc9f675f5237ebc" crc="19210419" />
+    <rom name="Lego Rock Raiders (USA) (Track 06).bin" size="39167856" sha1="ed23bbd7fbd3a32bf38d91bc31b24b0494bd171e" crc="45120c65" />
+    <rom name="Lego Rock Raiders (USA) (Track 07).bin" size="33551280" sha1="792bcb6b5089287f284caeaeb0e8be5db042658b" crc="71ddeecc" />
+    <rom name="Lego Rock Raiders (USA) (Track 08).bin" size="36599472" sha1="abb39d9d4558964537ff9911260f1aaa0a533553" crc="6a80a4be" />
+    <rom name="Lego Rock Raiders (USA) (Track 09).bin" size="26563488" sha1="269c67d5b835401941e82c1ec046ae6640413b2d" crc="bfd95b4a" />
+    <rom name="Lego Rock Raiders (USA) (Track 10).bin" size="28480368" sha1="84866c599b0fe15b216c22e918c454a466a1986f" crc="305cef8c" />
+    <rom name="Lego Rock Raiders (USA) (Track 11).bin" size="34398000" sha1="4f854df71612937fd698cad58df2f6fa1508f926" crc="50edc493" />
+    <rom name="Lego Rock Raiders (USA).cue" size="1280" sha1="9a3e0d715d556b25f3466b9b552e3dbceb9bfe06" crc="51d87457" />
   </game>
   <game name="01 - Games/LMA Manager 2001/LMA Manager 2001 (Europe)">
     <rom name="LMA Manager 2001 (Europe).bin" size="599044992" sha1="0a49a9976b95942c11b9ef82cb8805ff9b0c8e4b" crc="eb4f6022" />

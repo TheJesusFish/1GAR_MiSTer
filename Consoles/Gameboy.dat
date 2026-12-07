@@ -2,7 +2,7 @@
 <datafile>
   <header>
     <name>Gameboy</name>
-    <version>2026-11-22</version>
+    <version>2026-12-06</version>
     <romvault forcepacking="fileonly" />
   </header>
   <game name="01 - Games/10-Pin Bowling/~Prototypes and Betas">
@@ -1521,6 +1521,9 @@
     <rom name="Escape 2042 - Les Defenseurs de la Verite (World) (Fr) (Aftermarket) (Unl).gb" size="32768" sha1="822566bcf93bc37f19b7318eb803ec4cf581f9ef" crc="40fd22c4" />
     <rom name="Escape 2042 - The Truth Defenders (World) (En) (Aftermarket) (Unl).gb" size="32768" sha1="2ee8f2e0c95a978b38312b32dcd9f2a2caa4d711" crc="eea3eb29" />
   </game>
+  <game name="01 - Games/Escape From Blackwood Camp">
+    <rom name="Escape From Blackwood Camp (World) (Aftermarket) (Unl).gb" size="262144" sha1="19845b33527b3f3d03f3fc7ac44607d013006801" crc="05e1d140" />
+  </game>
   <game name="01 - Games/Exodus - Journey to the Promised Land">
     <rom name="Exodus - Journey to the Promised Land (USA) (Unl).gb" size="131072" sha1="685d5a47a1fc386d7b451c8b2733e654b7779b71" crc="2e5497ef" />
   </game>
@@ -2358,7 +2361,7 @@
     <rom name="Incredible Crash Dummies, The (USA, Europe).gb" size="131072" sha1="f62d369b576cfd2882f8e03a5a32238eb1599477" crc="d81c08fa" />
   </game>
   <game name="01 - Games/IndestructoTank!">
-    <rom name="IndestructoTank! (World) (Cart) (Aftermarket) (Unl).gb" size="32768" sha1="d6b36396c265ca10eed1cde92dea65a28336a2f7" crc="cd345f84" />
+    <rom name="IndestructoTank! (World) (Aftermarket) (Unl).gb" size="32768" sha1="d6b36396c265ca10eed1cde92dea65a28336a2f7" crc="cd345f84" />
     <rom name="IndestructoTank! (World) (v1.01) (Digital) (Aftermarket) (Unl).gb" size="32768" sha1="e70992f8598c489bd34c30bd3a4c3789dddb8057" crc="aa176926" />
   </game>
   <game name="01 - Games/Indiana Jones and the Last Crusade">

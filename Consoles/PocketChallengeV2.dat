@@ -2,7 +2,7 @@
 <datafile>
   <header>
     <name>PocketChallengeV2</name>
-    <version>2026-10-16</version>
+    <version>2026-12-06</version>
     <romvault forcepacking="fileonly" />
   </header>
   <game name="02 - Software and Utilities/Challenge Eiwa Jiten">
@@ -35,6 +35,7 @@
   <game name="02 - Software and Utilities/Chuu 1 English (Sunshine, One World Taiou Ban)">
     <rom name="Chuu 1 English (Sunshine, One World Taiou Ban) (Japan) (2BB112).pc2" size="4194304" sha1="48c75faf5b27151290578db49d43871b4944c892" crc="7ab74681" />
     <rom name="Chuu 1 English (Sunshine, One World Taiou Ban) (Japan) (3BB112).pc2" size="4194304" sha1="1273b619efcf1be2138ad2d3cc0aea9fc7275bbb" crc="9de13db9" />
+    <rom name="Chuu 1 English (Sunshine, One World Taiou Ban) (Japan) (4BB112).pc2" size="4194304" sha1="42765a386b673c1d63a6f648844e334a4d7d14db" crc="060134e2" />
   </game>
   <game name="02 - Software and Utilities/Chuu 1 Kokugo - Hyakunin Isshu">
     <rom name="Chuu 1 Kokugo - Hyakunin Isshu (Japan) (2BK401).pc2" size="2097152" sha1="316ad2548f6233ecea087ac752c206eb25d31682" crc="7622d70a" />

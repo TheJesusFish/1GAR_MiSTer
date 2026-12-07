@@ -2,7 +2,7 @@
 <datafile>
   <header>
     <name>Atari2600</name>
-    <version>2026-11-29</version>
+    <version>2026-12-06</version>
     <romvault forcepacking="fileonly" />
   </header>
   <game name="01 - Games/3-D Genesis/~Prototypes and Betas">
@@ -1583,6 +1583,7 @@
     <rom name="Robot Tank (USA).a26" size="8192" sha1="21a3ee57cb622f410ffd51986ab80acadb8d44b7" crc="e127c012" />
   </game>
   <game name="01 - Games/Roc 'n Rope">
+    <rom name="Roc 'n Rope (Europe).a26" size="8192" sha1="ec030ffa9ff574b2ad10e0cecff9af2b1f0ca254" crc="505890ab" />
     <rom name="Roc 'n Rope (USA).a26" size="8192" sha1="0abf0a292d4a24df5a5ebe19a9729f3a8f883c8b" crc="9d51c969" />
   </game>
   <game name="01 - Games/Rocky &amp; Bullwinkle/~Prototypes and Betas">
