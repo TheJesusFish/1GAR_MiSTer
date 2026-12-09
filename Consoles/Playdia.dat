@@ -1,0 +1,191 @@
+<?xml version='1.0' encoding='utf-8'?>
+<datafile>
+  <header>
+    <name>Playdia</name>
+    <version>2026-12-09</version>
+    <romvault forcepacking="fileonly" />
+  </header>
+  <game name="01 - Games/Aqua Adventure - Blue Lilty/Aqua Adventure - Blue Lilty (Japan)">
+    <rom name="Aqua Adventure - Blue Lilty (Japan) (Track 1).bin" size="9878400" sha1="e7f017a50e21a606647189119d3662e398edb55c" crc="0d3ba84b" />
+    <rom name="Aqua Adventure - Blue Lilty (Japan) (Track 2).bin" size="714890400" sha1="7aecdcf1edc024b1cc1fe6a78866b3c191df1cf7" crc="8a934bcf" />
+    <rom name="Aqua Adventure - Blue Lilty (Japan).cue" size="222" sha1="15ab942aacadf210cdd90bdb94d631869c04057b" crc="54a1d459" />
+  </game>
+  <game name="01 - Games/Bishoujo Senshi Sailor Moon S - Quiz Taiketsu! Sailor Power Shuketsu!!/Bishoujo Senshi Sailor Moon S - Quiz Taiketsu! Sailor Power Shuketsu!! (Japan)">
+    <rom name="Bishoujo Senshi Sailor Moon S - Quiz Taiketsu! Sailor Power Shuketsu!! (Japan) (Track 1).bin" size="9878400" sha1="ac16ee10d24a763d001f4349a9cce1f0097c0db3" crc="f3c5d99d" />
+    <rom name="Bishoujo Senshi Sailor Moon S - Quiz Taiketsu! Sailor Power Shuketsu!! (Japan) (Track 2).bin" size="735517440" sha1="2b5bd9a62d7b88f77e8e8ee3581450ffe8e4b73d" crc="285f7ed3" />
+    <rom name="Bishoujo Senshi Sailor Moon S - Quiz Taiketsu! Sailor Power Shuketsu!! (Japan).cue" size="308" sha1="fc83f3a064200489aa39a2fe804975cd596241f0" crc="c4b568aa" />
+  </game>
+  <game name="01 - Games/Dragon Ball Z - Shin Saiyajin Zetsumetsu Keikaku - Chikyuu-hen/Dragon Ball Z - Shin Saiyajin Zetsumetsu Keikaku - Chikyuu-hen (Japan)">
+    <rom name="Dragon Ball Z - Shin Saiyajin Zetsumetsu Keikaku - Chikyuu-hen (Japan) (Track 1).bin" size="9878400" sha1="59092d132c05ce582b2660a814d2ff93d0c5d619" crc="cb454835" />
+    <rom name="Dragon Ball Z - Shin Saiyajin Zetsumetsu Keikaku - Chikyuu-hen (Japan) (Track 2).bin" size="761848080" sha1="3acaddf81f312d5af00462890d501185c4a99bc1" crc="e65d9ddb" />
+    <rom name="Dragon Ball Z - Shin Saiyajin Zetsumetsu Keikaku - Chikyuu-hen (Japan).cue" size="292" sha1="d5d7bdea86ef1653894e90761eca0839ef25e8d4" crc="daca7883" />
+  </game>
+  <game name="01 - Games/Dragon Ball Z - Shin Saiyajin Zetsumetsu Keikaku - Uchuu-hen/Dragon Ball Z - Shin Saiyajin Zetsumetsu Keikaku - Uchuu-hen (Japan)">
+    <rom name="Dragon Ball Z - Shin Saiyajin Zetsumetsu Keikaku - Uchuu-hen (Japan) (Track 1).bin" size="9878400" sha1="d69559e2ad7bac94aaa5b6b1af9793c66f98c821" crc="540b32c8" />
+    <rom name="Dragon Ball Z - Shin Saiyajin Zetsumetsu Keikaku - Uchuu-hen (Japan) (Track 2).bin" size="769938960" sha1="a8a7bf5af011f4a5515a40506b32cc4d83e234e6" crc="d8cdbad6" />
+    <rom name="Dragon Ball Z - Shin Saiyajin Zetsumetsu Keikaku - Uchuu-hen (Japan).cue" size="288" sha1="61c0e564f32a0f668a961999b69614bdf6644d78" crc="16af7749" />
+  </game>
+  <game name="01 - Games/Elements Voice Series - Aya Hisakawa - Forest Sways/Elements Voice Series - Aya Hisakawa - Forest Sways (Japan)">
+    <rom name="Elements Voice Series - Aya Hisakawa - Forest Sways (Japan) (Track 1).bin" size="9878400" sha1="48279c4c03c074dee13564e0f73133b06cdc66ea" crc="679b86a9" />
+    <rom name="Elements Voice Series - Aya Hisakawa - Forest Sways (Japan) (Track 2).bin" size="767163600" sha1="fa0e1bd4db3e6c23069eade2188ee5ec3bd51e8b" crc="d8dfec33" />
+    <rom name="Elements Voice Series - Aya Hisakawa - Forest Sways (Japan).cue" size="270" sha1="964704eee5a8dd175ddb0615b3abd01b06aef72c" crc="a1052cbb" />
+  </game>
+  <game name="01 - Games/Elements Voice Series - Mariko Kouda - Welcome to the Marikotown!/Elements Voice Series - Mariko Kouda - Welcome to the Marikotown! (Japan)">
+    <rom name="Elements Voice Series - Mariko Kouda - Welcome to the Marikotown! (Japan) (Track 1).bin" size="9878400" sha1="17b9ac98055ae93f979d44955d7d996fa14366a8" crc="d8bf55da" />
+    <rom name="Elements Voice Series - Mariko Kouda - Welcome to the Marikotown! (Japan) (Track 2).bin" size="766116960" sha1="4e4df9d42ec87e7c682581ec8bd309ca2b310674" crc="5ea8aa6e" />
+    <rom name="Elements Voice Series - Mariko Kouda - Welcome to the Marikotown! (Japan).cue" size="321" sha1="39866531159796e890af75e3046483c4b63a7dd4" crc="b12095b3" />
+  </game>
+  <game name="01 - Games/Elements Voice Series - Mariko Kouda - Welcome to the Marikotown!/Mari-nee no Heya (Japan)">
+    <rom name="Mari-nee no Heya (Japan) (Track 1).bin" size="9878400" sha1="7d8b42557dd0b1e8c54bf5f1d6fff78284ab5c03" crc="e5fe54be" />
+    <rom name="Mari-nee no Heya (Japan) (Track 2).bin" size="194134080" sha1="74a638700660740024a5aaf7fd711fa8fdfb7fe7" crc="b44192a1" />
+    <rom name="Mari-nee no Heya (Japan).cue" size="223" sha1="f25e238a909177415f66ee3717493e17fea46554" crc="c967476a" />
+  </game>
+  <game name="01 - Games/Elements Voice Series - Mika Kanai - Wind &amp; Breeze/Elements Voice Series - Mika Kanai - Wind &amp; Breeze (Japan)">
+    <rom name="Elements Voice Series - Mika Kanai - Wind &amp; Breeze (Japan) (Track 1).bin" size="9878400" sha1="2760aaef5d9a6af41ad5da7d90c5d3f9d276f524" crc="10c7d134" />
+    <rom name="Elements Voice Series - Mika Kanai - Wind &amp; Breeze (Japan) (Track 2).bin" size="454053600" sha1="c685a091cc6d3ac6324770b97e0b4cacb558418b" crc="921c03ec" />
+    <rom name="Elements Voice Series - Mika Kanai - Wind &amp; Breeze (Japan).cue" size="268" sha1="ec22a0ca5647062bfddd981423dea430e6474ec8" crc="f769bd47" />
+  </game>
+  <game name="01 - Games/Elements Voice Series - Rica Fukami - Private Step/Elements Voice Series - Rica Fukami - Private Step (Japan)">
+    <rom name="Elements Voice Series - Rica Fukami - Private Step (Japan) (Track 1).bin" size="9878400" sha1="9f8376b8be2b4b82f8dfdeb63f5dcb9df703d258" crc="618e529c" />
+    <rom name="Elements Voice Series - Rica Fukami - Private Step (Japan) (Track 2).bin" size="744090480" sha1="292c7f108953a6c7199845282279d06771dc00ea" crc="81e61c2d" />
+    <rom name="Elements Voice Series - Rica Fukami - Private Step (Japan).cue" size="268" sha1="1c337a7ec2259fee14ab808fc8ab77a99b985244" crc="a3e4af38" />
+  </game>
+  <game name="01 - Games/Elements Voice Series - Yuri Shiratori - Rainbow Harmony/Elements Voice Series - Yuri Shiratori - Rainbow Harmony (Japan)">
+    <rom name="Elements Voice Series - Yuri Shiratori - Rainbow Harmony (Japan) (Track 1).bin" size="9878400" sha1="10af40b604499133990169788728a1167919785e" crc="6ac0a824" />
+    <rom name="Elements Voice Series - Yuri Shiratori - Rainbow Harmony (Japan) (Track 2).bin" size="769774320" sha1="1385e6df8eb3658091ea0b304b4fc3a54b050d90" crc="de984e7c" />
+    <rom name="Elements Voice Series - Yuri Shiratori - Rainbow Harmony (Japan).cue" size="303" sha1="67e4d70a79d4e67449eb6a33d8832a12de99372a" crc="334a5682" />
+  </game>
+  <game name="01 - Games/Gamera - The Time Adventure/Gamera - The Time Adventure (Japan)">
+    <rom name="Gamera - The Time Adventure (Japan) (Track 1).bin" size="9878400" sha1="13e89b0d22d04b3b26e3d23d7ce8c099db4dabbe" crc="3aca4022" />
+    <rom name="Gamera - The Time Adventure (Japan) (Track 2).bin" size="753110400" sha1="44f9c3cb0d43c23fcb9c6c6f6e7e57109662ef66" crc="ed1c78d3" />
+    <rom name="Gamera - The Time Adventure (Japan).cue" size="222" sha1="719c3d0bfc38b324ad76e60d97a4d01c9080dd60" crc="bd63fa1f" />
+  </game>
+  <game name="01 - Games/Hello Kitty - Yume no Kuni Daiboken/Hello Kitty - Yume no Kuni Daiboken (Japan)">
+    <rom name="Hello Kitty - Yume no Kuni Daiboken (Japan) (Track 1).bin" size="9878400" sha1="d7a662fd807479a6e38d62ffb42e54a80e0d00a4" crc="b6098bfc" />
+    <rom name="Hello Kitty - Yume no Kuni Daiboken (Japan) (Track 2).bin" size="702577680" sha1="ae35a49cb2aa99730a5acf7b392aa93b1ec26117" crc="58ff96fa" />
+    <rom name="Hello Kitty - Yume no Kuni Daiboken (Japan).cue" size="238" sha1="0a05a6968026fa3488bd18b6177222dd9c13841e" crc="3d4e4481" />
+  </game>
+  <game name="01 - Games/Ie Naki Ko - Suzu no Sentaku/Ie Naki Ko - Suzu no Sentaku (Japan)">
+    <rom name="Ie Naki Ko - Suzu no Sentaku (Japan) (Track 1).bin" size="9878400" sha1="14141762e10cfd63b56021653c07040c7a185d6d" crc="6e73e3a3" />
+    <rom name="Ie Naki Ko - Suzu no Sentaku (Japan) (Track 2).bin" size="756720720" sha1="4768ae74ac9ca729ef95fe427c69a7450e6849b5" crc="38e36136" />
+    <rom name="Ie Naki Ko - Suzu no Sentaku (Japan).cue" size="224" sha1="4546e3c8c3818146ed29b71ce574766019ee5b8e" crc="150e5f5f" />
+  </game>
+  <game name="01 - Games/Jump Gentei Special - 4 Dai Hero Battle Taizen/Jump Gentei Special - 4 Dai Hero Battle Taizen (Japan)">
+    <rom name="Jump Gentei Special - 4 Dai Hero Battle Taizen (Japan) (Track 1).bin" size="9878400" sha1="35660f1a073a39b8ab84f15e52ff8a3eb16acb01" crc="12640c55" />
+    <rom name="Jump Gentei Special - 4 Dai Hero Battle Taizen (Japan) (Track 2).bin" size="439812240" sha1="ba3092b5f81c9479adb9f2b5825e17ad7c8662e9" crc="ee646ccd" />
+    <rom name="Jump Gentei Special - 4 Dai Hero Battle Taizen (Japan).cue" size="260" sha1="3480caef1d81d927e942e286a392ea3c62bc0402" crc="4c4c7a61" />
+  </game>
+  <game name="01 - Games/Kero Kero Keroppi - Uki Uki Party Land!!/Kero Kero Keroppi - Uki Uki Party Land!! (Japan)">
+    <rom name="Kero Kero Keroppi - Uki Uki Party Land!! (Japan) (Track 1).bin" size="9878400" sha1="03d2048f88e1eeebb2cc71d3935f235f2c990542" crc="9cbec8b5" />
+    <rom name="Kero Kero Keroppi - Uki Uki Party Land!! (Japan) (Track 2).bin" size="772549680" sha1="020aa03f4a3dd20b287cf8a8f00f14d86f3e237a" crc="7e5fa6cb" />
+    <rom name="Kero Kero Keroppi - Uki Uki Party Land!! (Japan).cue" size="248" sha1="6d76690dc6d1c65a53ca014de57751b0a960cd31" crc="cd3a9cd1" />
+  </game>
+  <game name="01 - Games/Norimono Banzai!! Densha Daishuugou!!/Norimono Banzai!! Densha Daishuugou!! (Japan)">
+    <rom name="Norimono Banzai!! Densha Daishuugou!! (Japan) (Track 1).bin" size="9878400" sha1="cc9accef1e3add19575504bb5dacbb6940a77e3c" crc="cc50d286" />
+    <rom name="Norimono Banzai!! Densha Daishuugou!! (Japan) (Track 2).bin" size="551344080" sha1="988ff63c5a7ab909d80762287f20b6fcfda6641f" crc="1ee3de63" />
+    <rom name="Norimono Banzai!! Densha Daishuugou!! (Japan).cue" size="242" sha1="bde0d661948d47a0eac9e20c971e42d5768a94c7" crc="9d264bee" />
+  </game>
+  <game name="01 - Games/Norimono Banzai!! Kuruma Daishuugou!!/Norimono Banzai!! Kuruma Daishuugou!! (Japan)">
+    <rom name="Norimono Banzai!! Kuruma Daishuugou!! (Japan) (Track 1).bin" size="9878400" sha1="096176f774b753cd452ac6541dc4ea4121cf3712" crc="728e8be4" />
+    <rom name="Norimono Banzai!! Kuruma Daishuugou!! (Japan) (Track 2).bin" size="546569520" sha1="99f885ad7911a0eb6357f8f72f501835b9e96eff" crc="551707c6" />
+    <rom name="Norimono Banzai!! Kuruma Daishuugou!! (Japan).cue" size="242" sha1="268646095024d1faec6e2e5c4fddc8cbd3514b86" crc="575fd094" />
+  </game>
+  <game name="01 - Games/Playdia iQ Kids - Bishoujo Senshi Sailor Moon SuperS - Sailor Moon to Hajimete no Eigo/Playdia iQ Kids - Bishoujo Senshi Sailor Moon SuperS - Sailor Moon to Hajimete no Eigo (Japan)">
+    <rom name="Playdia iQ Kids - Bishoujo Senshi Sailor Moon SuperS - Sailor Moon to Hajimete no Eigo (Japan) (Track 1).bin" size="9878400" sha1="a50d68c97f6f9ebbdf66f78ac52e2caab9089a09" crc="689ef165" />
+    <rom name="Playdia iQ Kids - Bishoujo Senshi Sailor Moon SuperS - Sailor Moon to Hajimete no Eigo (Japan) (Track 2).bin" size="760954320" sha1="de25713e48a9086bc9feade0cf6fa3b2d2a79e0c" crc="480eeb44" />
+    <rom name="Playdia iQ Kids - Bishoujo Senshi Sailor Moon SuperS - Sailor Moon to Hajimete no Eigo (Japan).cue" size="340" sha1="40b1b53e76fb7cb5ce681a22db5840747ff3af32" crc="80e12e0d" />
+  </game>
+  <game name="01 - Games/Playdia iQ Kids - Bishoujo Senshi Sailor Moon SuperS - Sailor Moon to Hiragana Lesson!/Playdia iQ Kids - Bishoujo Senshi Sailor Moon SuperS - Sailor Moon to Hiragana Lesson! (Japan)">
+    <rom name="Playdia iQ Kids - Bishoujo Senshi Sailor Moon SuperS - Sailor Moon to Hiragana Lesson! (Japan) (Track 1).bin" size="9878400" sha1="e2b08eec86c6d6bdf47346d5efcf6b29cdf2978d" crc="cacdf012" />
+    <rom name="Playdia iQ Kids - Bishoujo Senshi Sailor Moon SuperS - Sailor Moon to Hiragana Lesson! (Japan) (Track 2).bin" size="764541120" sha1="89f576b3991278e8649ccef1710f9c8166baabcd" crc="8bd59fb8" />
+    <rom name="Playdia iQ Kids - Bishoujo Senshi Sailor Moon SuperS - Sailor Moon to Hiragana Lesson! (Japan).cue" size="340" sha1="49aaf18da0ff579e23821cdda4e90956684cacdc" crc="38592a24" />
+  </game>
+  <game name="01 - Games/Playdia iQ Kids - Bishoujo Senshi Sailor Moon SuperS - Youkoso! Sailor Youchien/Playdia iQ Kids - Bishoujo Senshi Sailor Moon SuperS - Youkoso! Sailor Youchien (Japan)">
+    <rom name="Playdia iQ Kids - Bishoujo Senshi Sailor Moon SuperS - Youkoso! Sailor Youchien (Japan) (Track 1).bin" size="9878400" sha1="20a602883f3426844beb09266fd7a921231a1937" crc="a9f29f41" />
+    <rom name="Playdia iQ Kids - Bishoujo Senshi Sailor Moon SuperS - Youkoso! Sailor Youchien (Japan) (Track 2).bin" size="764223600" sha1="6cbf91575c89b9f1aca9f1968d7ffc3de5b3b708" crc="750538f5" />
+    <rom name="Playdia iQ Kids - Bishoujo Senshi Sailor Moon SuperS - Youkoso! Sailor Youchien (Japan).cue" size="326" sha1="f3491224979759acb4150c010089fadf3a5c459d" crc="210b0510" />
+  </game>
+  <game name="01 - Games/Playdia iQ Kids - Nintama Rantarou - Gungun Nobiru Chinou-hen/Playdia iQ Kids - Nintama Rantarou - Gungun Nobiru Chinou-hen (Japan)">
+    <rom name="Playdia iQ Kids - Nintama Rantarou - Gungun Nobiru Chinou-hen (Japan) (Track 1).bin" size="9878400" sha1="367c990c84238074de502ea2d07a0627368caec0" crc="9d032c4e" />
+    <rom name="Playdia iQ Kids - Nintama Rantarou - Gungun Nobiru Chinou-hen (Japan) (Track 2).bin" size="662617200" sha1="1ed2a71ec1a12615442044c63b58b3b55a70b035" crc="75e40719" />
+    <rom name="Playdia iQ Kids - Nintama Rantarou - Gungun Nobiru Chinou-hen (Japan).cue" size="313" sha1="2954790e5a855c0927ea60b7a93460ee8f45d2fb" crc="807f3146" />
+  </game>
+  <game name="01 - Games/Playdia iQ Kids - Nintama Rantarou - Hajimete Oboeru Chishiki-hen/Playdia iQ Kids - Nintama Rantarou - Hajimete Oboeru Chishiki-hen (Japan)">
+    <rom name="Playdia iQ Kids - Nintama Rantarou - Hajimete Oboeru Chishiki-hen (Japan) (Track 1).bin" size="9878400" sha1="95dda81ef95a2161c44ff8c3ec537510b90c699d" crc="4b2ab8a4" />
+    <rom name="Playdia iQ Kids - Nintama Rantarou - Hajimete Oboeru Chishiki-hen (Japan) (Track 2).bin" size="759225600" sha1="71e4b471a07afbffa20a6c15d651f2d6bb03e898" crc="7622177c" />
+    <rom name="Playdia iQ Kids - Nintama Rantarou - Hajimete Oboeru Chishiki-hen (Japan).cue" size="298" sha1="e884eb8d89ddb6f5148db2a113a3c8bd6589b383" crc="b479f900" />
+  </game>
+  <game name="01 - Games/Playdia iQ Kids - Soreike! Anpanman - Picnic de Obenkyou/Playdia iQ Kids - Soreike! Anpanman - Picnic de Obenkyou (Japan)">
+    <rom name="Playdia iQ Kids - Soreike! Anpanman - Picnic de Obenkyou (Japan) (Track 1).bin" size="9878400" sha1="8610bd987f64c89d8e9c77279df798612ccf79b4" crc="c358dc2f" />
+    <rom name="Playdia iQ Kids - Soreike! Anpanman - Picnic de Obenkyou (Japan) (Track 2).bin" size="765246720" sha1="b34fbbd00829cb22507ebacd094e1f693da03361" crc="e7207678" />
+    <rom name="Playdia iQ Kids - Soreike! Anpanman - Picnic de Obenkyou (Japan).cue" size="280" sha1="dd81ba54c56f1e97af0654b5dcfeb25cdbd026b8" crc="2a0bd3a9" />
+  </game>
+  <game name="01 - Games/Playdia iQ Kids - Ultraman - Chinou UP Daisakusen/Playdia iQ Kids - Ultraman - Chinou UP Daisakusen (Japan)">
+    <rom name="Playdia iQ Kids - Ultraman - Chinou UP Daisakusen (Japan) (Track 1).bin" size="9878400" sha1="c1d92db6ae79bb0ee86bbb96220ecee6379b47d4" crc="02e638c5" />
+    <rom name="Playdia iQ Kids - Ultraman - Chinou UP Daisakusen (Japan) (Track 2).bin" size="650939520" sha1="0c9360f46f28ecea67bb6e548380386eb80d621b" crc="204969ba" />
+    <rom name="Playdia iQ Kids - Ultraman - Chinou UP Daisakusen (Japan).cue" size="266" sha1="e27ad220780e26d91dffe17622e06baf28873ce5" crc="ba74600f" />
+  </game>
+  <game name="01 - Games/Playdia iQ Kids - Ultraman - Hiragana Daisakusen/Playdia iQ Kids - Ultraman - Hiragana Daisakusen (Japan)">
+    <rom name="Playdia iQ Kids - Ultraman - Hiragana Daisakusen (Japan) (Track 1).bin" size="9878400" sha1="9b922ae5b17519a83025f4688401370c19d793b0" crc="6d9e3482" />
+    <rom name="Playdia iQ Kids - Ultraman - Hiragana Daisakusen (Japan) (Track 2).bin" size="769339200" sha1="a106784ba4607fb29542cd54c27a02bfc1284449" crc="8370fe09" />
+    <rom name="Playdia iQ Kids - Ultraman - Hiragana Daisakusen (Japan).cue" size="264" sha1="1530fb349055a08b523301c9d24bb946e1d631fc" crc="aa095e76" />
+  </game>
+  <game name="01 - Games/Playdia iQ Kids - Ultraman - Oide yo! Ultra Youchien/Playdia iQ Kids - Ultraman - Oide yo! Ultra Youchien (Japan)">
+    <rom name="Playdia iQ Kids - Ultraman - Oide yo! Ultra Youchien (Japan) (Track 1).bin" size="9878400" sha1="9938d44996ef71a154feb335f59e2f46775b527d" crc="7c6f548c" />
+    <rom name="Playdia iQ Kids - Ultraman - Oide yo! Ultra Youchien (Japan) (Track 2).bin" size="679822080" sha1="31f2dbdcc15fe753141eb3a7b08735fda70ddccd" crc="03bbc39f" />
+    <rom name="Playdia iQ Kids - Ultraman - Oide yo! Ultra Youchien (Japan).cue" size="272" sha1="c0f1f06757f70f0ccc3a000026859429219f90da" crc="1aa6cc27" />
+  </game>
+  <game name="01 - Games/Playdia iQ Kids - Ultraman - Suuji de Asobou Ultra Land/Playdia iQ Kids - Ultraman - Suuji de Asobou Ultra Land (Japan)">
+    <rom name="Playdia iQ Kids - Ultraman - Suuji de Asobou Ultra Land (Japan) (Track 1).bin" size="9878400" sha1="9506bce96dd014dd5795a211f8c0e442503e7df3" crc="0194f424" />
+    <rom name="Playdia iQ Kids - Ultraman - Suuji de Asobou Ultra Land (Japan) (Track 2).bin" size="715219680" sha1="ebe620e6a6cee95c4a67996f9f00c1a908b6c881" crc="8fcfe4c3" />
+    <rom name="Playdia iQ Kids - Ultraman - Suuji de Asobou Ultra Land (Japan).cue" size="278" sha1="927239ebc2e9149256990636fc627d8233b128a9" crc="46a027e8" />
+  </game>
+  <game name="01 - Games/SD Gundam - Daizukan/SD Gundam - Daizukan (Japan)">
+    <rom name="SD Gundam - Daizukan (Japan).bin" size="777618240" sha1="df2a289e12f18724f36cd39e08cd178f0fa674f3" crc="8d3fc12f" />
+    <rom name="SD Gundam - Daizukan (Japan).cue" size="94" sha1="f6cda7d3c40b6914fd5779f7b9927f4619ac8698" crc="ffc4eea7" />
+  </game>
+  <game name="01 - Games/Shuppatsu! Dobutsu Tankentai/Shuppatsu! Dobutsu Tankentai (Japan)">
+    <rom name="Shuppatsu! Dobutsu Tankentai (Japan) (Track 1).bin" size="9878400" sha1="e8f54ee521197b794563ae11dc53831e5d939f85" crc="96512f2c" />
+    <rom name="Shuppatsu! Dobutsu Tankentai (Japan) (Track 2).bin" size="737540160" sha1="94154e3c6c96c1f8ef6fd5017fa46d9abd17a36b" crc="02567b96" />
+    <rom name="Shuppatsu! Dobutsu Tankentai (Japan).cue" size="224" sha1="180066310caaa06634741e31fdf5103395f120eb" crc="02c6690b" />
+  </game>
+  <game name="01 - Games/Ultra Seven - Chikyuu Bouei Sakusen/Ultra Seven - Chikyuu Bouei Sakusen (Japan)">
+    <rom name="Ultra Seven - Chikyuu Bouei Sakusen (Japan) (Track 1).bin" size="9878400" sha1="e0f0de0ac7e58c1b6c64c8d09476bc3afd3baa17" crc="b4b0885f" />
+    <rom name="Ultra Seven - Chikyuu Bouei Sakusen (Japan) (Track 2).bin" size="642531120" sha1="b9677592ff333442b0aeba598fdda14d2f9b1e72" crc="a1d1dc6d" />
+    <rom name="Ultra Seven - Chikyuu Bouei Sakusen (Japan).cue" size="238" sha1="240a920cc04895d7857489c20c39b8a8d78c8323" crc="0b3a265e" />
+  </game>
+  <game name="01 - Games/Ultraman - Alphabet TV e Youkoso/Ultraman - Alphabet TV e Youkoso (Japan)">
+    <rom name="Ultraman - Alphabet TV e Youkoso (Japan) (Track 1).bin" size="9878400" sha1="cf0d66a812ae9e58ea568d31a3bc974b158cf234" crc="ab318b93" />
+    <rom name="Ultraman - Alphabet TV e Youkoso (Japan) (Track 2).bin" size="504386400" sha1="641967e40da0b3e566ce6689ad700fd3bad98444" crc="ef631bf5" />
+    <rom name="Ultraman - Alphabet TV e Youkoso (Japan).cue" size="232" sha1="c567f01ded4891db7834b0f550f3c70610409671" crc="40a19339" />
+  </game>
+  <game name="01 - Games/Ultraman Powered - Kaiju Gekimetsu Sakusen/Ultraman Powered - Kaiju Gekimetsu Sakusen (Japan)">
+    <rom name="Ultraman Powered - Kaiju Gekimetsu Sakusen (Japan) (Track 1).bin" size="9878400" sha1="0a18800a20657a872a639a55bc78db6d78394aa1" crc="3ea92165" />
+    <rom name="Ultraman Powered - Kaiju Gekimetsu Sakusen (Japan) (Track 2).bin" size="685466880" sha1="7d3a74484f4010c342484695d663a5ffe126c1c1" crc="9b32e232" />
+    <rom name="Ultraman Powered - Kaiju Gekimetsu Sakusen (Japan).cue" size="252" sha1="18770bbfffca91db15d19138709c55e32227a65c" crc="c63bbb28" />
+  </game>
+  <game name="02 - Software and Utilities/Bandai Item Collection 70'/Bandai Item Collection 70' (Japan)">
+    <rom name="Bandai Item Collection 70' (Japan) (Track 1).bin" size="9878400" sha1="007b234d27cc4b06b9355ef6e3628d68c8789bd3" crc="7f3fad6c" />
+    <rom name="Bandai Item Collection 70' (Japan) (Track 2).bin" size="408342480" sha1="c5a55a25c566b40cde155c22b2ae2a57663464f4" crc="e3dbb9e5" />
+    <rom name="Bandai Item Collection 70' (Japan).cue" size="220" sha1="c4fe727cb3d86331d6c220997655931cb97aa122" crc="61b0a0e1" />
+  </game>
+  <game name="02 - Software and Utilities/Chougoukin Selections/Chougoukin Selections (Japan)">
+    <rom name="Chougoukin Selections (Japan).bin" size="742808640" sha1="ff56c5fbead37ca0a27fb9abdc60077cf1780fe7" crc="ebcfcfe0" />
+    <rom name="Chougoukin Selections (Japan).cue" size="118" sha1="839e3c69d8c096b2b112af56bd2a05c8e981a7fe" crc="2f898e23" />
+  </game>
+  <game name="02 - Software and Utilities/Newton Museum - Kyoryu Nendaiki Kohen/Newton Museum - Kyoryu Nendaiki Kohen (Japan)">
+    <rom name="Newton Museum - Kyoryu Nendaiki Kohen (Japan) (Track 1).bin" size="9878400" sha1="40ae2ee3c94ee36c6780f6de6ea8b4881ccd310d" crc="522fbd17" />
+    <rom name="Newton Museum - Kyoryu Nendaiki Kohen (Japan) (Track 2).bin" size="753345600" sha1="f4ce03257ebf60434a64d7ef1cf6597c0183bd7e" crc="4dc70be1" />
+    <rom name="Newton Museum - Kyoryu Nendaiki Kohen (Japan).cue" size="242" sha1="45f7fb37049ca307acf5f042439e18c2f1874329" crc="57b5ec80" />
+  </game>
+  <game name="02 - Software and Utilities/Newton Museum - Kyoryu Nendaiki Zenpen/Newton Museum - Kyoryu Nendaiki Zenpen (Japan)">
+    <rom name="Newton Museum - Kyoryu Nendaiki Zenpen (Japan) (Track 1).bin" size="9878400" sha1="420b7e284c41a9458e04b005ea7a474921243299" crc="21657d5a" />
+    <rom name="Newton Museum - Kyoryu Nendaiki Zenpen (Japan) (Track 2).bin" size="762377280" sha1="89720fedcd4b225dd162a3a230fa798021944d0f" crc="389967f4" />
+    <rom name="Newton Museum - Kyoryu Nendaiki Zenpen (Japan).cue" size="244" sha1="55c359d5e21104f0910d1592ce7e495a7e4d5f25" crc="efb0abbf" />
+  </game>
+  <game name="02 - Software and Utilities/Yumi to Tokoton Playdia/Yumi to Tokoton Playdia (Japan) (Dokidoki Campaign)">
+    <rom name="Yumi to Tokoton Playdia (Japan) (Dokidoki Campaign) (Track 1).bin" size="9878400" sha1="5f5697df6cd074be692b8d06a8e22cdfe901e3d3" crc="90153d6b" />
+    <rom name="Yumi to Tokoton Playdia (Japan) (Dokidoki Campaign) (Track 2).bin" size="208351920" sha1="c45d54f5a7ccd85b5aa91a3e3b34593df780ab00" crc="c00363a7" />
+    <rom name="Yumi to Tokoton Playdia (Japan) (Dokidoki Campaign).cue" size="254" sha1="e487ed975392b83d2afed78da81734dea1815f50" crc="4ecae221" />
+  </game>
+</datafile>
